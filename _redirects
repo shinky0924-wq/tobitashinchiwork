@@ -9,5 +9,3 @@
 /target-jobs /compare 301
 /categories /compare 301
 /company /about 301
-/api/*  /api/:splat  200
-/*      /index.html  200
