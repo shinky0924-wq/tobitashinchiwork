@@ -1,0 +1,172 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: Default-deny all unmatched paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // =========================================================================
+    // Reusable Hardened Primitives
+    // =========================================================================
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'shinky0924@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin()
+        || (isVerifiedUser() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    // =========================================================================
+    // Validation Blueprints (Anti-Update-Gap)
+    // =========================================================================
+
+    function isValidConsultation(data) {
+      return data.keys().hasAll(['name', 'age', 'contact', 'message', 'createdAt', 'status', 'source'])
+        && data.keys().hasOnly(['name', 'age', 'contact', 'message', 'createdAt', 'status', 'source'])
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 100
+        && data.age is string && data.age.size() >= 1 && data.age.size() <= 20
+        && data.contact is string && data.contact.size() >= 1 && data.contact.size() <= 200
+        && data.message is string && data.message.size() >= 0 && data.message.size() <= 5000
+        && data.createdAt is timestamp
+        && data.status is string && data.status in ['unread', 'read', 'contacted']
+        && data.source is string && data.source in ['website', 'web_form', 'consultation_box'];
+    }
+
+    function isValidCmsBlog(data) {
+      return data.keys().hasAll(['articles'])
+        && data.keys().hasOnly(['articles', 'updatedAt'])
+        && data.articles is list
+        && data.articles.size() <= 300
+        && (data.articles.size() == 0 || data.articles[0] is map)
+        && (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidCmsSite(data) {
+      return data.keys().hasAll(['content'])
+        && data.keys().hasOnly(['content', 'updatedAt'])
+        && data.content is map
+        && (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidAdminUser(data) {
+      return data.keys().hasAll(['email', 'role', 'createdAt'])
+        && data.keys().hasOnly(['email', 'role', 'createdAt'])
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
+        && data.role is string && data.role == 'admin'
+        && data.createdAt is timestamp;
+    }
+
+    // =========================================================================
+    // Collection: /consultations/{consultationId} (PII Isolated — Admin Only Read/Update/Delete)
+    // =========================================================================
+
+    match /consultations/{consultationId} {
+      allow get: if isVerifiedUser() && isValidId(consultationId) && isAdmin();
+      allow list: if isAdmin();
+
+      allow create: if isVerifiedUser()
+        && isValidId(consultationId)
+        && isValidConsultation(incoming())
+        && incoming().status == 'unread'
+        && incoming().createdAt == request.time;
+
+      allow update: if isValidConsultation(incoming())
+        && isVerifiedUser()
+        && isValidId(consultationId)
+        && isAdmin()
+        && incoming().createdAt == existing().createdAt
+        && incoming().source == existing().source
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status']);
+
+      allow delete: if isVerifiedUser() && isValidId(consultationId) && isAdmin();
+    }
+
+    // =========================================================================
+    // Collection: /cms/blog & /cms/site (Public Read-Only, Admin Write)
+    // =========================================================================
+
+    match /cms/blog {
+      allow get: if true;
+      allow list: if false;
+
+      allow create: if isVerifiedUser()
+        && isValidCmsBlog(incoming())
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && isAdmin();
+
+      allow update: if isValidCmsBlog(incoming())
+        && isVerifiedUser()
+        && incoming().diff(existing()).affectedKeys().hasOnly(['articles', 'updatedAt'])
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && isAdmin();
+
+      allow delete: if isVerifiedUser() && isAdmin();
+    }
+
+    match /cms/site {
+      allow get: if true;
+      allow list: if false;
+
+      allow create: if isVerifiedUser()
+        && isValidCmsSite(incoming())
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && isAdmin();
+
+      allow update: if isValidCmsSite(incoming())
+        && isVerifiedUser()
+        && incoming().diff(existing()).affectedKeys().hasOnly(['content', 'updatedAt'])
+        && (!('updatedAt' in incoming()) || incoming().updatedAt == request.time)
+        && isAdmin();
+
+      allow delete: if isVerifiedUser() && isAdmin();
+    }
+
+    // =========================================================================
+    // Collection: /admins/{adminId} (Trusted Admin Registry)
+    // =========================================================================
+
+    match /admins/{adminId} {
+      allow get: if isVerifiedUser() && isValidId(adminId) && isAdmin();
+      allow list: if isAdmin();
+
+      allow create: if isVerifiedUser()
+        && isValidId(adminId)
+        && isValidAdminUser(incoming())
+        && incoming().createdAt == request.time
+        && isAdmin();
+
+      allow update: if isValidAdminUser(incoming())
+        && isVerifiedUser()
+        && isValidId(adminId)
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'role'])
+        && isAdmin();
+
+      allow delete: if isVerifiedUser() && isValidId(adminId) && isAdmin();
+    }
+  }
+}

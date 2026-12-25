@@ -1,0 +1,134 @@
+{
+  "entities": {
+    "Consultation": {
+      "title": "Consultation",
+      "description": "A recruitment consultation inquiry submitted via the website.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Applicant name or nickname."
+        },
+        "age": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "description": "Applicant age."
+        },
+        "contact": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "Applicant contact info (LINE ID, email, or phone)."
+        },
+        "message": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 5000,
+          "description": "Consultation message body."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when consultation was created."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["unread", "read", "contacted"],
+          "description": "Review status managed by administrators."
+        },
+        "source": {
+          "type": "string",
+          "enum": ["website", "web_form", "consultation_box"],
+          "description": "Origin of the submission."
+        }
+      },
+      "required": ["name", "age", "contact", "message", "createdAt", "status", "source"]
+    },
+    "CmsBlogDoc": {
+      "title": "CmsBlogDoc",
+      "description": "Published blog articles collection stored in the cms/blog document.",
+      "type": "object",
+      "properties": {
+        "articles": {
+          "type": "array",
+          "description": "Array of published blog article objects (max 300 articles)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last CMS blog update."
+        }
+      },
+      "required": ["articles"]
+    },
+    "CmsSiteDoc": {
+      "title": "CmsSiteDoc",
+      "description": "Published landing page text content stored in the cms/site document.",
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "object",
+          "description": "Structured site copywriting sections (hero, concerns, reasons, jobs, flow, faq, consultation)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last CMS site update."
+        }
+      },
+      "required": ["content"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator registry record keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "Verified administrator email address."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin"],
+          "description": "Assigned role."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when admin access was granted."
+        }
+      },
+      "required": ["email", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/consultations/{consultationId}": {
+      "schema": {
+        "$ref": "#/entities/Consultation"
+      },
+      "description": "Private recruitment inquiries containing PII. Readable, updatable, and deletable by verified admins only."
+    },
+    "/cms/blog": {
+      "schema": {
+        "$ref": "#/entities/CmsBlogDoc"
+      },
+      "description": "Publicly readable blog articles payload; writable by verified admins only."
+    },
+    "/cms/site": {
+      "schema": {
+        "$ref": "#/entities/CmsSiteDoc"
+      },
+      "description": "Publicly readable site text content payload; writable by verified admins only."
+    },
+    "/admins/{adminId}": {
+      "schema": {
+        "$ref": "#/entities/AdminUser"
+      },
+      "description": "Trusted administrator directory; accessible and modifiable by verified admins only."
+    }
+  }
+}
