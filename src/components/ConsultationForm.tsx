@@ -47,7 +47,7 @@ export default function ConsultationForm({ content, initialMessage, onClearIniti
       <div className="absolute inset-0 z-0">
         <img 
           src={HERO_IMAGE_URL} 
-          alt="飛田ガールズ 求人案内背景" 
+          alt="飛田新地ワーク 求人案内背景" 
           className="w-full h-full object-cover opacity-15"
           loading="lazy"
           decoding="async"
@@ -56,7 +56,7 @@ export default function ConsultationForm({ content, initialMessage, onClearIniti
             const target = e.currentTarget;
             if (!target.dataset.tried) {
               target.dataset.tried = '1';
-              target.src = '/images/tobita_dream_hero_banner_1782557055526.jpg';
+              target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
             } else {
               target.onerror = null;
             }

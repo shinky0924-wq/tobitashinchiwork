@@ -59,7 +59,7 @@ export default function FAQ({ content, onCtaclick, onNavigateToFaq }: FAQProps) 
     if (onNavigateToFaq) {
       onNavigateToFaq(category);
     } else if (typeof window !== 'undefined') {
-      window.location.href = category ? `/faq?category=${category}` : '/faq';
+      window.location.href = category ? `/questions?category=${category}` : '/questions';
     }
   };
 
@@ -437,7 +437,7 @@ export default function FAQ({ content, onCtaclick, onNavigateToFaq }: FAQProps) 
             <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 bg-white rounded-full overflow-hidden border-2 border-secondary/30 shadow-md transform -rotate-3 hover:rotate-0 transition-transform">
               <img 
                 src={CONSULTANT_AVATAR_URL} 
-                alt="店舗採用担当 さくら" 
+                alt="店舗採用担当 あおい" 
                 className="w-full h-full object-cover" 
                 loading="lazy"
                 decoding="async"
@@ -446,7 +446,7 @@ export default function FAQ({ content, onCtaclick, onNavigateToFaq }: FAQProps) 
                   const target = e.currentTarget;
                   if (!target.dataset.tried) {
                     target.dataset.tried = '1';
-                    target.src = '/images/sakura_advisor_portrait_1788920514818.jpg';
+                    target.src = '/images/advisor_illust_1798274663929.jpg';
                   } else {
                     target.onerror = null;
                   }
@@ -455,7 +455,7 @@ export default function FAQ({ content, onCtaclick, onNavigateToFaq }: FAQProps) 
             </div>
             <div className="flex-1 text-center sm:text-left">
               <div className="inline-block bg-white text-secondary text-[11px] font-extrabold px-3 py-0.5 rounded-full border border-rose-200 mb-1.5 shadow-xs">
-                {content?.sidebarRole || '店舗採用担当 さくらより'}
+                {content?.sidebarRole || '店舗採用担当 あおいより'}
               </div>
               <p className="font-sans text-xs sm:text-sm font-semibold text-on-surface leading-relaxed mb-3">
                 {content?.sidebarMessage || '「当店は働きやすさと安心感を一番に大切にしています。どんな些細な疑問や不安も気軽にお話しくださいね」'}

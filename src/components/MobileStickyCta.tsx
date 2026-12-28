@@ -27,7 +27,7 @@ export default function MobileStickyCta({ onScrollToForm }: MobileStickyCtaProps
           id="mobile-cta-line-btn"
         >
           <LucideIcon name="MessageCircle" size={20} className="fill-white text-white shrink-0" />
-          <span className="truncate">LINE公式 無料相談・応募（24時間受付）</span>
+          <span className="truncate">飛田新地ワーク 公式LINEで無料相談（24時間）</span>
         </a>
       </div>
     </aside>

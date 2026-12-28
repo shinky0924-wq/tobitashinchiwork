@@ -160,9 +160,9 @@ export default function BlogSection({
     const ogImage = document.querySelector('meta[property="og:image"]');
 
     if (currentArticle) {
-      const pageTitle = `${currentArticle.title}｜飛田新地求人 飛田ガールズ`;
+      const pageTitle = `${currentArticle.title}｜飛田新地ワーク`;
       document.title = pageTitle;
-      const articleUrl = `https://tobitashinchi-recruit.com/blog/${currentArticle.slug}`;
+      const articleUrl = `https://tobitashinchiwork.com/column/${currentArticle.slug}`;
 
       const setMetaTag = (selector: string, attr: string, value: string, createAttr?: { key: string; val: string }) => {
         let el = document.querySelector(selector);
@@ -178,8 +178,8 @@ export default function BlogSection({
 
       const imgFname = currentArticle.eyeCatch ? currentArticle.eyeCatch.split('/').pop()?.split('?')[0] : '';
       const fullImgUrl = currentArticle.eyeCatch
-        ? (currentArticle.eyeCatch.startsWith('http') ? currentArticle.eyeCatch : `https://tobitashinchi-recruit.com/images/${imgFname}`)
-        : 'https://tobitashinchi-recruit.com/images/col_beginner_guide_art_1787803245812.jpg';
+        ? (currentArticle.eyeCatch.startsWith('http') ? currentArticle.eyeCatch : `https://tobitashinchiwork.com/images/${imgFname}`)
+        : 'https://tobitashinchiwork.com/images/guide_editorial_illust_1798289059036.jpg';
 
       setMetaTag('meta[name="description"]', 'content', currentArticle.summary, { key: 'name', val: 'description' });
       if (canonicalLink) {
@@ -212,36 +212,36 @@ export default function BlogSection({
           "@id": `${articleUrl}#article`,
           "isPartOf": {
             "@type": "WebSite",
-            "@id": "https://tobitashinchi-recruit.com/#website",
-            "name": "飛田ガールズ",
-            "url": "https://tobitashinchi-recruit.com/"
+            "@id": "https://tobitashinchiwork.com/#website",
+            "name": "飛田新地ワーク",
+            "url": "https://tobitashinchiwork.com/"
           },
           "headline": currentArticle.title,
           "description": currentArticle.summary,
           "image": fullImgUrl,
           "datePublished": currentArticle.publishedAt ? currentArticle.publishedAt.replace(/\./g, '-') : '2026-07-01',
-          "dateModified": "2026-09-05",
+          "dateModified": "2026-12-26",
           "articleSection": currentArticle.categoryLabel,
           "keywords": (currentArticle.tags || []).join(', '),
           "inLanguage": "ja-JP",
           "author": {
             "@type": "Person",
-            "name": currentAuthorProfile?.name || currentArticle.author?.name || "さくら",
-            "jobTitle": currentAuthorProfile?.role || currentArticle.author?.role || "女性サポートスタッフ",
+            "name": currentAuthorProfile?.name || currentArticle.author?.name || "あおい",
+            "jobTitle": currentAuthorProfile?.role || currentArticle.author?.role || "サポートスタッフ",
             "description": currentAuthorProfile?.bio || undefined
           },
           "reviewedBy": {
             "@type": "Organization",
-            "name": "飛田新地ガールズ求人サポートスタッフ",
-            "url": "https://tobitashinchi-recruit.com/about"
+            "name": "飛田新地ワーク 料亭グループ直営採用スタッフ",
+            "url": "https://tobitashinchiwork.com/company"
           },
           "publisher": {
             "@type": "Organization",
-            "name": "飛田ガールズ",
-            "url": "https://tobitashinchi-recruit.com",
+            "name": "飛田新地ワーク",
+            "url": "https://tobitashinchiwork.com",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://tobitashinchi-recruit.com/favicon.svg"
+              "url": "https://tobitashinchiwork.com/favicon.png"
             }
           },
           "mainEntityOfPage": {
@@ -257,13 +257,13 @@ export default function BlogSection({
               "@type": "ListItem",
               "position": 1,
               "name": "トップ",
-              "item": "https://tobitashinchi-recruit.com/"
+              "item": "https://tobitashinchiwork.com/"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "お仕事コラム",
-              "item": "https://tobitashinchi-recruit.com/blog"
+              "item": "https://tobitashinchiwork.com/column"
             },
             {
               "@type": "ListItem",
@@ -300,7 +300,7 @@ export default function BlogSection({
 
     } else if (selectedSlug) {
       // 404 state: Slug specified but article does not exist
-      document.title = 'お探しの記事が見つかりませんでした (404) | 飛田ガールズ';
+      document.title = 'お探しの記事が見つかりませんでした (404) | 飛田新地ワーク';
       const metaRobots = document.querySelector('meta[name="robots"]');
       if (metaRobots) {
         metaRobots.setAttribute('content', 'noindex, nofollow');
@@ -312,10 +312,10 @@ export default function BlogSection({
         jsonLdScript.remove();
       }
     } else {
-      const defaultTitle = '飛田新地お仕事コラム・給与・面接ガイド一覧｜飛田ガールズ【公式】';
-      const defaultDesc = '飛田新地のお仕事、給料システム、面接・体入の流れ、寮生活、安全対策など、現場の女性スタッフによる役立つ最新コラム一覧。';
-      const defaultUrl = 'https://tobitashinchi-recruit.com/blog';
-      const defaultImg = 'https://tobitashinchi-recruit.com/images/tobita_dream_hero_banner_1782557055526.jpg';
+      const defaultTitle = '飛田新地お仕事コラム・給与・面接ガイド一覧｜飛田新地ワーク【公式】';
+      const defaultDesc = '飛田新地の仕事内容、給与計算、見学・体験入店の流れ、個室寮、安全対策など、直営料亭の専任スタッフによる最新コラム一覧。';
+      const defaultUrl = 'https://tobitashinchiwork.com/column';
+      const defaultImg = 'https://tobitashinchiwork.com/images/ryotei_lantern_illust_1798274666599.jpg';
 
       document.title = defaultTitle;
       const metaRobots = document.querySelector('meta[name="robots"]');
@@ -419,8 +419,8 @@ export default function BlogSection({
       }
       const label = match[1];
       const url = match[2];
-      if (url.startsWith('/blog/')) {
-        const targetSlug = url.replace('/blog/', '');
+      if (url.startsWith('/column/')) {
+        const targetSlug = url.replace('/column/', '');
         elements.push(
           <button
             key={match.index}
@@ -497,7 +497,7 @@ export default function BlogSection({
   };
 
   const formatEyeCatchUrl = (url: string) => {
-    if (!url) return '/images/col_beginner_guide_art_1787803245812.jpg';
+    if (!url) return '/images/guide_editorial_illust_1798289059036.jpg';
     if (url.startsWith('http://') || url.startsWith('https://') || url.startsWith('data:')) return url;
     let clean = url.trim();
     if (clean.startsWith('/src/assets/images/')) {
@@ -543,7 +543,7 @@ export default function BlogSection({
                 </span>
               </h1>
               <p className="mt-4 text-base text-on-surface-variant leading-relaxed">
-                飛田新地での働き方、リアルな給与システム、身バレ防止の徹底的な対策、充実の個室寮や託児所補助など、気になるすべての情報を当店女性サポートスタッフが丁寧にお答えします。
+                飛田新地での働き方、リアルな給与システム、身バレ防止の徹底的な対策、充実の個室寮や託児所補助など、気になるすべての情報を当店サポートスタッフが丁寧にお答えします。
               </p>
             </div>
 
@@ -883,7 +883,7 @@ export default function BlogSection({
                         className="w-12 h-12 rounded-2xl shadow-xs"
                         textClassName="text-2xl"
                       />
-                      <div className="absolute -bottom-1 -right-1 bg-secondary text-white p-1 rounded-full text-[9px] shadow-xs" title="女性スタッフ公認監修">
+                      <div className="absolute -bottom-1 -right-1 bg-secondary text-white p-1 rounded-full text-[9px] shadow-xs" title="直営スタッフ公認監修">
                         <CheckCircle2 size={10} />
                       </div>
                     </div>
@@ -897,14 +897,14 @@ export default function BlogSection({
                         </span>
                       </div>
                       <div className="text-sm sm:text-base font-bold text-[#2c1a1e] flex flex-wrap items-center gap-1.5">
-                        <span>執筆：{currentAuthorProfile?.name || 'さくら'}</span>
+                        <span>執筆：{currentAuthorProfile?.name || 'あおい'}</span>
                         <span className="text-xs font-normal text-on-surface-variant">
-                          （{currentAuthorProfile?.role || '料亭直営 女性サポートスタッフ（歴8年）'}）
+                          （{currentAuthorProfile?.role || '料亭直営 サポートスタッフ（歴8年）'}）
                         </span>
                       </div>
                       <div className="text-[11px] text-gray-500 font-mono mt-0.5 flex items-center gap-1">
                         <RefreshCw size={11} className="text-secondary" />
-                        <span>最終更新：2026/09/05（女性スタッフ現場確認済み）</span>
+                        <span>最終更新：2026/09/05（直営スタッフ現場確認済み）</span>
                       </div>
                     </div>
                   </div>
@@ -912,7 +912,7 @@ export default function BlogSection({
                   <div className="flex flex-col sm:items-end gap-1.5 shrink-0 self-stretch sm:self-auto pt-2 sm:pt-0 border-t sm:border-t-0 border-rose-100">
                     <div className="text-[11px] text-rose-800 bg-white border border-rose-200 px-3 py-1.5 rounded-full font-medium flex items-center justify-center gap-1">
                       <ShieldCheck size={13} className="text-secondary" />
-                      <span>{currentAuthorProfile?.experienceTag || '女性スタッフ確認済み'}</span>
+                      <span>{currentAuthorProfile?.experienceTag || '直営スタッフ確認済み'}</span>
                     </div>
                     {onNavigateAbout && (
                       <button
@@ -1007,14 +1007,14 @@ export default function BlogSection({
                       この記事を書いた人 / 監修
                     </span>
                     <span className="text-xs text-on-surface-variant font-medium">
-                      {currentAuthorProfile?.role || '料亭直営 女性サポートスタッフ（歴8年）'}
+                      {currentAuthorProfile?.role || '料亭直営 サポートスタッフ（歴8年）'}
                     </span>
                   </div>
                   <h4 className="text-base font-bold text-[#2c1a1e]">
-                    {currentAuthorProfile?.name || 'さくら'}
+                    {currentAuthorProfile?.name || 'あおい'}
                   </h4>
                   <p className="text-xs text-on-surface-variant leading-relaxed mt-1.5">
-                    {currentAuthorProfile?.bio || '飛田新地での女性サポート歴8年。未経験者から出稼ぎ希望者まで、のべ1,000名以上の相談・面接案内を担当。給与システム、身バレ防止、衛生管理、生活支援に関する現場の最新情報を発信しています。'}
+                    {currentAuthorProfile?.bio || '飛田新地での手厚いサポート歴8年。未経験者から出稼ぎ希望者まで、のべ1,000名以上の相談・面接案内を担当。給与システム、身バレ防止、衛生管理、生活支援に関する現場の最新情報を発信しています。'}
                   </p>
                 </div>
               </div>

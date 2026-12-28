@@ -40,7 +40,7 @@ export interface TestimonialProfile {
   workPeriod: string;          // 勤務歴（例：6ヶ月）
   nightWorkExp: string;        // 経験（例：完全未経験）
   interviewDate: string;       // インタビュー日（例：2026年3月）
-  interviewer: string;         // インタビュアー（例：飛田ガールズ女性サポートさくら）
+  interviewer: string;         // インタビュアー（例：飛田新地ワークサポート担当）
   shiftStyle: string;          // 稼働スタイル（例：週4日・昼メイン）
   consentNotice: string;       // 許諾明示文
 }

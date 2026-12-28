@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffcf8"/>
+      <stop offset="100%" stop-color="#f7efe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="220" rx="16" fill="url(#paper)"/>
+  <rect x="12" y="12" width="456" height="196" rx="12" fill="none" stroke="#e6d5cc" stroke-width="1.5"/>
+  <line x1="60" y1="162" x2="420" y2="162" stroke="#e9dbd3" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M105,84 C102,112 96,138 94,152 M144,86 C126,104 110,118 100,124 C112,132 126,144 140,146 C154,148 168,124 176,120 C184,116 188,130 180,138 C172,146 160,138 166,126 M198,94 C194,114 190,134 198,140 C206,144 216,130 222,122 M186,112 L212,110 M228,122 C236,116 244,122 240,134 C236,144 224,142 226,130 C228,120 242,116 252,126 C256,134 256,140 258,140 C264,126 274,118 282,122 C288,126 286,138 294,140 C304,142 318,128 326,120 C334,114 338,122 330,130 C322,138 314,134 318,124 C324,114 342,138 370,132" fill="none" stroke="#2f1d24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="420" cy="54" r="20" fill="none" stroke="#8b4a62" stroke-width="1.4" opacity="0.55"/>
+  <circle cx="420" cy="54" r="15" fill="none" stroke="#8b4a62" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.55"/>
+  <text x="420" y="58" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#8b4a62" opacity="0.75">確認済</text>
+  <text x="60" y="186" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#9a828a">VERIFIED CAST INTERVIEW — KOTONE</text>
+</svg>

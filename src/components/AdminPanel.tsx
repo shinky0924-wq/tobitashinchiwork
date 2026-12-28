@@ -98,8 +98,8 @@ export default function AdminPanel({ onClose, onRefreshBlog, onRefreshSite }: Ad
   const [slug, setSlug] = useState('');
   const [category, setCategory] = useState<BlogArticle['category']>('beginner');
   const [summary, setSummary] = useState('');
-  const [eyeCatch, setEyeCatch] = useState('/images/col_beginner_guide_art_1787803245812.jpg');
-  const [authorName, setAuthorName] = useState('さくら');
+  const [eyeCatch, setEyeCatch] = useState('/images/advisor_illust_1798274663929.jpg');
+  const [authorName, setAuthorName] = useState('あおい');
   const [authorRole, setAuthorRole] = useState('女性サポートスタッフ');
   const [authorAvatar, setAuthorAvatar] = useState('👩‍💼');
   const [tagsInput, setTagsInput] = useState('');
@@ -664,7 +664,7 @@ export default function AdminPanel({ onClose, onRefreshBlog, onRefreshSite }: Ad
     setCategory('beginner');
     setSummary('');
     setEyeCatch('📝');
-    setAuthorName('さくら');
+    setAuthorName('あおい');
     setAuthorRole('女性サポートスタッフ');
     setAuthorAvatar('👩‍💼');
     setTagsInput('未経験歓迎, 飛田新地');
@@ -808,8 +808,8 @@ export default function AdminPanel({ onClose, onRefreshBlog, onRefreshSite }: Ad
     const topicPrompt = customTopic ? `特別テーマ・要望:「${customTopic}」` : "テーマは自由（未経験者向け、給料システム、身バレ対策などからバランスよく選んでください）";
     const requestedCategory = category || "all";
 
-    const singlePrompt = `あなたは飛田新地の女性向けサポート＆求人サイト「飛田ガールズ」のプロの編集者です。
-求職中の20代女性（未経験者が多い）が抱く、不安や疑問（身バレ対策、安全面、給料システム、実際の仕事の流れ、体入（体験入店）、生活・働き方など）を優しく丁寧に解消し、一歩踏み出す安心感を与える極めて高品質なコラム記事を日本語で作成してください。
+    const singlePrompt = `あなたは飛田新地の老舗料亭グループ直営公式採用サイト「飛田新地ワーク」のプロの編集者です。
+求職中の20歳以上の女性（未経験者が多い）が抱く、不安や疑問（身バレ対策、安全面、給料システム、実際の仕事の流れ、体入（体験入店）、生活・働き方など）を優しく丁寧に解消し、一歩踏み出す安心感を与える極めて高品質なコラム記事を日本語で作成してください（※直営求人のため「紹介」「あっせん」「斡旋」「仲介」という表現は一切使わないでください）。
 
 今回は、全リクエストのうち「${index + 1}番目」のコラム記事を1件だけ生成してください。
 ${requestedCategory !== "all" ? `カテゴリーは必ず「${requestedCategory}」にしてください。` : "カテゴリーは 'job', 'salary', 'beginner', 'experienced', 'interview', 'workstyle', 'shops', 'dorm', 'safety', 'beauty', 'faq' の中から適したものを1つ選択してください。"}
@@ -825,9 +825,9 @@ JSONスキーマ：
   "slug": "記事のタイトルを簡潔に英訳・ローマ字にし、半角小文字の英数字とハイフンのみで構成したURLスラッグ。末尾にランダムな文字列や日付は含めず、タイトルに即した意味のある英単語（3〜5単語程度）にしてください。（例：タイトルが「【身バレ防止】親や友達にバレずに働く4つの鉄則」なら「tobitashinchi-privacy-rules」や「work-without-revealing-identity」など）",
   "category": "'job' | 'salary' | 'beginner' | 'experienced' | 'interview' | 'workstyle' | 'shops' | 'dorm' | 'safety' | 'beauty' | 'faq' のいずれか1つ",
   "categoryLabel": "カテゴリーに応じた和名（仕事内容、給料・待遇、未経験、経験者、応募・面接、働き方、お店選び、寮・出稼ぎ、身バレ・安全、その他、FAQ）",
-  "summary": "一覧ページで表示される、記事の概要を2文程度で魅力的にまとめた紹介文",
+  "summary": "一覧ページで表示される、記事の概要を2文程度で魅力的にまとめたリード文",
   "author": {
-    "name": "さくら または ひまり または ゆい などの女性サポートスタッフ名、またはマネージャー木村",
+    "name": "あおい または こはる または ほのか などの女性サポートスタッフ名、またはマネージャー高橋",
     "role": "女性サポートスタッフ（歴8年） または 採用担当マネージャー などの役職",
     "avatar": "👩‍💼 または 👩‍💻 または 👩"
   },
@@ -955,166 +955,18 @@ JSONスキーマ：
 
     // Map properties and random eyecatch exactly like server.ts
     const premiumIllustrations = [
-      "/src/assets/images/col_age_looks_1783677859202.jpg",
-      "/src/assets/images/col_aroma_diffuser_1785381010_1785380691227.jpg",
-      "/src/assets/images/col_bank_envelope_1785381004_1785380605532.jpg",
-      "/src/assets/images/col_beauty_skincare_1785380345912.jpg",
-      "/src/assets/images/col_beginner_guide_1783677791058.jpg",
-      "/src/assets/images/col_cast_holiday_1783677895722.jpg",
-      "/src/assets/images/col_cherry_bloom_1783883726145.jpg",
-      "/src/assets/images/col_confidence_mirror_1785380357158.jpg",
-      "/src/assets/images/col_cozy_blanket_1785381375.jpg",
-      "/src/assets/images/col_cozy_room_93_1785507643387.jpg",
-      "/src/assets/images/col_daily_cash_53_1785495791484.jpg",
-      "/src/assets/images/col_daily_routine_51_1785495767020.jpg",
-      "/src/assets/images/col_daytime_shift_38_1785507316876.jpg",
-      "/src/assets/images/col_digital_calendar_1785380297293.jpg",
-      "/src/assets/images/col_discreet_commute_48_1785495730427.jpg",
-      "/src/assets/images/col_entrepreneur_girl_35_1785507303961.jpg",
-      "/src/assets/images/col_fluffy_slippers_1785381007_1785380647936.jpg",
-      "/src/assets/images/col_folding_fan_1785381006_1785380633214.jpg",
-      "/src/assets/images/col_foot_bath_1785381378.jpg",
-      "/src/assets/images/col_foot_bath_96_1785507695229.jpg",
-      "/src/assets/images/col_friendship_tea_1785380310316.jpg",
-      "/src/assets/images/col_gold_reward_50_1785495755977.jpg",
-      "/src/assets/images/col_gourmet_takoyaki_1785380270711.jpg",
-      "/src/assets/images/col_guardian_heart_52_1785495778194.jpg",
-      "/src/assets/images/col_herbal_tea_1785381373.jpg",
-      "/src/assets/images/col_herbal_tea_91_1785507611571.jpg",
-      "/src/assets/images/col_housing_support_1783677825592.jpg",
-      "/src/assets/images/col_hydrangea_vase_1785381003_1785380592566.jpg",
-      "/src/assets/images/col_ill_age_looks_1783884287024.jpg",
-      "/src/assets/images/col_ill_beauty_lifestyle_1783912347430.jpg",
-      "/src/assets/images/col_ill_beginner_guide_1783884225541.jpg",
-      "/src/assets/images/col_ill_cast_holiday_1783884322866.jpg",
-      "/src/assets/images/col_ill_cherry_bloom_1783884503300.jpg",
-      "/src/assets/images/col_ill_gold_bubble_1783913188809.jpg",
-      "/src/assets/images/col_ill_housing_support_1783884256462.jpg",
-      "/src/assets/images/col_ill_interview_guide_1783884267011.jpg",
-      "/src/assets/images/col_ill_kimono_magic_1783884424450.jpg",
-      "/src/assets/images/col_ill_kimono_makeup_1783884356215.jpg",
-      "/src/assets/images/col_ill_makeup_vanity_1783884445492.jpg",
-      "/src/assets/images/col_ill_mental_support_1783884376739.jpg",
-      "/src/assets/images/col_ill_non_alcoholic_1783884312890.jpg",
-      "/src/assets/images/col_ill_obachan_role_1783884412493.jpg",
-      "/src/assets/images/col_ill_one_day_flow_1783884401530.jpg",
-      "/src/assets/images/col_ill_privacy_guide_1783884246291.jpg",
-      "/src/assets/images/col_ill_privacy_smart_1783884436471.jpg",
-      "/src/assets/images/col_ill_relax_spa_1783884493332.jpg",
-      "/src/assets/images/col_ill_safe_entrance_1783884460416.jpg",
-      "/src/assets/images/col_ill_safety_security_1783884343829.jpg",
-      "/src/assets/images/col_ill_salary_system_1783884234635.jpg",
-      "/src/assets/images/col_ill_search_words_1783884385779.jpg",
-      "/src/assets/images/col_ill_short_term_1783884332841.jpg",
-      "/src/assets/images/col_ill_smart_planner_1783884470546.jpg",
-      "/src/assets/images/col_ill_tax_guide_1783884296268.jpg",
-      "/src/assets/images/col_ill_trial_guide_1783884277032.jpg",
-      "/src/assets/images/col_ill_weekend_shift_1783884365752.jpg",
-      "/src/assets/images/col_ill_welcome_gift_1783884481747.jpg",
-      "/src/assets/images/col_incognito_cute_55_1785495817237.jpg",
-      "/src/assets/images/col_interview_guide_1783677837312.jpg",
-      "/src/assets/images/col_kimono_magic_1783748310784.jpg",
-      "/src/assets/images/col_kimono_makeup_1783677929197.jpg",
-      "/src/assets/images/col_makeup_vanity_1783883669976.jpg",
-      "/src/assets/images/col_mental_relax_63_1785509298139.jpg",
-      "/src/assets/images/col_mental_support_1783677954070.jpg",
-      "/src/assets/images/col_mocktail_toast_95_1785507679077.jpg",
-      "/src/assets/images/col_morning_coffee_1785381002_1785380579731.jpg",
-      "/src/assets/images/col_non_alcoholic_1783677885472.jpg",
-      "/src/assets/images/col_obachan_role_1783748297250.jpg",
-      "/src/assets/images/col_obi_ribbon_89_1785507575434.jpg",
-      "/src/assets/images/col_one_day_flow_1783748283731.jpg",
-      "/src/assets/images/col_pancake_cafe_1785381370662.jpg",
-      "/src/assets/images/col_peony_mirror_1785381008_1785380660996.jpg",
-      "/src/assets/images/col_planner_dreams_94_1785507661072.jpg",
-      "/src/assets/images/col_popular_cast_26_1785509281369.jpg",
-      "/src/assets/images/col_privacy_guide_1783677816084.jpg",
-      "/src/assets/images/col_privacy_shield_47_1785495714291.jpg",
-      "/src/assets/images/col_privacy_smart_1783883659536.jpg",
-      "/src/assets/images/col_relax_bath_1785380379937.jpg",
-      "/src/assets/images/col_relax_spa_1783883716832.jpg",
-      "/src/assets/images/col_resort_stay_46_1785507334215.jpg",
-      "/src/assets/images/col_safe_entrance_1783883680643.jpg",
-      "/src/assets/images/col_safety_security_1783677920159.jpg",
-      "/src/assets/images/col_salary_system_1783677804535.jpg",
-      "/src/assets/images/col_savings_chart_56_1785495838818.jpg",
-      "/src/assets/images/col_savings_jar_1785381372.jpg",
-      "/src/assets/images/col_savings_jar_90_1785507594531.jpg",
-      "/src/assets/images/col_savings_ribbon_1785380323578.jpg",
-      "/src/assets/images/col_search_words_1783677965204.jpg",
-      "/src/assets/images/col_seasonal_kimono_1785380285577.jpg",
-      "/src/assets/images/col_secret_account_49_1785495743866.jpg",
-      "/src/assets/images/col_short_term_1783677909352.jpg",
-      "/src/assets/images/col_skincare_bottles_1785381374.jpg",
-      "/src/assets/images/col_skincare_glow_92_1785507628390.jpg",
-      "/src/assets/images/col_smart_planner_1783883692671.jpg",
-      "/src/assets/images/col_sparkling_juice_1785381377.jpg",
-      "/src/assets/images/col_star_necklace_97_1785507710568.jpg",
-      "/src/assets/images/col_star_pendant_1785381379.jpg",
-      "/src/assets/images/col_starlit_moon_1785381005_1785380618892.jpg",
-      "/src/assets/images/col_starry_window_1785380333938.jpg",
-      "/src/assets/images/col_stationery_notebook_1785381376.jpg",
-      "/src/assets/images/col_strawberry_parfait_1785381001_1785380565566.jpg",
-      "/src/assets/images/col_tax_guide_1783677870446.jpg",
-      "/src/assets/images/col_travel_map_1785380368965.jpg",
-      "/src/assets/images/col_trial_guide_1783677848466.jpg",
-      "/src/assets/images/col_trial_step_57_1785495851341.jpg",
-      "/src/assets/images/col_vintage_camera_1785381009_1785380673843.jpg",
-      "/src/assets/images/col_weekend_shift_1783677940789.jpg",
-      "/src/assets/images/col_welcome_booklet_54_1785495804984.jpg",
-      "/src/assets/images/col_welcome_gift_1783883703745.jpg",
-      "/src/assets/images/col_yukata_ribbon_1785381371.jpg",
-      "/src/assets/images/new_col_cherry_tea_1785378552865.jpg",
-      "/src/assets/images/new_col_coffee_laptop_1785378489412.jpg",
-      "/src/assets/images/new_col_cozy_sofa_1785378602940.jpg",
-      "/src/assets/images/new_col_gold_piggy_1785378525722.jpg",
-      "/src/assets/images/new_col_hair_salon_1785378540259.jpg",
-      "/src/assets/images/new_col_heart_shield_1785378576575.jpg",
-      "/src/assets/images/new_col_luggage_travel_1785378592409.jpg",
-      "/src/assets/images/new_col_makeup_bag_1785378503353.jpg",
-      "/src/assets/images/new_col_night_city_1785378564307.jpg",
-      "/src/assets/images/new_col_train_commute_1785378515110.jpg",
-      "/src/assets/images/premium_beauty_mirror_illust_1783983011517.jpg",
-      "/src/assets/images/premium_cafe_study_illust_1783982999931.jpg",
-      "/src/assets/images/premium_cat_mascot_illust_1783983070646.jpg",
-      "/src/assets/images/premium_comfy_bedroom_illust_1783983257261.jpg",
-      "/src/assets/images/premium_cute_chat_illust_1783983111499.jpg",
-      "/src/assets/images/premium_cute_desk_illust_1783983276314.jpg",
-      "/src/assets/images/premium_cute_outfit_illust_1783982989517.jpg",
-      "/src/assets/images/premium_dorm_life_illust_1783982967926.jpg",
-      "/src/assets/images/premium_flower_vase_illust_1783983192676.jpg",
-      "/src/assets/images/premium_kimono_dress_illust_1783983134104.jpg",
-      "/src/assets/images/premium_lucky_keys_illust_1783983202689.jpg",
-      "/src/assets/images/premium_luxury_shopping_illust_1783983163266.jpg",
-      "/src/assets/images/premium_mentor_advice_illust_1783983212274.jpg",
-      "/src/assets/images/premium_morning_breakfast_illust_1783983222167.jpg",
-      "/src/assets/images/premium_nail_art_illust_1783983247884.jpg",
-      "/src/assets/images/premium_onsen_spa_illust_1783983059885.jpg",
-      "/src/assets/images/premium_peaceful_yoga_illust_1783983173190.jpg",
-      "/src/assets/images/premium_piggy_bank_illust_1783983266778.jpg",
-      "/src/assets/images/premium_planner_flow_illust_1783983081126.jpg",
-      "/src/assets/images/premium_rainy_boots_illust_1783983237954.jpg",
-      "/src/assets/images/premium_relaxing_spa_illust_1783983152487.jpg",
-      "/src/assets/images/premium_safety_heart_illust_1783983030211.jpg",
-      "/src/assets/images/premium_smart_finance_illust_1783983021235.jpg",
-      "/src/assets/images/premium_spring_umbrella_illust_1783983092350.jpg",
-      "/src/assets/images/premium_support_hands_illust_1783982978701.jpg",
-      "/src/assets/images/premium_tea_time_illust_1783983101716.jpg",
-      "/src/assets/images/premium_warm_fireplace_illust_1783983182824.jpg",
-      "/src/assets/images/premium_welcome_door_illust_1783983123541.jpg",
-      "/src/assets/images/premium_women_friends_illust_1783983040476.jpg",
-      "/src/assets/images/test_illustration_1783978015138.jpg",
-      "/src/assets/images/tobita_advisor_avatar_1782370695372.jpg",
-      "/src/assets/images/sakura_advisor_portrait_1788920514818.jpg",
-      "/src/assets/images/tobita_cast_one_1781787976936.jpg",
-      "/src/assets/images/tobita_cast_one_real_1782374824918.jpg",
-      "/src/assets/images/tobita_cast_three_1781788006133.jpg",
-      "/src/assets/images/tobita_cast_three_real_1782374857559.jpg",
-      "/src/assets/images/tobita_cast_two_1781787990991.jpg",
-      "/src/assets/images/tobita_cast_two_real_1782374841336.jpg",
-      "/src/assets/images/tobita_dream_hero_banner_1782557055526.jpg",
-      "/src/assets/images/tobita_soft_hero_1782370495398.jpg",
-      "/src/assets/images/tobita_streetscape_1782370386330.jpg"
+      "/images/ryotei_lantern_illust_1798274666599.jpg",
+      "/images/hero_banner_illust_1798274663728.jpg",
+      "/images/advisor_illust_1798274663929.jpg",
+      "/images/cast_illust_one_1798274663575.jpg",
+      "/images/cast_illust_two_1798274666445.jpg",
+      "/images/cast_illust_three_1798274666438.jpg",
+      "/images/guide_salary_illust_1798289051660.jpg",
+      "/images/guide_dorm_illust_1798289054657.jpg",
+      "/images/guide_safety_illust_1798289055979.jpg",
+      "/images/guide_flow_illust_1798289056171.jpg",
+      "/images/guide_line_illust_1798289058122.jpg",
+      "/images/guide_editorial_illust_1798289059036.jpg"
     ];
 
     let maxId = 0;
@@ -1181,7 +1033,7 @@ JSONスキーマ：
       summary: art.summary || "AIによって自動生成された最新のコラム記事です。",
       eyeCatch: chosenEyeCatch,
       author: {
-        name: art.author?.name || "さくら",
+        name: art.author?.name || "あおい",
         role: art.author?.role || "女性サポートスタッフ",
         avatar: art.author?.avatar || "👩‍💼"
       },
@@ -1711,7 +1563,7 @@ export function saveArticles(articles: BlogArticle[]) {
                   <label className="block text-xs font-bold text-on-surface-variant mb-1">監修スタッフ名</label>
                   <input
                     type="text"
-                    placeholder="さくら"
+                    placeholder="あおい"
                     value={authorName}
                     onChange={(e) => setAuthorName(e.target.value)}
                     className="w-full px-4 py-2 bg-surface border border-outline-variant rounded-2xl focus:outline-none focus:ring-1 focus:ring-secondary focus:border-secondary text-sm"
@@ -1733,7 +1585,7 @@ export function saveArticles(articles: BlogArticle[]) {
                 <label className="block text-xs font-bold text-on-surface-variant mb-1">コラムの要約（一覧画面で表示）</label>
                 <textarea
                   rows={3}
-                  placeholder="コラムの概要や引き付ける紹介文を2〜3文で記述してください。"
+                  placeholder="コラムの概要や興味を引くリード文を2〜3文で記述してください。"
                   value={summary}
                   onChange={(e) => setSummary(e.target.value)}
                   className="w-full px-4 py-2 bg-surface border border-outline-variant rounded-2xl focus:outline-none focus:ring-1 focus:ring-secondary focus:border-secondary text-sm resize-none"
@@ -2016,7 +1868,7 @@ export function saveArticles(articles: BlogArticle[]) {
                     <BookOpen size={12} />
                     コラム管理システム (CMS)
                   </span>
-                  <h2 className="text-2xl font-bold text-[#2c1a1e] mt-1.5 font-sans">飛田ガールズ コラムダッシュボード</h2>
+                  <h2 className="text-2xl font-bold text-[#2c1a1e] mt-1.5 font-sans">飛田新地ワーク コラムダッシュボード</h2>
                   <p className="text-xs text-on-surface-variant mt-1">
                     現在登録されているすべてのコラムをリアルタイムで追加・変更・削除できます。
                   </p>
@@ -2129,7 +1981,7 @@ export function saveArticles(articles: BlogArticle[]) {
                             AIコラム自動生成パネル
                           </h3>
                           <p className="text-[11px] text-on-surface-variant mt-0.5 leading-relaxed">
-                            高品質なサポート・紹介コラムを、一括で自動生成して瞬時にデータベースへ公開・保存します。
+                            高品質なサポート・解説コラムを、一括で自動生成して瞬時にデータベースへ公開・保存します。
                           </p>
                         </div>
                       </div>
@@ -2323,7 +2175,7 @@ export function saveArticles(articles: BlogArticle[]) {
                             <span className="text-[10px] text-secondary font-extrabold tracking-wider uppercase">HOW IT WORKS</span>
                             <h4 className="text-xs font-bold text-[#2c1a1e] mt-1">安心安全な自動生成</h4>
                             <p className="text-[10px] text-on-surface-variant mt-1.5 leading-relaxed">
-                              飛田ガールズのコンセプトに基づき、未経験の女性が知りたい情報、ノルマなし、飲酒強要なし、1日体入のメリットなどを自動で盛り込んだSEOに強い記事を作成します。アイキャッチ画像には本番用の厳選イラストを自動でセットします。
+                              飛田新地ワークのコンセプトに基づき、未経験の女性が知りたい情報、ノルマなし、飲酒強要なし、1日体入のメリットなどを自動で盛り込んだSEOに強い記事を作成します。アイキャッチ画像には本番用の厳選イラストを自動でセットします。
                             </p>
                           </div>
                           
@@ -3174,7 +3026,7 @@ export function saveArticles(articles: BlogArticle[]) {
             </p>
             <div className="space-y-3">
               <button
-                onClick={() => handleDownloadFile('/tobita-girls-website-release.zip', 'tobita-girls-website-release.zip', setIsDownloadingWeb)}
+                onClick={() => handleDownloadFile('/tobitashinchiwork-website-release.zip', 'tobitashinchiwork-website-release.zip', setIsDownloadingWeb)}
                 disabled={isDownloadingWeb}
                 className="w-full py-3 bg-secondary hover:bg-opacity-95 text-white font-bold rounded-2xl text-xs shadow-md shadow-secondary/10 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-50"
               >
@@ -3182,7 +3034,7 @@ export function saveArticles(articles: BlogArticle[]) {
                 {isDownloadingWeb ? 'ダウンロード中...' : '本番公開用ウェブサイトZIP (HTML/CSS)'}
               </button>
               <button
-                onClick={() => handleDownloadFile('/tobita-girls-source-code.zip', 'tobita-girls-source-code.zip', setIsDownloadingSource)}
+                onClick={() => handleDownloadFile('/tobitashinchiwork-source-code.zip', 'tobitashinchiwork-source-code.zip', setIsDownloadingSource)}
                 disabled={isDownloadingSource}
                 className="w-full py-3 bg-white border border-outline-variant hover:bg-rose-50 font-bold text-on-surface rounded-2xl text-xs transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-50"
               >

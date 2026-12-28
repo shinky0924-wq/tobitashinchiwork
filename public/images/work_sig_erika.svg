@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffcf8"/>
+      <stop offset="100%" stop-color="#f7efe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="220" rx="16" fill="url(#paper)"/>
+  <rect x="12" y="12" width="456" height="196" rx="12" fill="none" stroke="#e6d5cc" stroke-width="1.5"/>
+  <line x1="60" y1="162" x2="420" y2="162" stroke="#e9dbd3" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M115,120 C130,85 165,75 182,82 C160,92 135,105 128,125 C148,122 172,118 188,118 M122,152 C142,148 168,145 190,140 M198,138 C206,118 214,108 220,115 C224,120 218,136 226,138 C236,139 246,120 250,112 M255,102 L255,102 M252,118 C252,128 250,138 258,138 C268,138 278,108 286,86 C282,112 278,132 276,140 M280,124 C290,112 302,106 308,110 C298,118 288,126 284,128 C292,134 300,140 310,139 C322,138 334,116 344,114 C350,113 352,124 344,132 C336,140 326,136 330,124 C334,114 348,114 352,128 C355,137 368,139 385,132" fill="none" stroke="#2f1d24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="420" cy="54" r="20" fill="none" stroke="#9d435b" stroke-width="1.4" opacity="0.55"/>
+  <circle cx="420" cy="54" r="15" fill="none" stroke="#9d435b" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.55"/>
+  <text x="420" y="58" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#9d435b" opacity="0.75">確認済</text>
+  <text x="60" y="186" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#9a828a">VERIFIED CAST INTERVIEW — ERIKA</text>
+</svg>

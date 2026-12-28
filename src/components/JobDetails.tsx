@@ -79,24 +79,24 @@ export default function JobDetails({ content, onCtaclickWithData, onNavigateRequ
         {/* 4-Column Primary Specification Summary */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs mb-8">
           <div className="p-4 bg-rose-50/40 rounded-2xl border border-rose-100/70 shadow-2xs">
-            <span className="text-[10px] text-zinc-500 font-bold block mb-1">給与システム</span>
-            <p className="font-bold text-zinc-900 text-base">15分5000円</p>
-            <p className="text-[11px] text-rose-600 font-bold mt-1">売上50%完全バック・即日全額日払い</p>
+            <span className="text-[10px] text-zinc-500 font-bold block mb-1">報酬システム</span>
+            <p className="font-bold text-zinc-900 text-base">15分 5,000円〜</p>
+            <p className="text-[11px] text-rose-600 font-bold mt-1">売上50%バック・退勤時に全額手渡し</p>
           </div>
           <div className="p-4 bg-rose-50/40 rounded-2xl border border-rose-100/70 shadow-2xs">
             <span className="text-[10px] text-zinc-500 font-bold block mb-1">応募資格</span>
-            <p className="font-bold text-zinc-900 text-base">20歳以上の女性</p>
-            <p className="text-[11px] text-rose-600 font-bold mt-1">※組合規約により20歳未満不可</p>
+            <p className="font-bold text-zinc-900 text-base">満20歳以上の女性</p>
+            <p className="text-[11px] text-rose-600 font-bold mt-1">※組合規約により20歳未満・高校生不可</p>
           </div>
           <div className="p-4 bg-rose-50/40 rounded-2xl border border-rose-100/70 shadow-2xs">
             <span className="text-[10px] text-zinc-500 font-bold block mb-1">勤務シフト</span>
             <p className="font-bold text-zinc-900 text-base">10:00〜24:00 自由</p>
-            <p className="text-[11px] text-zinc-600 mt-1">週1日〜・短時間・朝シフト（10:00〜17:00）大歓迎</p>
+            <p className="text-[11px] text-zinc-600 mt-1">週1日〜・短時間・昼シフト（10:00〜17:00）歓迎</p>
           </div>
           <div className="p-4 bg-rose-50/40 rounded-2xl border border-rose-100/70 shadow-2xs">
             <span className="text-[10px] text-zinc-500 font-bold block mb-1">身バレ・安全対策</span>
-            <p className="font-bold text-zinc-900 text-base">ネット写真ゼロ (100%)</p>
-            <p className="text-[11px] text-emerald-600 font-bold mt-1">完全源氏名・街全体撮影禁止</p>
+            <p className="font-bold text-zinc-900 text-base">Web写真掲載ゼロ</p>
+            <p className="text-[11px] text-emerald-600 font-bold mt-1">完全源氏名・街全体が撮影禁止</p>
           </div>
         </div>
 
@@ -107,24 +107,24 @@ export default function JobDetails({ content, onCtaclickWithData, onNavigateRequ
               <div className="flex items-center gap-2 mb-1.5 flex-wrap">
                 <span className="inline-flex items-center gap-1 bg-rose-600 text-white text-[11px] font-black px-2.5 py-0.5 rounded-full shadow-2xs">
                   <LucideIcon name="Sparkles" size={12} />
-                  実際のお仕事内容
+                  お仕事の流れ
                 </span>
-                <span className="text-xs font-bold text-rose-800">未経験でも安心のシンプルなおもてなし</span>
+                <span className="text-xs font-bold text-rose-800">未経験の方でも覚えやすいシンプルなおもてなし</span>
               </div>
               <h3 className="font-display font-extrabold text-lg sm:text-2xl text-zinc-900 leading-snug">
-                玄関に座って笑顔で手を振るだけ！
+                玄関先で笑顔を向けるところからスタート！
                 <span className="text-rose-600 block sm:inline sm:ml-2 text-base sm:text-xl font-bold">
-                  声掛けや呼び込みは仲居さんにお任せ
+                  お客様への声掛けは仲居さんがすべて担当
                 </span>
               </h3>
             </div>
             <div className="self-start md:self-auto shrink-0 bg-white px-3.5 py-1.5 rounded-xl border border-rose-200 text-xs text-rose-700 font-bold shadow-2xs">
-              お酒一切不要・営業LINEゼロ
+              お酒なし・営業連絡ゼロ
             </div>
           </div>
 
           <p className="text-xs sm:text-sm text-zinc-700 leading-relaxed mb-6 font-medium">
-            飛田新地の料亭接客はとてもシンプル。可愛い衣装（浴衣やドレス）を着て玄関の上がり框（座敷）にちょこんと座り、通りを歩くお客様に笑顔で手を振ったりアイコンタクトをとるのが最初のお仕事です。呼び込みや客引きはお隣に座るベテランの仲居さん（おばちゃん）が全て行うため、女の子が声を張ったり営業トークをする必要は一切ありません。
+            飛田新地ワークの直営料亭でのお仕事はとてもシンプルです。お気に入りのドレスや浴衣に着替えたら、明るい玄関のお座敷に座って、通りを歩くお客さまににこっと笑顔を向けるだけ。呼び込みや料金の説明は隣にいるベテランの仲居さんが全部やってくれるので、自分から大きな声を出したり営業トークをしたりする必要はまったくありません。
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
@@ -132,14 +132,14 @@ export default function JobDetails({ content, onCtaclickWithData, onNavigateRequ
               <div>
                 <div className="flex items-center gap-2 mb-2.5">
                   <span className="w-6 h-6 rounded-full bg-rose-600 text-white font-black text-xs flex items-center justify-center shrink-0">1</span>
-                  <h4 className="font-bold text-zinc-900 text-sm">玄関で座って笑顔で手を振る</h4>
+                  <h4 className="font-bold text-zinc-900 text-sm">玄関に座って笑顔でお出迎え</h4>
                 </div>
                 <p className="text-zinc-600 leading-relaxed text-xs">
-                  ライトアップされた玄関の上がり框に座ります。前を通るお客様と目が合ったら、にこっと笑顔で小さく手を振ったり優しく会釈するだけでOK。
+                  明るい玄関のお座敷に座って、通りかかるお客さまと目が合ったらニコッと笑ったり、軽く手を振ったりするだけです。
                 </p>
               </div>
               <div className="mt-3 pt-3 border-t border-rose-50 text-[11px] text-rose-700 font-bold">
-                ※無理に声を出す必要はありません
+                ※自分から大きな声を出す必要はありません
               </div>
             </div>
 
@@ -147,14 +147,14 @@ export default function JobDetails({ content, onCtaclickWithData, onNavigateRequ
               <div>
                 <div className="flex items-center gap-2 mb-2.5">
                   <span className="w-6 h-6 rounded-full bg-rose-600 text-white font-black text-xs flex items-center justify-center shrink-0">2</span>
-                  <h4 className="font-bold text-zinc-900 text-sm">呼び込み・客引きは仲居さん</h4>
+                  <h4 className="font-bold text-zinc-900 text-sm">声掛けやご案内は仲居さんにお任せ</h4>
                 </div>
                 <p className="text-zinc-600 leading-relaxed text-xs">
-                  「お兄さん寄ってって〜」などの通りへの声掛けや料金のご案内は、お隣の仲居さん（おばちゃん）が巧みな話術で全て代行してくれます。
+                  お客さまへの声掛けや料金のご案内は、頼れるベテラン仲居さんが上手に進めてくれるので安心です。
                 </p>
               </div>
               <div className="mt-3 pt-3 border-t border-rose-50 text-[11px] text-emerald-700 font-bold">
-                ※女の子の客引き営業ノルマはゼロ
+                ※営業ノルマや指名争いは一切ゼロ
               </div>
             </div>
 
@@ -162,14 +162,14 @@ export default function JobDetails({ content, onCtaclickWithData, onNavigateRequ
               <div>
                 <div className="flex items-center gap-2 mb-2.5">
                   <span className="w-6 h-6 rounded-full bg-rose-600 text-white font-black text-xs flex items-center justify-center shrink-0">3</span>
-                  <h4 className="font-bold text-zinc-900 text-sm">15〜20分のおもてなし</h4>
+                  <h4 className="font-bold text-zinc-900 text-sm">15〜20分の落ち着いた個室おもてなし</h4>
                 </div>
                 <p className="text-zinc-600 leading-relaxed text-xs">
-                  入店が決まったらお部屋（2階個室）へご案内。お茶やお菓子をお出しし、世間話をしながら過ごします。お酒不要＆時間通りきっちり終了。
+                  お店に入ったら2階の和室へご案内し、お茶やお菓子を出して穏やかに過ごします。お酒は一切なく、時間どおりに終わります。
                 </p>
               </div>
               <div className="mt-3 pt-3 border-t border-rose-50 text-[11px] text-rose-700 font-bold">
-                ※重労働のお風呂掃除なども一切なし
+                ※片付けやお掃除も仲居さんがやってくれます
               </div>
             </div>
           </div>

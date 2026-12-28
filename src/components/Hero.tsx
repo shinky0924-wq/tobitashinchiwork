@@ -87,7 +87,7 @@ export default function Hero({ content, onCtaclick, onBlogClick, articles, onArt
           <div className="relative bg-white p-3 rounded-[28px] sm:rounded-[36px] shadow-2xl border border-rose-50/50 overflow-hidden transform hover:scale-[1.01] transition-transform duration-500">
             <img 
               src={HERO_IMAGE_URL} 
-              alt="飛田新地のお仕事・料亭直営求人で夢を叶える場所" 
+              alt="飛田新地ワーク・老舗料亭グループの直営求人" 
               className="w-full h-auto rounded-[20px] sm:rounded-[28px] object-cover aspect-[16/9] object-center bg-gray-100"
               decoding="async"
               fetchPriority="high"
@@ -99,7 +99,7 @@ export default function Hero({ content, onCtaclick, onBlogClick, articles, onArt
                 const target = e.currentTarget;
                 if (!target.dataset.triedFallback) {
                   target.dataset.triedFallback = '1';
-                  target.src = '/images/tobita_dream_hero_banner_1782557055526.jpg';
+                  target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
                 } else {
                   target.onerror = null;
                 }
@@ -108,9 +108,9 @@ export default function Hero({ content, onCtaclick, onBlogClick, articles, onArt
             
             {/* Overlapping Glassmorphism Stamp */}
             <div className="absolute bottom-6 right-6 md:bottom-8 md:right-8 bg-white/95 backdrop-blur-md p-3 md:p-4 rounded-xl md:rounded-2xl shadow-xl border border-rose-100 flex flex-col items-center z-10">
-              <span className="text-secondary font-extrabold text-xs md:text-sm tracking-widest uppercase mb-0.5">飛田新地で</span>
+              <span className="text-secondary font-extrabold text-xs md:text-sm tracking-widest uppercase mb-0.5">料亭直営</span>
               <span className="text-secondary-container font-extrabold text-sm md:text-xl tracking-normal text-[#a13762]">
-                夢を叶えよう！
+                安心スタート！
               </span>
             </div>
           </div>
@@ -137,7 +137,7 @@ export default function Hero({ content, onCtaclick, onBlogClick, articles, onArt
               
               <h3 className="font-sans font-extrabold text-sm md:text-base text-secondary mb-4 flex items-center gap-2 border-b border-rose-100 pb-3">
                 <span className="bg-secondary text-white text-[9px] tracking-wider px-2 py-0.5 rounded-md font-black">RECOMMEND</span>
-                <span className="bg-gradient-to-r from-secondary to-[#a13762] bg-clip-text text-transparent font-black">人気のお仕事コラム（おすすめ5選）</span>
+                <span className="bg-gradient-to-r from-secondary to-[#a13762] bg-clip-text text-transparent font-black">よく読まれているお仕事ガイド（厳選5記事）</span>
               </h3>
               
               <div className="flex flex-col gap-2.5">

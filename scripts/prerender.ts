@@ -41,37 +41,32 @@ async function runPrerender() {
   writeHtml(path.join(distDir, 'index.html'), home.html);
   count++;
 
-  // 2. Pre-render every blog article
+  // 2. Pre-render every column article
   for (const article of articles) {
     if (!article.slug) continue;
-    const url = `/blog/${article.slug}`;
+    const url = `/column/${article.slug}`;
     const { html } = injectSeoMetadata(template, url);
-    writeHtml(path.join(distDir, 'blog', article.slug, 'index.html'), html);
-    writeHtml(path.join(distDir, 'blog', `${article.slug}.html`), html);
+    writeHtml(path.join(distDir, 'column', article.slug, 'index.html'), html);
+    writeHtml(path.join(distDir, 'column', `${article.slug}.html`), html);
     count++;
   }
 
-  // 3. Pre-render Blog Index
-  const blogList = injectSeoMetadata(template, '/blog');
-  writeHtml(path.join(distDir, 'blog', 'index.html'), blogList.html);
-  writeHtml(path.join(distDir, 'blog.html'), blogList.html);
+  // 3. Pre-render Column Index
+  const columnList = injectSeoMetadata(template, '/column');
+  writeHtml(path.join(distDir, 'column', 'index.html'), columnList.html);
+  writeHtml(path.join(distDir, 'column.html'), columnList.html);
   count++;
 
-  // 4. Pre-render About and Company
-  const about = injectSeoMetadata(template, '/about');
-  writeHtml(path.join(distDir, 'about', 'index.html'), about.html);
-  writeHtml(path.join(distDir, 'about.html'), about.html);
-  count++;
-
+  // 4. Pre-render Company (About)
   const company = injectSeoMetadata(template, '/company');
   writeHtml(path.join(distDir, 'company', 'index.html'), company.html);
   writeHtml(path.join(distDir, 'company.html'), company.html);
   count++;
 
-  // 5. Pre-render FAQ Index & all 8 Category pages
-  const faq = injectSeoMetadata(template, '/faq');
-  writeHtml(path.join(distDir, 'faq', 'index.html'), faq.html);
-  writeHtml(path.join(distDir, 'faq.html'), faq.html);
+  // 5. Pre-render Questions (FAQ) Index & all 8 Category pages
+  const faq = injectSeoMetadata(template, '/questions');
+  writeHtml(path.join(distDir, 'questions', 'index.html'), faq.html);
+  writeHtml(path.join(distDir, 'questions.html'), faq.html);
   count++;
 
   const faqCategories = [
@@ -79,16 +74,16 @@ async function runPrerender() {
     'privacy', 'dorm', 'wwork', 'leaving'
   ];
   for (const cat of faqCategories) {
-    const faqCatPage = injectSeoMetadata(template, `/faq/${cat}`);
-    writeHtml(path.join(distDir, 'faq', cat, 'index.html'), faqCatPage.html);
-    writeHtml(path.join(distDir, 'faq', `${cat}.html`), faqCatPage.html);
+    const faqCatPage = injectSeoMetadata(template, `/questions/${cat}`);
+    writeHtml(path.join(distDir, 'questions', cat, 'index.html'), faqCatPage.html);
+    writeHtml(path.join(distDir, 'questions', `${cat}.html`), faqCatPage.html);
     count++;
   }
 
-  // 6. Pre-render Compare Main & all 8 Category pages
-  const compare = injectSeoMetadata(template, '/compare');
-  writeHtml(path.join(distDir, 'compare', 'index.html'), compare.html);
-  writeHtml(path.join(distDir, 'compare.html'), compare.html);
+  // 6. Pre-render Diagnosis (Compare) Main & all 8 Category pages
+  const compare = injectSeoMetadata(template, '/diagnosis');
+  writeHtml(path.join(distDir, 'diagnosis', 'index.html'), compare.html);
+  writeHtml(path.join(distDir, 'diagnosis.html'), compare.html);
   count++;
 
   const compareSlugs = [
@@ -96,17 +91,17 @@ async function runPrerender() {
     'dormitory', 'double-work', 'age-20s', 'age-30s'
   ];
   for (const slug of compareSlugs) {
-    const compPage = injectSeoMetadata(template, `/compare/${slug}`);
-    writeHtml(path.join(distDir, 'compare', slug, 'index.html'), compPage.html);
-    writeHtml(path.join(distDir, 'compare', `${slug}.html`), compPage.html);
+    const compPage = injectSeoMetadata(template, `/diagnosis/${slug}`);
+    writeHtml(path.join(distDir, 'diagnosis', slug, 'index.html'), compPage.html);
+    writeHtml(path.join(distDir, 'diagnosis', `${slug}.html`), compPage.html);
     count++;
   }
 
-  // 7. Pre-render Topic Clusters (11 routes including interview)
+  // 7. Pre-render Topic Clusters (11 new guide routes)
   const topics = [
-    'job', 'salary', 'beginner', 'experienced',
-    'requirements', 'flow', 'interview', 'workstyle',
-    'shops', 'dorm', 'safety'
+    'work-guide', 'pay-system', 'first-time', 'transfer',
+    'entry-rules', 'perks', 'trial-flow', 'shift-style',
+    'area-guide', 'living-support', 'privacy-safety'
   ];
   for (const t of topics) {
     const topicPage = injectSeoMetadata(template, `/${t}`);
@@ -115,57 +110,12 @@ async function runPrerender() {
     count++;
   }
 
-  // 8. Generate static HTML redirects for legacy URLs (ensures static hosts like GitHub Pages / Cloudflare 301 properly)
-  const legacyRedirects: Record<string, string> = {
-    '/blog/tobitashinchi-dormitory-lifestyle-support': '/blog/tobitashinchi-housing-support',
-    '/blog/tobitashinchi-tax-declaration-guide': '/blog/tobitashinchi-tax-guide',
-    '/blog/tobitashinchi-privacy-alibi-support': '/blog/tobitashinchi-identity-alibi-safety-measures',
-    '/blog/tobitashinchi-physical-mental-care-guide': '/blog/tobitashinchi-stamina-mental-care-100k',
-    '/blog/tobitashinchi-fake-job-scout-warning': '/blog/tobitashinchi-scout-fraud-avoidance-safe-recruitment',
-    '/blog/tobitashinchi-daily-work-routine-guide': '/blog/tobitashinchi-daily-schedule-work-flow-detail',
-    '/comparison': '/compare',
-    '/target-categories': '/compare',
-    '/target-jobs': '/compare',
-    '/categories': '/compare',
-    '/company': '/about',
-  };
-
-  for (const [fromPath, toPath] of Object.entries(legacyRedirects)) {
-    const fullDest = `https://tobitashinchi-recruit.com${toPath}`;
-    const redirectHtml = `<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <title>ページ移動のお知らせ｜飛田ガールズ</title>
-  <meta http-equiv="refresh" content="0;url=${fullDest}">
-  <link rel="canonical" href="${fullDest}">
-  <meta name="robots" content="noindex, follow">
-  <script>location.replace(${JSON.stringify(fullDest)});</script>
-</head>
-<body style="font-family: sans-serif; text-align: center; padding: 50px 20px;">
-  <p>ページが移動しました。<br><a href="${fullDest}">自動的に移動しない場合はこちらをクリックしてください。</a></p>
-</body>
-</html>`;
-    const cleanFrom = fromPath.replace(/^\//, '');
-    writeHtml(path.join(distDir, cleanFrom, 'index.html'), redirectHtml);
-    writeHtml(path.join(distDir, `${cleanFrom}.html`), redirectHtml);
-    count++;
-  }
-
-  // 9. Ensure _redirects in dist
-  const rootRedirects = path.join(process.cwd(), '_redirects');
-  if (fs.existsSync(rootRedirects)) {
-    fs.copyFileSync(rootRedirects, path.join(distDir, '_redirects'));
-  }
-
-  // 10. Ensure sitemap and robots in dist
-  const sitemapSrc = path.join(process.cwd(), 'public', 'sitemap.xml');
-  if (fs.existsSync(sitemapSrc)) {
-    fs.copyFileSync(sitemapSrc, path.join(distDir, 'sitemap.xml'));
-  }
-  const robotsSrc = path.join(process.cwd(), 'public', 'robots.txt');
-  if (fs.existsSync(robotsSrc)) {
-    fs.copyFileSync(robotsSrc, path.join(distDir, 'robots.txt'));
+  // 8. Ensure sitemap, robots, llms, _redirects in dist
+  for (const fname of ['sitemap.xml', 'robots.txt', 'llms.txt', '_redirects']) {
+    const src = path.join(process.cwd(), 'public', fname);
+    if (fs.existsSync(src)) {
+      fs.copyFileSync(src, path.join(distDir, fname));
+    }
   }
 
   console.log(`[Prerender] Successfully generated pre-rendered static HTML for ${count} paths!`);

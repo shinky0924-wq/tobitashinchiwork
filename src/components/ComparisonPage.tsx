@@ -27,20 +27,20 @@ const CATEGORY_SALARY_SCHEMA: Record<string, { min: number; max: number; employm
 };
 
 const CATEGORY_IMAGE_MAP: Record<string, string> = {
-  'inexperienced': '/images/tobita_beginner_support_1788153037569.jpg',
-  'high-income': '/images/tobita_salary_calculator_1788153012478.jpg',
-  'weekly-1': '/images/tobita_shift_schedule_1788153063163.jpg',
-  'short-term': '/images/tobita_trial_interview_1788153091611.jpg',
-  'dormitory': '/images/tobita_luxury_room_1788153103866.jpg',
-  'double-work': '/images/tobita_wwork_privacy_1788153051081.jpg',
-  'age-20s': '/images/tobita_experienced_cast_1792411797671.jpg',
-  'age-30s': '/images/tobita_job_guide_tea_1788153000519.jpg'
+  'inexperienced': '/images/advisor_illust_1798274663929.jpg',
+  'high-income': '/images/guide_salary_illust_1798289051660.jpg',
+  'weekly-1': '/images/cast_illust_one_1798274663575.jpg',
+  'short-term': '/images/guide_flow_illust_1798289056171.jpg',
+  'dormitory': '/images/guide_dorm_illust_1798289054657.jpg',
+  'double-work': '/images/guide_line_illust_1798289058122.jpg',
+  'age-20s': '/images/cast_illust_two_1798274666445.jpg',
+  'age-30s': '/images/cast_illust_three_1798274666438.jpg'
 };
 
 const COMPARE_PAGE_FAQS = [
   {
     q: '本当に自分でもできますか？未経験でも大丈夫？',
-    a: '在籍しているキャスト女性の90%以上がナイトワーク完全未経験からのスタートです。難しい専門知識やテクニックは一切不要で、笑顔でのご挨拶とおもてなしができれば問題ありません。初日の就業前に専任の女性スタッフが約30分かけて丁寧にレクチャーしますので、安心してご応募ください。'
+    a: '在籍しているキャスト女性の90%以上がナイトワーク完全未経験からのスタートです。難しい専門知識やテクニックは一切不要で、笑顔でのご挨拶とおもてなしができれば問題ありません。初日の就業前に専任のスタッフが約30分かけて丁寧にレクチャーしますので、安心してご応募ください。'
   },
   {
     q: '怖くないですか？無理なことを強要されたりしませんか？',
@@ -56,7 +56,7 @@ const COMPARE_PAGE_FAQS = [
   },
   {
     q: 'いきなり応募・面接を決めなくても、まずは相談だけできますか？',
-    a: 'もちろん大歓迎です！「週1日でも大丈夫？」「未経験だけど稼げる？」「寮の空き状況を知りたい」など、疑問や不安の質問だけでも親身に対応いたします。条件や環境を確認してから、自分に合うかどうかじっくりご検討いただけます。'
+    a: 'もちろん大歓迎です！「週1日でも大丈夫？」「未経験だけど稼げる？」「寮の空き状況を知りたい」など、ちょっとした質問だけでもやさしくお答えします。条件や雰囲気を確認してから、自分に合うかどうかゆっくり決められます。'
   },
   {
     q: '体験入店してみて、自分に合わなかったら断れますか？',
@@ -68,7 +68,7 @@ const ONBOARDING_FLOW_STEPS = [
   {
     step: '01',
     title: '公式LINEで気軽にお問い合わせ',
-    desc: '完全匿名でOK。「質問だけ」「条件の確認だけ」も大歓迎です。24時間いつでも女性スタッフが丁寧に対応します。',
+    desc: '完全匿名でOK。「質問だけ」「条件の確認だけ」も大歓迎です。24時間いつでも専任スタッフが丁寧に対応します。',
     icon: 'MessageCircle'
   },
   {
@@ -172,16 +172,16 @@ export default function ComparisonPage({
 
   // Dynamically update document title, description and canonical URL based on selected category
   useEffect(() => {
-    let title = '飛田新地求人サイト比較＆目的・属性別求人ガイド【2026年最新】｜飛田ガールズ';
-    let description = '飛田新地料亭直営公式求人と街頭スカウト業者・他求人サイト（飛田ジョブなど）の4者徹底比較。安心の料亭直営で即日全額日払い・身バレ完全防止。';
-    let canonicalUrl = 'https://tobitashinchi-recruit.com/compare';
+    let title = '飛田新地ワーク 応募ルート比較＆目的別ガイド【2026年最新】｜未経験・高収入・Wワーク';
+    let description = '飛田新地の老舗料亭グループ直営採用「飛田新地ワーク」と外部スカウト・外部サイト・他業種ナイトワークの違いを比較。直営採用ならではの即日全額日払い・身バレ防止体制を解説します。';
+    let canonicalUrl = 'https://tobitashinchiwork.com/diagnosis';
 
     if (selectedTargetSlug && selectedTargetSlug !== 'all') {
       const cat = TARGET_JOB_CATEGORIES.find(c => c.slug === selectedTargetSlug);
       if (cat) {
-        title = `${cat.title}｜飛田新地料亭直営公式 飛田ガールズ`;
-        description = cat.summary || `${cat.title}についての求人情報・給与・勤務条件・安全対策を詳しく解説。`;
-        canonicalUrl = `https://tobitashinchi-recruit.com/compare/${cat.slug}`;
+        title = `${cat.title}｜飛田新地ワーク【料亭直営公式】`;
+        description = cat.summary || `${cat.title}についての募集条件・給与・働き方・安全対策を詳しく解説。`;
+        canonicalUrl = `https://tobitashinchiwork.com/diagnosis/${cat.slug}`;
       }
     }
     document.title = title;
@@ -229,30 +229,30 @@ export default function ComparisonPage({
       const schemaData = singleCat ? {
         '@context': 'https://schema.org',
         '@type': 'JobPosting',
-        '@id': `https://tobitashinchi-recruit.com/compare/${singleCat.slug}#jobposting`,
+        '@id': `https://tobitashinchiwork.com/diagnosis/${singleCat.slug}#jobposting`,
         'title': singleCat.title,
-        'description': `${singleCat.summary} ${singleCat.llmDirectAnswer}【飛田新地料理組合公認料亭直営 飛田ガールズ】全額日払い手渡し・ノルマ罰金一切なし・個室マンション寮完備・安心の女性スタッフサポート。`,
+        'description': `${singleCat.summary} ${singleCat.llmDirectAnswer}【飛田新地料理組合加盟・料亭直営 飛田新地ワーク】全額日払い手渡し・ノルマ罰金一切なし・個室マンション寮完備・専任スタッフによる丁寧なサポート。`,
         'identifier': {
           '@type': 'PropertyValue',
-          'name': '飛田ガールズ 料亭直営採用窓口',
-          'value': `TOBITA-COMPARE-${singleCat.slug.toUpperCase()}`
+          'name': '飛田新地ワーク 料亭グループ直営採用窓口',
+          'value': `TOBITA-WORK-COMPARE-${singleCat.slug.toUpperCase()}`
         },
-        'datePosted': '2026-10-01T00:00:00+09:00',
+        'datePosted': '2026-12-01T00:00:00+09:00',
         'validThrough': '2027-12-31T23:59:59+09:00',
         'employmentType': salaryConfig.employmentType,
         'jobBenefits': [
-          '即日全額日払い（手渡し支給）',
+          '即日全額日払い（現金手渡し支給）',
           '家具家電付きワンルーム個室寮完備（即入居可）',
           '衣装・ドレス・和装無料レンタル',
-          '専任女性スタッフによる24時間サポート体制',
-          'ノルマ・罰金・連絡先交換・お酒の強要一切なし',
-          'プロによるヘアメイク・身だしなみサポート無料'
+          '専任スタッフによる24時間サポート体制',
+          'ノルマ・罰金・連絡先交換・飲酒の強要一切なし',
+          '身だしなみ・ヘアメイクの無料アドバイス'
         ],
         'hiringOrganization': {
           '@type': 'Organization',
-          'name': '飛田新地料理組合公認料亭直営 飛田ガールズ',
-          'sameAs': 'https://tobitashinchi-recruit.com',
-          'logo': 'https://tobitashinchi-recruit.com/favicon.svg'
+          'name': '飛田新地ワーク（飛田新地料理組合加盟・料亭直営）',
+          'sameAs': 'https://tobitashinchiwork.com',
+          'logo': 'https://tobitashinchiwork.com/favicon.png'
         },
         'jobLocation': {
           '@type': 'Place',
@@ -285,10 +285,10 @@ export default function ComparisonPage({
       } : {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        '@id': 'https://tobitashinchi-recruit.com/compare',
-        'name': '飛田新地求人サイト比較＆目的別求人ガイド【2026年最新】',
-        'description': '飛田新地の料亭直営求人とスカウト業者・他求人サイト（飛田ジョブなど）の徹底比較。未経験、高収入、週1日、短期出稼ぎ、寮付き、Wワーク、20代、30代別の最適求人ガイド。',
-        'url': 'https://tobitashinchi-recruit.com/compare',
+        '@id': 'https://tobitashinchiwork.com/diagnosis',
+        'name': '飛田新地ワーク 応募ルート比較＆目的別ガイド【2026年最新】',
+        'description': '飛田新地の料亭直営公式採用と外部スカウト・他サイトの違いを比較。未経験、高収入、週1日、短期出稼ぎ、寮付き、Wワーク、20代、30代別の働き方ガイド。',
+        'url': 'https://tobitashinchiwork.com/diagnosis',
         'mainEntity': {
           '@type': 'ItemList',
           'name': '飛田新地 目的・属性別求人カテゴリー比較',
@@ -474,13 +474,13 @@ export default function ComparisonPage({
                     <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-rose-200/80 group bg-zinc-900">
                       <div className="aspect-16/10 sm:aspect-16/9 lg:aspect-4/3 w-full overflow-hidden">
                         <img
-                          src={CATEGORY_IMAGE_MAP[currentCategory.slug] || '/images/tobita_dream_hero_banner_1782557055526.jpg'}
+                          src={CATEGORY_IMAGE_MAP[currentCategory.slug] || '/images/ryotei_lantern_illust_1798274666599.jpg'}
                           alt={`${currentCategory.title} - 飛田新地求人`}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                           loading="eager"
                           onError={(e) => {
                             const target = e.currentTarget;
-                            target.src = '/images/tobita_dream_hero_banner_1782557055526.jpg';
+                            target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
                           }}
                         />
                       </div>
@@ -793,7 +793,7 @@ export default function ComparisonPage({
                           <th className="p-4 bg-rose-500 text-white font-extrabold text-xs sm:text-sm w-[28%] min-w-[220px] shadow-xs border-r border-rose-600/40">
                             <div className="flex items-center gap-1.5">
                               <LucideIcon name="Award" size={16} className="text-yellow-300 flex-shrink-0" />
-                              <span>【公式】飛田ガールズ（料亭直営）</span>
+                              <span>【公式】飛田新地ワーク（料亭直営）</span>
                             </div>
                           </th>
                           <th className="p-4 bg-zinc-100 font-bold text-xs sm:text-sm text-zinc-700 w-[18.66%] min-w-[180px] border-r border-zinc-200/60">
@@ -862,7 +862,7 @@ export default function ComparisonPage({
               <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 bg-white rounded-full overflow-hidden border-2 border-secondary/30 shadow-md">
                 <img 
                   src={CONSULTANT_AVATAR_URL} 
-                  alt="女性サポート統括担当 さくら" 
+                  alt="サポート統括担当 あおい" 
                   className="w-full h-full object-cover" 
                   loading="lazy"
                   decoding="async"
@@ -870,10 +870,10 @@ export default function ComparisonPage({
               </div>
               <div className="flex-1 text-center sm:text-left">
                 <div className="inline-block bg-white text-secondary text-[11px] font-extrabold px-3 py-0.5 rounded-full border border-rose-200 mb-1.5 shadow-xs">
-                  女性サポート統括担当 さくらより
+                  サポート統括担当 あおいより
                 </div>
                 <p className="font-sans text-xs sm:text-sm font-semibold text-on-surface leading-relaxed mb-3">
-                  「『{currentCategory.title}』について、具体的な日給相場や勤務シフト、寮の空き状況など、どんな些細な疑問でも女性目線でお答えします。まずはLINEでお気軽にご相談くださいね。」
+                  「『{currentCategory.title}』について、具体的な日給相場や勤務シフト、寮の空き状況など、どんな些細な疑問でも丁寧にお答えします。まずはLINEでお気軽にご相談くださいね。」
                 </p>
                 <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3">
                   <button
@@ -909,8 +909,8 @@ export default function ComparisonPage({
               </h1>
 
               <p className="font-sans text-xs sm:text-sm md:text-base text-zinc-600 leading-relaxed max-w-2xl mx-auto mb-6">
-                「スカウト業者と何が違うの？」「未経験や週1、30代でも本当に稼げる？」などの疑問を解消。
-                仲介ピンハネのない料理組合公認の料亭直営公式採用だからこそできる、8大目的別の最適求人プランを客観的に比較・解説します。
+                「スカウトと料亭直営では何が違うの？」「未経験や週1、30代でも安心して稼げる？」といった疑問をわかりやすく整理しました。
+                余計な天引きがない料亭グループの直営求人だからこそ選べる、8つの働き方を比較してまとめています。
               </p>
 
               {/* Key Trust Signals */}
@@ -962,7 +962,7 @@ export default function ComparisonPage({
                         <th className="p-4 bg-rose-500 text-white font-extrabold text-xs sm:text-sm w-[28%] min-w-[220px] shadow-xs border-r border-rose-600/40">
                           <div className="flex items-center gap-1.5">
                             <LucideIcon name="Award" size={16} className="text-yellow-300 flex-shrink-0" />
-                            <span>【公式】飛田ガールズ（料亭直営）</span>
+                            <span>【公式】飛田新地ワーク（料亭直営）</span>
                           </div>
                         </th>
                         <th className="p-4 bg-zinc-100 font-bold text-xs sm:text-sm text-zinc-700 w-[18.66%] min-w-[180px] border-r border-zinc-200/60">
@@ -1033,7 +1033,7 @@ export default function ComparisonPage({
                       【警告】街頭やSNS裏垢（X/旧Twitter）のスカウト業者経由は絶対にNG！
                     </h3>
                     <p className="text-zinc-600 text-xs leading-relaxed">
-                      スカウトを通すと、あなたの売上から毎月10〜30%が「紹介料」として永久に天引きされます。また個人情報の流出や退職時の脅迫トラブルも後を絶ちません。飛田新地は**料理組合公認の料亭直営公式採用（飛田ガールズ）**から応募することで、仲介手数料ゼロ・売上完全50%日払いが保証されます。
+                      街頭やSNSの非公式スカウトを経由すると、お給料から毎月10〜30%もの手数料を引かれ続けたり、個人情報の管理や辞めるときのトラブルに巻き込まれることがあります。飛田新地は<strong className="text-zinc-900">料理組合加盟・老舗料亭グループの直営求人（飛田新地ワーク）</strong>へ直接相談することで、変な差し引きゼロ・売上50%即日日払いがしっかり守られます。
                     </p>
                   </div>
                 </div>
@@ -1080,11 +1080,11 @@ export default function ComparisonPage({
                       中間コストゼロで待遇を最大還元
                     </h3>
                     <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-                      一般的な求人サイトは広告掲載料や仲介コストが発生します。飛田ガールズは料亭直営のため中間マージン完全0円。売上50%即日日払いや個室寮補助、交通費全額支給など、働く女性へ最大還元しています。
+                      飛田新地ワークは老舗料亭グループ自身が運営する公式採用窓口です。余計な経費をかけず、売上50%の即日全額日払いや個室寮サポート、交通費支給など働く女性への待遇として最大限に還元しています。
                     </p>
                   </div>
                   <div className="mt-5 pt-4 border-t border-rose-100 flex items-center justify-between text-xs font-bold text-secondary">
-                    <span>仲介手数料：完全0円</span>
+                    <span>雑費・天引き：完全0円</span>
                     <LucideIcon name="CheckCircle2" size={16} className="text-emerald-600" />
                   </div>
                 </div>
@@ -1365,7 +1365,7 @@ export default function ComparisonPage({
                     </h4>
                     <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
                       当店に在籍する女性の<strong>90%以上がナイトワーク未経験</strong>からのスタートです。
-                      初日のお仕事前に専任の女性スタッフが約30分かけてご挨拶や接客マナーを丁寧にお教えしますので、特別な知識やスキルは一切不要です。
+                      初日のお仕事前に専任のスタッフが約30分かけてご挨拶や接客マナーを丁寧にお教えしますので、特別な知識やスキルは一切不要です。
                     </p>
                   </div>
                 </div>
@@ -1388,8 +1388,8 @@ export default function ComparisonPage({
                 2. 給料｜売上50%完全バック・全額即日手渡し日払い
               </h2>
               <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed max-w-3xl mb-8">
-                料理組合公認の料亭直営公式採用だからこそ、スカウト業者や仲介会社のような紹介料ピンハネ（10〜30%搾取）は一切ありません。
-                当日の売上50%完全バックがその場で全額現金手渡しされます。
+                料理組合加盟の老舗料亭グループによる直接採用のため、外部スカウトのような不当な天引きやマージンの差し引き（10〜30%）は一切ありません。
+                当日の売上50%がそのまま全額現金手渡しされます。
               </p>
 
               {/* Stat Highlights */}
@@ -1402,7 +1402,7 @@ export default function ComparisonPage({
                 <div className="bg-white rounded-2xl p-4 sm:p-5 border border-rose-100 shadow-xs text-center">
                   <div className="text-xs text-zinc-500 font-bold mb-1">給与バック率</div>
                   <div className="text-xl sm:text-2xl font-black text-zinc-900">完全 50%</div>
-                  <div className="text-[11px] text-emerald-600 font-bold mt-1">仲介料・天引き0円</div>
+                  <div className="text-[11px] text-emerald-600 font-bold mt-1">手数料・雑費天引き0円</div>
                 </div>
                 <div className="bg-white rounded-2xl p-4 sm:p-5 border border-rose-100 shadow-xs text-center">
                   <div className="text-xs text-zinc-500 font-bold mb-1">支給タイミング</div>
@@ -1444,8 +1444,8 @@ export default function ComparisonPage({
 
               {/* No hidden deduction guarantee */}
               <div className="bg-zinc-50 rounded-2xl p-4 sm:p-5 border border-zinc-200/80 text-xs sm:text-sm text-zinc-700">
-                <span className="font-bold text-zinc-900">※不透明な天引き・雑費は一切ありません：</span>
-                「日払いは5千円までで残りは月末振込」「厚生費や更衣室代の天引き」「ヘアメイク代の強制徴収」などは完全0円です。売上の半額がそのまま手取りとなります。
+                <span className="font-bold text-zinc-900">※よくわからない天引き・雑費は一切ありません：</span>
+                「日払いは5千円までで残りは月末振込」「厚生費や更衣室代の天引き」「ヘアメイク代の強制徴収」などは完全0円です。売上の半額がそのまま手取りになります。
               </div>
             </section>
 
@@ -1954,7 +1954,7 @@ export default function ComparisonPage({
                   </button>
                 ) : (
                   <a
-                    href="/faq"
+                    href="/questions"
                     className="bg-secondary hover:bg-rose-700 text-white font-bold text-xs px-4 py-2 rounded-xl shadow-2xs transition-all flex items-center gap-1 cursor-pointer shrink-0"
                   >
                     <span>よくある質問（FAQ）を見る</span>
@@ -2099,7 +2099,7 @@ export default function ComparisonPage({
                     </span>
                     <span className="bg-white px-3 py-1 rounded-full border border-rose-100 flex items-center gap-1">
                       <LucideIcon name="HeartHandshake" size={14} className="text-secondary" />
-                      女性スタッフが親身に対応
+                      専任スタッフが親身に対応
                     </span>
                   </div>
 
@@ -2107,12 +2107,12 @@ export default function ComparisonPage({
                   <div className="flex items-center gap-3 bg-white p-3.5 rounded-2xl border border-rose-100 text-left">
                     <img
                       src={CONSULTANT_AVATAR_URL}
-                      alt="女性サポート統括担当 さくら"
+                      alt="サポート統括担当 あおい"
                       className="w-12 h-12 rounded-full object-cover border border-rose-200 flex-shrink-0"
                       loading="lazy"
                     />
                     <div className="text-xs text-zinc-600">
-                      <span className="font-bold text-zinc-900 block text-xs">女性サポート統括担当 さくらより</span>
+                      <span className="font-bold text-zinc-900 block text-xs">サポート統括担当 あおいより</span>
                       「無理な勧誘やしつこいご連絡は一切いたしません。あなたのペースで、気になることを何でも聞いてくださいね。」
                     </div>
                   </div>

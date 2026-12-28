@@ -21,7 +21,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
   const [showAdminLink, setShowAdminLink] = useState(false);
   const [activeModal, setActiveModal] = useState<'policy' | 'company' | null>(null);
   const siteContent = getStoredSiteContent();
-  const lastUpdated = siteContent.lastUpdated || '2026年10月19日';
+  const lastUpdated = siteContent.lastUpdated || '2026年12月26日';
 
   useEffect(() => {
     try {
@@ -38,12 +38,12 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
   }, []);
 
   const navLinks = [
-    { name: '飛田新地求人サイト比較', action: 'compare', target: '/compare' },
+    { name: '飛田新地求人サイト比較', action: 'compare', target: '/diagnosis' },
     { name: '求人総合ガイド', action: 'section', target: '#hub' },
     { name: 'お仕事コラム一覧', action: 'blog' },
-    { name: '運営者情報・お店のご案内', action: 'about', target: '/about' },
+    { name: '運営者情報・お店のご案内', action: 'about', target: '/company' },
     { name: '選ばれる理由', action: 'section', target: '#reasons' },
-    { name: 'よくある質問 FAQ（全119問）', action: 'faq', target: '/faq' },
+    { name: 'よくある質問 FAQ（全119問）', action: 'faq', target: '/questions' },
     { name: '女性の声・体験談', action: 'section', target: '#voice' },
     { name: '募集要項', action: 'section', target: '#requirements' },
     { name: '応募・面接の流れ', action: 'section', target: '#flow' },
@@ -87,7 +87,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
       onNavigateCompare(slug);
     } else {
       if (typeof window !== 'undefined') {
-        const targetUrl = slug ? `/compare/${slug}` : '/compare';
+        const targetUrl = slug ? `/diagnosis/${slug}` : '/diagnosis';
         window.history.pushState({}, '', targetUrl);
       }
       onChangeTab('compare');
@@ -105,16 +105,16 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
           <div className="space-y-4">
             <div className="space-y-1">
               <div className="text-xs font-bold text-on-surface-variant/80 uppercase tracking-wider">
-                飛田新地料亭直営求人・公式採用窓口
+                飛田新地 料亭グループ直営・公式採用窓口
               </div>
               <div className="font-display font-extrabold text-xl text-secondary flex items-center gap-2.5 pb-2">
                 <img
-                  src="/favicon.png"
-                  alt="Tobita Girls Icon"
+                  src="/favicon.png?v=2"
+                  alt="飛田新地ワーク アイコン"
                   className="w-7 h-7 rounded-full object-cover border border-rose-200 shadow-xs"
                   referrerPolicy="no-referrer"
                 />
-                <span>飛田ガールズ</span>
+                <span>飛田新地ワーク</span>
               </div>
             </div>
             <p className="font-sans text-xs text-on-surface-variant leading-loose">
@@ -152,7 +152,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
           <div className="space-y-4">
             <h5 className="font-display font-bold text-on-surface text-sm uppercase tracking-wider">
               <a
-                href="/compare"
+                href="/diagnosis"
                 onClick={(e) => handleCategoryLinkClick(e)}
                 className="hover:text-secondary flex items-center gap-1.5 transition-colors group cursor-pointer"
                 title="目的・属性別求人ガイドへ"
@@ -166,7 +166,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
               {targetCategoryLinks.map((cat) => (
                 <li key={cat.slug}>
                   <a 
-                    href={`/compare/${cat.slug}`}
+                    href={`/diagnosis/${cat.slug}`}
                     onClick={(e) => handleCategoryLinkClick(e, cat.slug)}
                     className="text-on-surface-variant hover:text-secondary hover:underline transition-all block"
                   >
@@ -184,11 +184,11 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
               <span>求人掲載基準・運営方針</span>
             </h5>
             <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
-              当サイト「飛田ガールズ」は、外部の紹介所や仲介業者ではなく、飛田新地の料理組合加盟料亭が直接運営する公式求人窓口です。お店スタッフによる直接採用のため不当な紹介手数料や天引きは一切なく、売上50%バック即日日払い、完全なプライバシー保護・身バレ防止を徹底しております。
+              「飛田新地ワーク」は、飛田新地料理組合に加盟する老舗料亭グループが直接運営している求人サイトです。雑費の天引きや変なルールは一切なく、売上の50%をその日のうちに全額現金で手渡し。プライバシー保護もしっかり徹底しています。
             </p>
             <div className="flex flex-col gap-2 pt-1 text-xs">
               <a
-                href="/about"
+                href="/company"
                 onClick={(e) => {
                   e.preventDefault();
                   onChangeTab('about');
@@ -221,18 +221,18 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2 text-xs">
             {[
-              { id: 'job', name: '🍵 お仕事内容', path: '/job' },
-              { id: 'salary', name: '💰 給料・待遇', path: '/salary' },
-              { id: 'beginner', name: '🔰 未経験スタート', path: '/beginner' },
-              { id: 'experienced', name: '👑 経験者・移籍', path: '/experienced' },
-              { id: 'requirements', name: '📋 募集要項', path: '/requirements' },
-              { id: 'flow', name: '🌸 面接・体入の流れ', path: '/flow' },
-              { id: 'workstyle', name: '⏰ 自由な働き方', path: '/workstyle' },
-              { id: 'shops', name: '🏮 お店選び・通り比較', path: '/shops' },
-              { id: 'dorm', name: '🏠 個室寮・出稼ぎ', path: '/dorm' },
-              { id: 'safety', name: '🤫 身バレ・安全管理', path: '/safety' },
-              { id: 'faq', name: '💡 よくある質問 (119問)', path: '/faq' },
-              { id: 'blog', name: '📚 お仕事コラム (100本超)', path: '/blog' },
+              { id: 'job', name: '🍵 お仕事内容', path: '/work-guide' },
+              { id: 'salary', name: '💰 給料・待遇', path: '/pay-system' },
+              { id: 'beginner', name: '🔰 未経験スタート', path: '/first-time' },
+              { id: 'experienced', name: '👑 経験者・移籍', path: '/transfer' },
+              { id: 'requirements', name: '📋 募集要項', path: '/entry-rules' },
+              { id: 'flow', name: '🌸 面接・体入の流れ', path: '/trial-flow' },
+              { id: 'workstyle', name: '⏰ 自由な働き方', path: '/shift-style' },
+              { id: 'shops', name: '🏮 お店選び・通り比較', path: '/area-guide' },
+              { id: 'dorm', name: '🏠 個室寮・出稼ぎ', path: '/living-support' },
+              { id: 'safety', name: '🤫 身バレ・安全管理', path: '/privacy-safety' },
+              { id: 'faq', name: '💡 よくある質問 (119問)', path: '/questions' },
+              { id: 'blog', name: '📚 お仕事コラム (100本超)', path: '/column' },
             ].map((topic) => (
               <a
                 key={topic.id}
@@ -264,7 +264,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
         {/* Lower copyright & Admin link */}
         <div className="pt-8 border-t border-rose-100/40 flex flex-col sm:flex-row justify-between items-center gap-4 text-center">
           <p className="font-sans text-xs text-on-surface-variant opacity-60">
-            © Tobita Girls All Rights Reserved. 飛田新地求人なら飛田ガールズ
+            © Tobita Shinchi Work All Rights Reserved. 飛田新地 料亭直営求人「飛田新地ワーク」
           </p>
           <button 
             onClick={onOpenAdmin}
@@ -292,9 +292,9 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
               </button>
             </div>
             <div className="text-xs text-gray-700 space-y-3 leading-relaxed font-sans">
-              <p><strong>1. 法令遵守と健全性の徹底（20歳以上完全限定）</strong><br />料理組合規約およびコンプライアンス管理に基づき、20歳未満（18歳・19歳・高校生含む）の就労を固く禁じております（※2022年の成人年齢引き下げ後も20歳未満不可を徹底）。本籍地記載の住民票原本等による厳正な身分証確認を行い、違法行為・反社会的勢力との関わりを一切排除しています。</p>
-              <p><strong>2. 嘘や誇大広告の禁止と、正しい情報の掲載</strong><br />当サイトの掲載情報は、お店の女性採用スタッフが直接確認した実際の募集条件をもとに作成しています。「誰でも日給30万円」などの誇大表記は行わず、料亭組合規約に基づいた正確な給与計算（売上50%バック即日全額日払い）と現場のリアルな実態をそのまま掲載し、条件変更時は随時更新を行っています。</p>
-              <p><strong>3. ノルマ・天引きの禁止</strong><br />指名ノルマ・同伴ペナルティ・不当な衣装代などの天引きを行う店舗の掲載は一切認めておりません。</p>
+              <p><strong>1. ルール遵守と満20歳以上の年齢確認</strong><br />料理組合のルールと安全を守るため、20歳未満（18歳・19歳・高校生含む）の方の採用は一切行っていません。本籍地入りの住民票原本またはパスポートで年齢をしっかり確認しています。</p>
+              <p><strong>2. 正直でわかりやすい条件の公開</strong><br />当サイトの情報はすべて、料亭グループの現場スタッフが実際の勤務条件やお給料のルール（売上50%バック・その日に全額現金手渡し・天引きなし）をもとに掲載しています。</p>
+              <p><strong>3. ノルマ・罰金・強制は一切なし</strong><br />指名ノルマ、同伴やアフターの強制、よくわからない衣装代や罰金の天引きは当グループの全直営店で一切ありません。</p>
             </div>
           </div>
         </div>
@@ -314,9 +314,9 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
               </button>
             </div>
             <div className="text-xs text-gray-700 space-y-3 leading-relaxed font-sans">
-              <p><strong>運営組織：</strong>飛田新地料亭 店舗採用・女性サポートチーム（直営公式窓口）</p>
+              <p><strong>運営組織：</strong>飛田新地料亭 店舗採用・手厚いサポートチーム（直営公式窓口）</p>
               <p><strong>店舗所在地：</strong>大阪府大阪市西成区山王（飛田新地料理組合加盟料亭）</p>
-              <p><strong>求人責任者：</strong>女性サポート統括担当 さくら（歴8年） / 採用マネージャー 木村（歴12年）</p>
+              <p><strong>求人責任者：</strong>サポート統括担当 あおい（歴8年） / 採用マネージャー 高橋（歴12年）</p>
               <p><strong>個人情報保護：</strong>ご相談・ご応募時のLINE情報や個人情報は、店舗見学・面接連絡にのみ厳重に使用し、第三者への開示・販売は一切行いません。</p>
               <p><strong>身バレ防止対策：</strong>Webサイト・SNS等への写真掲載は全面禁止されており一切行われません。</p>
             </div>

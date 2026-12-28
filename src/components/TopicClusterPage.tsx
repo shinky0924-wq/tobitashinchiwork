@@ -54,25 +54,25 @@ export default function TopicClusterPage({
         '@graph': [
           {
             '@type': 'BreadcrumbList',
-            '@id': `https://tobitashinchi-recruit.com${data.path}#breadcrumb`,
+            '@id': `https://tobitashinchiwork.com${data.path}#breadcrumb`,
             'itemListElement': [
               {
                 '@type': 'ListItem',
                 'position': 1,
-                'name': '飛田新地求人トップ',
-                'item': 'https://tobitashinchi-recruit.com/'
+                'name': '飛田新地ワークトップ',
+                'item': 'https://tobitashinchiwork.com/'
               },
               {
                 '@type': 'ListItem',
                 'position': 2,
                 'name': data.title,
-                'item': `https://tobitashinchi-recruit.com${data.path}`
+                'item': `https://tobitashinchiwork.com${data.path}`
               }
             ]
           },
           {
             '@type': 'FAQPage',
-            '@id': `https://tobitashinchi-recruit.com${data.path}#faq`,
+            '@id': `https://tobitashinchiwork.com${data.path}#faq`,
             'mainEntity': (data.faqs || []).map((item) => ({
               '@type': 'Question',
               'name': item.q,
@@ -190,7 +190,7 @@ export default function TopicClusterPage({
                   </span>
                   <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 font-bold border border-rose-100/80">
                     <LucideIcon name="CheckCircle2" size={13} className="text-rose-600 shrink-0" />
-                    <span>女性スタッフ親身サポート</span>
+                    <span>専任スタッフ親身サポート</span>
                   </span>
                 </div>
               </div>
@@ -206,7 +206,7 @@ export default function TopicClusterPage({
                       loading="eager"
                       onError={(e) => {
                         const target = e.currentTarget;
-                        target.src = '/images/tobita_dream_hero_banner_1782557055526.jpg';
+                        target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
                       }}
                     />
                   </div>
@@ -515,14 +515,14 @@ export default function TopicClusterPage({
         <div id="consultation-section" className="bg-white rounded-3xl p-6 sm:p-8 border border-rose-100 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6 scroll-mt-6">
           <div className="flex items-center gap-4">
             <img
-              src="/images/sakura_advisor_portrait_1788920514818.jpg"
-              alt="店舗採用担当 さくら"
+              src="/images/advisor_illust_1798274663929.jpg"
+              alt="店舗採用担当 あおい"
               className="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover border-2 border-rose-200 shadow-md shrink-0"
               referrerPolicy="no-referrer"
             />
             <div>
               <span className="inline-block bg-rose-100 text-rose-700 text-[10px] font-black px-2 py-0.5 rounded-full mb-1">
-                店舗採用担当 さくらより
+                店舗採用担当 あおいより
               </span>
               <h3 className="font-display font-bold text-base sm:text-lg text-zinc-900">
                 「{data.title}」について、どんな些細な疑問もLINEで相談できます

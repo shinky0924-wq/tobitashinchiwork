@@ -32,17 +32,17 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
     emoji: '🩷',
     wish: '初めてで何もわからない',
     recommended: '未経験向け求人',
-    subText: '在籍女性の約9割が完全未経験スタート。お酒不要・営業連絡なし・初日から丁寧な研修あり',
+    subText: '在籍女性の約9割が夜職未経験から開始。飲酒ゼロ・営業連絡なしで初日から丁寧にサポート',
     categorySlug: 'inexperienced',
     actionType: 'category',
     buttonLabel: '未経験向け求人を見る',
-    lineMessage: '【未経験向けの相談】\n夜職が初めてで何もわからないのですが、お仕事内容や研修、お給料について教えていただけますか？話だけ聞いてみたいです。',
+    lineMessage: '【飛田新地ワーク・未経験相談】\nナイトワークが初めてで分からないことばかりなのですが、仕事内容や講習、お給料について教えていただけますか？まず話だけ聞いてみたいです。',
     badge: '未経験率90%',
     expectedIncome: '日給 30,000円 〜 65,000円',
     keyPoints: [
-      'お酒を飲む必要一切なし（ソフトドリンクでおもてなし）',
-      '女性スタッフが約30分で挨拶や接客マナーをマンツーマン研修',
-      '玄関先のお声がけは仲居さん（おばちゃん）が担当するためストレスゼロ'
+      'お酒の提供は一切なし（お茶やソフトドリンクでおもてなし）',
+      '専任スタッフが約30分で基本マナーと流れをマンツーマン案内',
+      '通りへのお声がけは仲居さんがすべて担当するので負担ゼロ'
     ],
     theme: {
       badgeBg: 'bg-rose-100 text-rose-800 border-rose-200',
@@ -55,17 +55,17 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
     emoji: '💰',
     wish: 'とにかくしっかり稼ぎたい',
     recommended: '高収入重視',
-    subText: '売上50%完全即日日払い手渡し。日給10万〜15万円以上の実績多数・天引きゼロ',
+    subText: '売上50%バックを退勤時に全額現金手渡し。日給10万〜15万円超の実績も豊富で天引きゼロ',
     categorySlug: 'high-income',
     actionType: 'category',
     buttonLabel: '高収入求人を見る',
-    lineMessage: '【高収入重視の相談】\nとにかくしっかり稼ぎたいと考えています。メイン通り・大門通りなど稼げる店舗やシフトについて教えてください。話だけ聞いてみたいです。',
+    lineMessage: '【飛田新地ワーク・高収入相談】\nしっかり収入を伸ばしたいと考えています。稼働の高い直営店舗やおすすめシフトについて教えてください。まず話だけ聞いてみたいです。',
     badge: '日給10万〜15万円超多数',
     expectedIncome: '日給 60,000円 〜 150,000円',
     keyPoints: [
-      'メイン通りの圧倒的な来客数×1回15〜20分の短時間接客で高回転',
-      '売上50%がその日の退勤時に全額現金手渡し支給',
-      '待機カットや衣装代などの引かれ物・天引き一切なし'
+      '集客力の高い通り×1回15〜20分の短時間接客で効率よく高収入',
+      '当日の売上50%を退勤時に全額現金手渡しで即日精算',
+      '待機カット・雑費・衣装代などのよくわからない天引きは一切ゼロ'
     ],
     theme: {
       badgeBg: 'bg-amber-100 text-amber-900 border-amber-200',
@@ -78,17 +78,17 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
     emoji: '🏠',
     wish: '家から通うのが難しい',
     recommended: '寮・住み込み',
-    subText: '天王寺・難波周辺の家具家電付きオートロック個室寮完備。日額1,000円〜・即日入居OK',
+    subText: '天王寺・難波周辺の家具家電付きオートロック個室寮を用意。初期費用ゼロで即日入居に対応',
     categorySlug: 'dormitory',
     actionType: 'category',
     buttonLabel: '寮・住み込み求人を見る',
-    lineMessage: '【寮・住み込みの相談】\n自宅から通うのが難しいため、寮付き・住み込みでの勤務を検討しています。個室寮の設備や入居の流れについて教えてください。話だけ聞いてみたいです。',
+    lineMessage: '【飛田新地ワーク・個室寮相談】\n自宅から通うのが難しいため、個室寮を利用した勤務を検討しています。設備や入居の流れについて教えてください。まず話だけ聞いてみたいです。',
     badge: '即日入居可・個室完備',
     expectedIncome: '日給 40,000円 〜 100,000円',
     keyPoints: [
-      '敷金礼金ゼロ・家具家電・Wi-Fi・エアコン完備の完全個室マンション',
-      '店舗とは別区域の閑静な住宅街でプライバシー保護',
-      '全国からの交通費全額支給（新幹線・飛行機・夜行バス）'
+      '敷金・礼金0円、家具家電・Wi-Fi・エアコン完備のワンルーム完全個室',
+      '店舗エリアから離れた落ち着いた住宅街でプライベートも安心',
+      '全国からの往復交通費（新幹線・飛行機・バス）を全額支給'
     ],
     theme: {
       badgeBg: 'bg-teal-100 text-teal-900 border-teal-200',
@@ -101,17 +101,17 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
     emoji: '💼',
     wish: '昼職と両立したい',
     recommended: 'Wワーク向け',
-    subText: '週1日・月1回〜OKの完全自由シフト制。ノルマ・出勤催促なし・住民税対策も万全',
+    subText: '週1日・月1回から選べる完全自由シフト。ノルマや出勤催促ゼロで住民税対策も丁寧に案内',
     categorySlug: 'double-work',
     actionType: 'category',
     buttonLabel: 'Wワーク向け求人を見る',
-    lineMessage: '【Wワークの相談】\n昼職（会社員/OL/学生）と両立して週1日や週末だけで働きたいです。シフトの融通や会社バレ対策について教えてください。話だけ聞いてみたいです。',
+    lineMessage: '【飛田新地ワーク・Wワーク相談】\n昼職や学業と両立して週1日・週末中心で働きたいです。シフトの組み方や会社バレ防止について教えてください。まず話だけ聞いてみたいです。',
     badge: '週1日・月1回OK',
     expectedIncome: '日給 35,000円 〜 70,000円',
     keyPoints: [
-      '都合に合わせて働ける完全自由出勤制（残業や試験期間の休みも自由）',
-      '手ぶら出勤OK（衣装・ヘアメイク全て店側で無料用意）',
-      '住民税の普通徴収申告サポートで会社バレを徹底防止'
+      '本業やテスト期間を最優先できる完全自由出勤制',
+      '衣装・靴・スタイリング道具すべて無料貸出で手ぶら出勤OK',
+      '住民税を「普通徴収」にする手順を分かりやすくご案内'
     ],
     theme: {
       badgeBg: 'bg-blue-100 text-blue-900 border-blue-200',
@@ -124,17 +124,17 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
     emoji: '✈️',
     wish: '短期間だけ働きたい',
     recommended: '短期・出稼ぎ',
-    subText: '往復交通費全額支給。1週間〜1ヶ月の短期集中で100万円以上の貯金達成者多数',
+    subText: '全国各地からの往復交通費を全額支給。1週間〜1ヶ月の集中稼働で目標貯金をスピーディに達成',
     categorySlug: 'short-term',
     actionType: 'category',
     buttonLabel: '短期・出稼ぎ求人を見る',
-    lineMessage: '【短期・出稼ぎの相談】\n1週間〜1ヶ月など短期間だけの出稼ぎを希望しています。交通費支給の条件や短期でも稼げるか教えてください。話だけ聞いてみたいです。',
+    lineMessage: '【飛田新地ワーク・短期出稼ぎ相談】\n数日〜1ヶ月など短期集中での出稼ぎを希望しています。交通費支給や個室寮の条件について教えてください。まず話だけ聞いてみたいです。',
     badge: '交通費全額支給',
     expectedIncome: '日給 50,000円 〜 120,000円',
     keyPoints: [
-      '全国どこからでも往復新幹線・飛行機代を全額支給',
-      '即日入居可能な個室寮完備でカバン1つで来阪OK',
-      '短期終了時の無理な引き止めやペナルティ一切なし'
+      '新幹線・飛行機・高速バスなどの往復移動費を全額サポート',
+      '即日入居できる家具家電付き個室寮で少ない荷物でも安心',
+      '予定期間でスムーズに終了可能・引き止めや違約金一切なし'
     ],
     theme: {
       badgeBg: 'bg-sky-100 text-sky-900 border-sky-200',
@@ -147,17 +147,17 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
     emoji: '🙈',
     wish: '身バレが一番心配',
     recommended: '身バレ対策重視',
-    subText: '街全体で撮影完全禁止・Web写真掲載ゼロ・完全源氏名・手渡し日払いで秘密厳守',
+    subText: '街全体の撮影禁止・Web写真掲載ゼロ・完全源氏名・現金手渡しで徹底的にプライバシーを保護',
     categorySlug: 'double-work',
     actionType: 'safety',
     buttonLabel: '安全対策を見る',
-    lineMessage: '【身バレ対策の相談】\n家族や会社・知人にバレないかが一番不安です。具体的な身バレ対策や秘密厳守のルールについて教えてください。話だけ聞いてみたいです。',
+    lineMessage: '【飛田新地ワーク・身バレ対策相談】\n家族や職場、知人に知られないか不安です。具体的な身バレ防止策や秘密厳守の体制について教えてください。まず話だけ聞いてみたいです。',
     badge: '写真掲載完全0%',
     expectedIncome: '日給 35,000円 〜 80,000円',
     keyPoints: [
-      '街全体で一般人の撮影が禁止、ネットやSNSに写真は1枚も載りません',
-      '完全源氏名・私服通勤で、知り合いに会うリスクを最小化',
-      '給与は全額即日現金手渡しなので銀行の入出金記録も残りません'
+      '街全体で写真・動画撮影を禁止し、ネットやSNSへの掲載も100%ゼロ',
+      '完全源氏名と普段着通勤で普段の生活としっかり切り分け',
+      '報酬は全額その場で現金手渡しのため通帳に履歴が残りません'
     ],
     theme: {
       badgeBg: 'bg-purple-100 text-purple-900 border-purple-200',
@@ -170,16 +170,16 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
     emoji: '💬',
     wish: 'まだ応募するか迷っている',
     recommended: 'まず相談',
-    subText: '女性スタッフが24時間受付。質問や話を聞くだけでも大歓迎、無理な勧誘ゼロ',
+    subText: '専任スタッフが24時間対応。質問や情報収集だけでも大歓迎で、無理な勧誘は一切なし',
     actionType: 'line',
-    buttonLabel: '女性スタッフに相談する',
-    lineMessage: '【応募検討中の相談】\nまだ応募するか迷っているのですが、働き方やお店の雰囲気について話だけ聞いてみたいです。',
+    buttonLabel: '専任スタッフに相談する',
+    lineMessage: '【飛田新地ワーク・事前相談】\nまだ応募するか迷っている段階ですが、お店の雰囲気や働き方について話だけ聞いてみたいです。',
     badge: '相談無料・勧誘なし',
     expectedIncome: '相談無料（24時間受付）',
     keyPoints: [
-      '「話だけ聞いてみたい」「質問だけしたい」でも大歓迎',
-      '現場経験のある専任女性スタッフが親身に対応',
-      '相談後に応募しなくても違約金や引き止めは一切ありません'
+      '「話だけ聞いてみたい」「条件を確かめたい」だけでも大歓迎',
+      '現場を知る専任スタッフがあなたの目線で丁寧にお答え',
+      '相談後に応募を見送っても引き止めや営業連絡は一切ゼロ'
     ],
     theme: {
       badgeBg: 'bg-emerald-100 text-emerald-900 border-emerald-200',
@@ -409,7 +409,7 @@ export default function CompareDiagnostic({
         </div>
 
         {/* ========================================================
-            3. 表の下の案内テキスト ＆ 女性スタッフ相談CTA（ユーザー指定）
+            3. 表の下の案内テキスト ＆ 専任スタッフ相談CTA（ユーザー指定）
            ======================================================== */}
         <div className="bg-gradient-to-r from-rose-50 via-pink-50 to-rose-100/60 rounded-2xl sm:rounded-3xl border-2 border-rose-300/80 p-6 sm:p-8 text-center relative z-10 shadow-sm">
           <div className="w-12 h-12 rounded-full bg-rose-200 text-secondary mx-auto flex items-center justify-center mb-3 shadow-xs">
@@ -429,14 +429,14 @@ export default function CompareDiagnostic({
             type="button"
             onClick={() => {
               onConsultLine(
-                '女性スタッフ相談',
+                '専任スタッフ相談',
                 'どれを選べばいいかわからないのですが、希望や不安を聞いていただき、自分に合った働き方を一緒に考えてほしいです。「話だけ聞いてみたい」の段階なのですがよろしいでしょうか？'
               );
             }}
             className="inline-flex items-center justify-center gap-3 bg-[#06c755] hover:bg-[#05b34c] active:scale-98 text-white font-black text-sm sm:text-base px-8 sm:px-10 py-3.5 sm:py-4 rounded-2xl shadow-md transition-all cursor-pointer group"
           >
             <LucideIcon name="MessageCircle" size={20} className="text-white group-hover:scale-110 transition-transform" />
-            <span className="tracking-wide">→ 女性スタッフに相談する</span>
+            <span className="tracking-wide">→ 専任スタッフに相談する</span>
           </button>
 
           <p className="text-[11px] text-zinc-500 mt-3 font-medium">

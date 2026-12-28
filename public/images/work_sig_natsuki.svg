@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffcf8"/>
+      <stop offset="100%" stop-color="#f7efe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="220" rx="16" fill="url(#paper)"/>
+  <rect x="12" y="12" width="456" height="196" rx="12" fill="none" stroke="#e6d5cc" stroke-width="1.5"/>
+  <line x1="60" y1="162" x2="420" y2="162" stroke="#e9dbd3" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M92,146 C100,118 108,92 114,84 C118,108 124,134 130,144 C138,120 146,96 154,84 M160,132 C168,118 180,114 184,124 C186,134 174,142 166,138 C162,134 170,120 182,124 C188,128 190,140 198,138 C208,134 216,106 220,92 C216,114 214,132 222,138 C230,142 240,128 248,120 M208,110 L234,108 M256,118 C248,122 248,128 258,132 C266,136 264,144 252,144 C264,142 276,132 282,120 C282,132 284,140 292,138 C300,136 306,124 310,118 C308,130 310,140 318,138 C326,136 336,106 342,88 C338,112 334,132 334,140 M338,124 C346,114 356,110 360,114 C352,120 344,126 340,128 C348,134 356,140 366,138 C374,136 382,124 388,118 C386,130 388,138 398,136 M390,104 L390,104" fill="none" stroke="#2f1d24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="420" cy="54" r="20" fill="none" stroke="#7c3f58" stroke-width="1.4" opacity="0.55"/>
+  <circle cx="420" cy="54" r="15" fill="none" stroke="#7c3f58" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.55"/>
+  <text x="420" y="58" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3f58" opacity="0.75">確認済</text>
+  <text x="60" y="186" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#9a828a">VERIFIED CAST INTERVIEW — NATSUKI</text>
+</svg>

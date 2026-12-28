@@ -169,25 +169,25 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
       '@graph': [
         {
           '@type': 'BreadcrumbList',
-          '@id': 'https://tobitashinchi-recruit.com/faq#breadcrumb',
+          '@id': 'https://tobitashinchiwork.com/questions#breadcrumb',
           'itemListElement': [
             {
               '@type': 'ListItem',
               'position': 1,
-              'name': '飛田新地求人トップ',
-              'item': 'https://tobitashinchi-recruit.com/'
+              'name': '飛田新地ワークトップ',
+              'item': 'https://tobitashinchiwork.com/'
             },
             {
               '@type': 'ListItem',
               'position': 2,
-              'name': '飛田新地求人FAQ（全119問・8大目的別）',
-              'item': 'https://tobitashinchi-recruit.com/faq'
+              'name': '飛田新地ワークFAQ（全119問・8大目的別）',
+              'item': 'https://tobitashinchiwork.com/questions'
             }
           ]
         },
         {
           '@type': 'FAQPage',
-          '@id': 'https://tobitashinchi-recruit.com/faq#faq',
+          '@id': 'https://tobitashinchiwork.com/questions#faq',
           'mainEntity': [...highIntentEntities, ...standardEntities]
         }
       ]
@@ -248,12 +248,12 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
           <div className="mt-6 mb-2 p-4 sm:p-5 bg-white/90 rounded-2xl border border-rose-200 shadow-sm flex flex-col sm:flex-row items-center gap-4 text-left">
             <img 
               src={CONSULTANT_AVATAR_URL} 
-              alt="女性サポート担当 さくら" 
+              alt="サポート担当 あおい" 
               className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover border-2 border-rose-200 shadow-sm shrink-0" 
             />
             <div className="flex-1 text-center sm:text-left">
               <div className="inline-block bg-rose-100 text-rose-700 text-[10px] font-black px-2 py-0.5 rounded-full mb-1">
-                女性相談スタッフより
+                相談スタッフより
               </div>
               <p className="text-xs sm:text-sm font-bold text-zinc-900 leading-snug">
                 「こんなこと聞いてもいいのかな？」という不安もすべて解決します。
@@ -480,7 +480,7 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
                     setSelectedCategory(cat.id);
                     // Update URL query without full reload
                     if (typeof window !== 'undefined') {
-                      window.history.replaceState({}, '', `/faq?category=${cat.id}`);
+                      window.history.replaceState({}, '', `/questions?category=${cat.id}`);
                     }
                   }}
                   className={`flex flex-col items-start p-3 sm:p-3.5 rounded-2xl border text-left transition-all cursor-pointer ${
@@ -521,7 +521,7 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
               onClick={() => {
                 setSelectedCategory('all');
                 if (typeof window !== 'undefined') {
-                  window.history.replaceState({}, '', '/faq');
+                  window.history.replaceState({}, '', '/questions');
                 }
               }}
               className={`text-xs font-bold px-3.5 py-1.5 rounded-xl border transition-all cursor-pointer inline-flex items-center gap-1.5 ${
@@ -619,7 +619,7 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
                       window.history.replaceState(
                         {},
                         '',
-                        cat.id === 'all' ? '/faq' : `/faq?category=${cat.id}`
+                        cat.id === 'all' ? '/questions' : `/questions?category=${cat.id}`
                       );
                     }
                   }}
@@ -814,7 +814,7 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
           <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 bg-white rounded-full overflow-hidden border-2 border-secondary/30 shadow-md transform -rotate-3 hover:rotate-0 transition-transform">
             <img 
               src={CONSULTANT_AVATAR_URL} 
-              alt="店舗採用担当 さくら" 
+              alt="店舗採用担当 あおい" 
               className="w-full h-full object-cover" 
               loading="lazy"
               decoding="async"
@@ -823,7 +823,7 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
                 const target = e.currentTarget;
                 if (!target.dataset.tried) {
                   target.dataset.tried = '1';
-                  target.src = '/images/sakura_advisor_portrait_1788920514818.jpg';
+                  target.src = '/images/advisor_illust_1798274663929.jpg';
                 } else {
                   target.onerror = null;
                 }
@@ -832,7 +832,7 @@ export default function FAQPage({ initialCategory, onNavigateHome, onCtaclick }:
           </div>
           <div className="flex-1 text-center sm:text-left">
             <div className="inline-block bg-white text-secondary text-[11px] font-extrabold px-3 py-0.5 rounded-full border border-rose-200 mb-1.5 shadow-xs">
-              店舗採用担当 さくらより
+              店舗採用担当 あおいより
             </div>
             <p className="font-sans text-xs sm:text-sm font-semibold text-zinc-800 leading-relaxed mb-3">
               「当店は働きやすさと安心感を一番に大切にしています。どんな些細な疑問や不安も気軽にお話しくださいね」

@@ -126,9 +126,9 @@ export default function Testimonials() {
                               const target = e.currentTarget;
                               target.onerror = null;
                               const fallbacks = [
-                                '/images/tobita_cast_two_real_1782374841336.jpg',
-                                '/images/tobita_cast_three_real_1782374857559.jpg',
-                                '/images/tobita_cast_one_real_1782374824918.jpg'
+                                '/images/cast_illust_one_1798274663575.jpg',
+                                '/images/cast_illust_two_1798274666445.jpg',
+                                '/images/cast_illust_three_1798274666438.jpg'
                               ];
                               target.src = fallbacks[idx % fallbacks.length];
                             }}
@@ -537,16 +537,16 @@ export default function Testimonials() {
             "@context": "https://schema.org",
             "@graph": TESTIMONIALS.map((t) => ({
               "@type": "Article",
-              "@id": `https://tobitashinchi-recruit.com/#interview-${t.id}`,
+              "@id": `https://tobitashinchiwork.com/#interview-${t.id}`,
               "headline": `飛田新地で働いた女性インタビュー【${t.name}さん・年齢:${t.profile.ageGroup}・前職:${t.profile.previousJob}・勤務歴:${t.profile.workPeriod}】`,
               "description": `${t.name}さん（${t.profile.ageGroup}・前職:${t.profile.previousJob}・経験:${t.profile.nightWorkExp}）への公式対面インタビュー。取材日:${t.profile.interviewDate}。実在キャストの自署同意書保管・リアルな本音。`,
               "datePublished": "2026-03-14",
-              "dateModified": "2026-08-20",
+              "dateModified": "2026-12-26",
               "inLanguage": "ja-JP",
               "author": {
                 "@type": "Person",
                 "name": t.profile.interviewer,
-                "jobTitle": "女性サポート相談担当（元キャスト歴8年）"
+                "jobTitle": "サポート相談担当（元キャスト歴8年）"
               },
               "about": {
                 "@type": "Person",
@@ -557,9 +557,9 @@ export default function Testimonials() {
               "articleBody": `${t.quote} 前職は${t.profile.previousJob}、夜職経験は${t.profile.nightWorkExp}。${t.story.situationBefore} ${t.story.firstDayImpression} ${t.story.actualEarnings} ${t.story.adviceForOthers}`,
               "publisher": {
                 "@type": "Organization",
-                "name": "飛田新地求人 飛田ガールズ（料理組合公認料亭直営）",
-                "url": "https://tobitashinchi-recruit.com",
-                "logo": "https://tobitashinchi-recruit.com/favicon.svg"
+                "name": "飛田新地ワーク（飛田新地料理組合加盟・料亭直営）",
+                "url": "https://tobitashinchiwork.com",
+                "logo": "https://tobitashinchiwork.com/favicon.png"
               }
             }))
           })

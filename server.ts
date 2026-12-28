@@ -40,19 +40,9 @@ async function startServer() {
       return res.redirect(301, cleanUrl);
     }
 
-    // 2. Soft 404 URL Map
+    // 2. Canonical URL Redirect Map
     const LEGACY_URL_REDIRECTS: Record<string, string> = {
-      '/blog/tobitashinchi-dormitory-lifestyle-support': '/blog/tobitashinchi-housing-support',
-      '/blog/tobitashinchi-tax-declaration-guide': '/blog/tobitashinchi-tax-guide',
-      '/blog/tobitashinchi-privacy-alibi-support': '/blog/tobitashinchi-identity-alibi-safety-measures',
-      '/blog/tobitashinchi-physical-mental-care-guide': '/blog/tobitashinchi-stamina-mental-care-100k',
-      '/blog/tobitashinchi-fake-job-scout-warning': '/blog/tobitashinchi-scout-fraud-avoidance-safe-recruitment',
-      '/blog/tobitashinchi-daily-work-routine-guide': '/blog/tobitashinchi-daily-schedule-work-flow-detail',
-      '/comparison': '/compare',
-      '/target-categories': '/compare',
-      '/target-jobs': '/compare',
-      '/categories': '/compare',
-      '/company': '/about',
+      '/about': '/company',
     };
 
     const cleanReqPath = req.path.replace(/\/$/, '') || '/';
@@ -195,8 +185,9 @@ async function startServer() {
       };
 
       const selectedCategoryLabel = categoryLabels[category] || 'お役立ちガイド';
-      const prompt = `あなたは飛田新地の老舗料亭で長年働く信頼できる女性サポートスタッフ「さくら」です。
+      const prompt = `あなたは飛田新地ワーク（老舗料亭グループ直営の公式求人窓口）で長年働く信頼できる女性サポートスタッフ「あおい」です。
 これから飛田新地で働きたいと考えている未経験・不安を抱える女性に向けて、安心感と説得力のある解説コラム記事を ${count} 件作成してください。
+※重要ルール：当サイトは料亭直営求人のため、「紹介」「あっせん」「斡旋」「仲介」といった表現は一切使用せず、「直営店舗での直接採用」「当グループ直営店のご案内」等で表現してください。応募資格は満20歳以上（20歳未満・高校生不可）として記載してください。
 
 【対象カテゴリ】: ${selectedCategoryLabel} (${category})
 ${customTopic ? `【指定テーマ】: ${customTopic}` : ''}
@@ -214,7 +205,7 @@ ${customTopic ? `【指定テーマ】: ${customTopic}` : ''}
     "summary": "100文字程度の要約",
     "eyeCatch": "🌸",
     "author": {
-      "name": "さくら",
+      "name": "あおい",
       "role": "女性サポートスタッフ（歴8年）",
       "avatar": "👩‍💼"
     },
@@ -232,7 +223,7 @@ ${customTopic ? `【指定テーマ】: ${customTopic}` : ''}
 ]`;
 
       const response = await ai.models.generateContent({
-        model: 'gemini-2.5-flash',
+        model: 'gemini-3.5-flash-lite',
         contents: prompt,
         config: {
           responseMimeType: 'application/json',

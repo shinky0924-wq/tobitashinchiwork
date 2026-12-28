@@ -75,9 +75,16 @@ export interface SiteContent {
 
 export const DEFAULT_SITE_CONTENT: SiteContent = siteContentJson as any;
 
+const SITE_CONTENT_VERSION = '20261226_tobitashinchiwork_v7';
+
 export function getStoredSiteContent(): SiteContent {
   if (typeof window === 'undefined') return DEFAULT_SITE_CONTENT;
   try {
+    if (localStorage.getItem('custom_site_content_version') !== SITE_CONTENT_VERSION) {
+      localStorage.setItem('custom_site_content_version', SITE_CONTENT_VERSION);
+      localStorage.setItem('custom_site_content', JSON.stringify(DEFAULT_SITE_CONTENT));
+      return DEFAULT_SITE_CONTENT;
+    }
     const stored = localStorage.getItem('custom_site_content');
     if (!stored) {
       return DEFAULT_SITE_CONTENT;

@@ -49,116 +49,116 @@ export interface AuthorProfile {
 }
 
 export function getAuthorProfile(author?: { name?: string; role?: string; avatar?: string }): AuthorProfile {
-  const name = author?.name || 'さくら';
-  const role = author?.role || '女性サポートスタッフ（歴8年）';
+  const name = author?.name || 'あおい';
+  const role = author?.role || '飛田新地ワーク サポートスタッフ（歴8年）';
   const avatar = author?.avatar || '👩‍💼';
 
   // Specific profiles based on author name/role
-  if (name.includes('木村') || role.includes('採用') || role.includes('給料') || role.includes('給与')) {
+  if (name.includes('高橋') || role.includes('採用') || role.includes('給料') || role.includes('給与')) {
     return {
-      name: name || 'マネージャー木村',
-      role: role || '採用・給与管理担当',
+      name: name || 'マネージャー高橋',
+      role: role || '飛田新地ワーク 採用・給与管理担当',
       avatar: avatar || '👨‍💼',
-      badge: '採用・給料管理責任者 監修',
-      experienceTag: '給与・契約法務管理歴12年',
-      comment: '飛田新地の料亭組合規約および給与計算（50%バック即日全額日払い）、天引きなしの契約ルールを厳格に管理・精査した上で解説しています。',
-      bio: '飛田新地エリアの料亭求人・給与管理を12年にわたり統括。全額日払いの透明な報酬計算、法令遵守の雇用契約、オートロック付き個室マンション寮の設備管理を担当。虚偽や誇大広告のない「正確な現場基準」をお伝えします。'
+      badge: '採用・給与管理責任者 監修',
+      experienceTag: '給与・法令管理歴12年',
+      comment: '料理組合のルールに沿ったわかりやすいお給料の仕組み（売上50%バック・その日に全額現金手渡し・天引きなし）と安心の応募条件を解説しています。',
+      bio: '飛田新地エリアの直営料亭グループで12年にわたり採用・給与管理を担当。わかりやすい日払い精算、満20歳以上の年齢確認、オートロック個室マンション寮の管理まで、正直で正確な現場情報を発信しています。'
     };
   }
 
-  if (name.includes('しほ') || role.includes('元キャスト・現相談員') || role.includes('相談員') || role.includes('サポートスタッフ')) {
+  if (name.includes('かえで') || role.includes('元キャスト・現相談員') || role.includes('相談員') || role.includes('サポートスタッフ')) {
     return {
-      name: name || 'しほ',
-      role: '料亭直営 女性スタッフ（元キャスト）',
-      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/sakura_advisor_portrait_1788920514818.jpg',
-      badge: '料亭直営 元キャストスタッフ執筆',
-      experienceTag: '料亭キャスト勤務3年＋女性サポート歴4年',
-      comment: '私自身が実際に料亭の玄関に座って働いていた経験から、女の子が本当に不安に感じるポイント（身バレ・生理・体力）のリアルな本音を包み隠さずお伝えします。',
-      bio: '飛田新地の料亭キャストとして3年間の勤務を経験後、現在は料亭直営の女性サポート・採用スタッフとして従事。現場経験者だからこそ分かる『初日の緊張』『確定申告のやり方』『無理のない稼ぎ方』を親身にアドバイスしています。'
+      name: name || 'かえで',
+      role: '飛田新地ワーク 直営専任スタッフ（元キャスト）',
+      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/advisor_illust_1798274663929.jpg',
+      badge: '直営元キャストスタッフ執筆',
+      experienceTag: '料亭勤務3年＋手厚いサポート歴4年',
+      comment: '私自身が玄関に座って働いた実体験をもとに、身バレや体調管理、初日の緊張など女性が本当に気になる疑問へ率直にお答えします。',
+      bio: '飛田新地の直営料亭で3年間キャストとして勤務したのち、現在は飛田新地ワークの専任スタッフとして応募相談・現場フォローを担当。経験者だからこそ寄り添える実践的なアドバイスを届けています。'
     };
   }
 
-  if (name.includes('さゆり') || role.includes('人気キャスト') || role.includes('オーナーサポート')) {
+  if (name.includes('ちひろ') || role.includes('人気キャスト') || role.includes('オーナーサポート')) {
     return {
-      name: name || 'さゆり',
-      role: role || '元・人気キャスト（現オーナーサポート）',
-      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/tobita_cast_one_real_1782374824918.jpg',
+      name: name || 'ちひろ',
+      role: role || '元・人気キャスト（現現場トレーナー）',
+      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/cast_illust_three_1798274666438.jpg',
       badge: '元人気キャスト・接客指導 監修',
-      experienceTag: 'メイン・青春通りトップ経験＋育成歴5年',
-      comment: '玄関（上がり框）での座り方や笑顔で手を振るコツ、仲居さんとの呼吸の合わせ方、短時間でお客さまに喜んでいただくプロのコツなど、現場で確実に役立つ実践テクニックを共有します。',
-      bio: 'メイン通り・青春通りの人気料亭で長年トップキャストとして活躍。現在は料亭の現場サポートおよび新人女性の接客指導・マナー研修を担当。容姿だけに頼らず『愛嬌と笑顔』で日給10万円以上を安定して稼ぐ極意を伝授します。'
+      experienceTag: '主要通りトップ経験＋育成歴5年',
+      comment: '玄関での自然な微笑み方や姿勢、仲居さんとの連携、短時間で心地よい空間をつくるおもてなしのコツを現場目線でお伝えします。',
+      bio: '青春通り・メイン通りの直営料亭で長年活躍した元トップキャスト。現在は新人女性向けのマナー案内や現場フォローを担当し、容姿だけに頼らず笑顔と愛嬌で安定して稼ぐポイントを伝えています。'
     };
   }
 
-  if (name.includes('みく') || role.includes('昼職と掛け持ち') || role.includes('Wワーク')) {
+  if (name.includes('のぞみ') || role.includes('昼職と掛け持ち') || role.includes('Wワーク')) {
     return {
-      name: name || 'みく',
-      role: role || '現役キャスト（2年目・昼職と掛け持ち）',
-      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/tobita_cast_two_real_1782374841336.jpg',
-      badge: '現役キャスト（昼職Wワーク）体験レポ',
-      experienceTag: '平日OL×週末飛田新地 2年目',
-      comment: '会社に絶対に副業がバレない住民税の普通徴収手続きや、平日の体力配分など、Wワーク実践者としての生の声をお届けします。',
-      bio: '昼間は一般企業のOLとして勤務しながら、週末や有給を活用して飛田新地で働く現役キャスト2年目。住民税の普通徴収による完全秘密保持や、無理のない週末シフトでの貯金・資産形成リアルを女性目線で執筆しています。'
+      name: name || 'のぞみ',
+      role: role || '現役キャスト（2年目・昼職Wワーク）',
+      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/cast_illust_one_1798274663575.jpg',
+      badge: '現役Wワークキャスト 体験レポ',
+      experienceTag: '平日会社員×週末シフト 2年目',
+      comment: '昼職に知られないための住民税普通徴収や、無理のない週末スケジュール調整など、掛け持ち勤務のリアルな工夫をまとめています。',
+      bio: '平日は一般企業で勤務しながら、週末や連休を中心に飛田新地ワークの直営料亭で働く現役キャスト2年目。本業との両立やプライベートを守りながら着実に貯金する実体験を発信しています。'
     };
   }
 
-  if (name.includes('美紀') || (role.includes('現役キャスト') && role.includes('23歳'))) {
+  if (name.includes('菜々子') || (role.includes('現役キャスト') && role.includes('23歳'))) {
     return {
-      name: name || '美紀',
+      name: name || '菜々子',
       role: role || '現役キャスト（歴2年・23歳）',
-      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/tobita_cast_three_real_1782374857559.jpg',
+      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/cast_illust_two_1798274666445.jpg',
       badge: '20代現役キャスト リアル体験談',
-      experienceTag: '地方上京組・飛田新地2年目（23歳）',
-      comment: 'まったくの未経験からカバン一つで上京してスタートした私が、実際の寮の暮らし心地やお給料の使い道をありのままにレポートします。',
-      bio: '21歳のときに地方から上京（来阪）し、未経験から飛田新地で働き始めた20代現役キャスト。家具家電付きのマンション寮のリアルな設備、毎日の持ち物、初日の面接・出勤時の体験談など、同世代の女の子のリアルな疑問にお答えします。'
+      experienceTag: '地方から来阪・勤務2年目（23歳）',
+      comment: '未経験のまま地方から大阪へ移り住んだ経験をもとに、個室マンション寮での暮らしや日々の働き方をありのままに書いています。',
+      bio: '21歳で地方から来阪し、未経験から飛田新地ワークでスタートした現役キャスト。家具家電付き個室寮の住み心地や持ち物、初出勤のリアルな印象など同世代の疑問に答えています。'
     };
   }
 
-  if (name.includes('るな') || role.includes('天王寺在住')) {
+  if (name.includes('みお') || role.includes('天王寺在住')) {
     return {
-      name: name || 'るな',
-      role: role || '現役キャスト（22歳・天王寺在住）',
-      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/tobita_cast_one_1781787976936.jpg',
+      name: name || 'みお',
+      role: role || '現役キャスト（22歳・大阪在住）',
+      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/cast_illust_three_1798274666438.jpg',
       badge: '現役キャスト 等身大レポート',
-      experienceTag: '飛田新地勤務歴1年半（22歳）',
-      comment: 'メイクや衣装の選び方、仲居さんとのおしゃべり、休日のリフレッシュ方法など、毎日のリアルな日常を分かりやすくまとめました。',
-      bio: '天王寺エリア在住の20代現役キャスト。料亭での衣装（ドレス・着物）の着こなしやメイクの工夫、待機時間の過ごし方、疲れない体力管理法など、現役ならではの等身大の視点で発信しています。'
+      experienceTag: '勤務歴1年半（22歳）',
+      comment: 'ドレスや浴衣の選び方、仲居さんとの和やかなやり取り、待機時間の過ごし方や休日のリフレッシュ法まで等身大でお伝えします。',
+      bio: '大阪エリア在住の20代現役キャスト。衣装コーディネートやヘアメイクの工夫、無理なく続けるための体調ケアなど、日々の現場の雰囲気を親しみやすく発信しています。'
     };
   }
 
-  if (name.includes('ゆい') || role.includes('生活支援') || role.includes('寮案内')) {
+  if (name.includes('ほのか') || role.includes('生活支援') || role.includes('寮案内')) {
     return {
-      name: name || 'ゆい',
-      role: role || '女性サポートスタッフ（生活・寮手配担当）',
-      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/tobita_cast_two_1781787990991.jpg',
-      badge: '生活支援・出稼ぎサポート担当',
-      experienceTag: '女性生活支援・寮手配歴5年',
-      comment: '地方からの出稼ぎや引っ越しを伴う応募でも安心していただけるよう、生活環境や初期費用0円の住居サポート情報を詳しく解説します。',
-      bio: '女性サポートスタッフとして、地方からの出稼ぎ希望者や一人暮らし希望者の生活立ち上げ・寮案内を中心に担当。即入居可能なオートロック付きマンションの手配から日用品の準備まで、安心して新生活を送れるようサポートしています。'
+      name: name || 'ほのか',
+      role: role || '飛田新地ワーク 専任スタッフ（生活・寮サポート担当）',
+      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/cast_illust_one_1798274663575.jpg',
+      badge: '生活支援・個室寮サポート担当',
+      experienceTag: '住居・出稼ぎサポート歴5年',
+      comment: '地方からの短期出稼ぎや一人暮らしの立ち上げでも不安がないよう、初期費用ゼロの個室寮や往復交通費支給の手順を分かりやすくご案内します。',
+      bio: '飛田新地ワークの生活支援担当として、遠方からの応募者や個室マンション寮の入居準備をフォロー。防犯性の高いお部屋選びから大阪到着時のお迎えまで細やかにサポートしています。'
     };
   }
 
-  if (name.includes('ひまり') || role.includes('カウンセラー') || role.includes('応募相談')) {
+  if (name.includes('こはる') || role.includes('カウンセラー') || role.includes('応募相談')) {
     return {
-      name: name || 'ひまり',
-      role: role || '女性サポートスタッフ（相談カウンセラー）',
-      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/tobita_cast_three_real_1782374857559.jpg',
-      badge: 'LINE相談・初心者カウンセラー',
-      experienceTag: '女性カウンセリング・応募相談歴4年',
-      comment: '初めての応募で不安や緊張を抱えている方が少しでも安心できるよう、丁寧で分かりやすい解説を心掛けています。',
-      bio: '応募前のLINE相談や面接前の不安解消を担当する女性アドバイザー。夜職がまったく初めての方でもリラックスして疑問を解消できるよう、寄り添った丁寧なカウンセリングを行っています。'
+      name: name || 'こはる',
+      role: role || '飛田新地ワーク 相談担当担当',
+      avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/cast_illust_two_1798274666445.jpg',
+      badge: 'LINE事前相談・初心者担当',
+      experienceTag: '女性応募カウンセリング歴4年',
+      comment: '「まずは話だけ聞きたい」という段階の小さな不安にも丁寧に寄り添い、安心して一歩を踏み出せる情報をお届けします。',
+      bio: '飛田新地ワーク公式LINEでの事前相談や未経験者向けの不安解消を担当。強引な勧誘は一切せず、一人ひとりの希望ペースに合わせた働き方をご提案しています。'
     };
   }
 
-  // Default: さくら (女性サポートスタッフ歴8年)
+  // Default: あおい (サポートスタッフ歴8年)
   return {
-    name: name || 'さくら',
-    role: role || '女性サポートスタッフ（歴8年）',
-    avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/sakura_advisor_portrait_1788920514818.jpg',
-    badge: '記事監修・実務執筆',
-    experienceTag: '女性相談窓口歴8年 / のべ1,000名以上対応',
-    comment: 'ネット上の不確かな噂や誇大広告ではなく、実際の料亭現場での採用基準、給与システム、女性の安全管理規約に基づいた事実のみを記載しています。',
-    bio: '飛田新地での女性サポート歴8年。未経験者から出稼ぎ希望者まで、のべ1,000名以上の相談・面接案内を担当。給与システム、身バレ防止、衛生管理、生活支援に関する現場の最新情報を発信しています。'
+    name: name || 'あおい',
+    role: role || '飛田新地ワーク 手厚いサポート統括（歴8年）',
+    avatar: avatar && !avatar.match(/[\uD800-\uDBFF][\uDC00-\uDFFF]/) ? avatar : '/images/advisor_illust_1798274663929.jpg',
+    badge: '記事監修・直営スタッフ執筆',
+    experienceTag: '相談窓口歴8年 / のべ1,000名以上対応',
+    comment: 'ネット上の憶測や誇張ではなく、飛田新地ワーク直営料亭の実際の募集条件・報酬ルール・安全管理基準にもとづく確かな情報だけをまとめています。',
+    bio: '飛田新地エリアでの手厚いサポート歴8年。未経験の方から短期出稼ぎ・Wワーク希望の方まで、のべ1,000名以上の相談と面談を担当。給与・身バレ対策・個室寮・衛生管理の最新情報を発信しています。'
   };
 }
 
@@ -210,7 +210,7 @@ export function getValidArticleEyeCatch(art: { id?: string | number; category?: 
     return getValidArticleEyeCatch({ eyeCatch: categoryMatch.eyeCatch });
   }
 
-  return '/images/col_beginner_guide_art_1787803245812.jpg';
+  return '/images/advisor_illust_1798274663929.jpg';
 }
 
 export function mergeWithDefaultArticles(incomingArticles: BlogArticle[]): { merged: BlogArticle[]; hasChanges: boolean } {
@@ -251,7 +251,7 @@ export function mergeWithDefaultArticles(incomingArticles: BlogArticle[]): { mer
   return { merged, hasChanges };
 }
 
-const BLOG_DATA_VERSION = '20261019_our_shop_unified_v11';
+const BLOG_DATA_VERSION = '20261226_tobitashinchiwork_v22';
 
 export function getStoredArticles(): BlogArticle[] {
   if (typeof window === 'undefined') return BLOG_ARTICLES;

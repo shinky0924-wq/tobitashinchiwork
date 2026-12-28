@@ -157,7 +157,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
         }`}
       >
         <div className="flex justify-between items-center w-full px-3.5 sm:px-6 lg:px-8 max-w-[1240px] mx-auto">
-          {/* Logo: 飛田ガールズ */}
+          {/* Logo: 飛田新地ワーク */}
           <a 
             href="#" 
             onClick={(e) => {
@@ -170,8 +170,8 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
           >
             <div className="relative w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full overflow-hidden border border-rose-200/80 shadow-sm shadow-rose-200/60 transition-all duration-300 group-hover:scale-105 group-hover:shadow-md">
               <img
-                src="/favicon.png"
-                alt="飛田ガールズ アイコン"
+                src="/favicon.png?v=2"
+                alt="飛田新地ワーク アイコン"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
@@ -181,15 +181,15 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
             </div>
             <div className="flex flex-col">
               <span className="font-display font-black text-base sm:text-lg md:text-xl text-transparent bg-clip-text bg-gradient-to-r from-rose-600 via-pink-600 to-rose-700 tracking-tight flex items-center gap-1">
-                飛田ガールズ
+                飛田新地ワーク
               </span>
               <span className="text-[9px] sm:text-[10px] font-sans font-bold text-rose-700 tracking-wider -mt-0.5 block">
-                Tobita Girls・料亭直営求人
+                Tobita Shinchi Work・料亭直営
               </span>
             </div>
           </a>
 
-          {/* Desktop Navigation: 飛田ガールズ メニューバー */}
+          {/* Desktop Navigation: 飛田新地ワーク メニューバー */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5" id="desktop-navigation">
             {/* 1. 求人トップ */}
             <a
@@ -384,7 +384,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
               <div className="flex items-center justify-between pb-2 border-b border-rose-100">
                 <div className="flex items-center gap-2">
                   <span className="font-display font-black text-rose-600 text-sm">
-                    飛田ガールズ メニュー
+                    飛田新地ワーク メニュー
                   </span>
                 </div>
                 <span className="text-[10px] text-zinc-500 font-bold">項目をタップして移動</span>

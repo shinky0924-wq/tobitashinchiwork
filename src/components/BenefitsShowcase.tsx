@@ -16,42 +16,42 @@ export const BENEFITS_ITEMS = [
     id: 'benefit-zero-deduction',
     icon: 'ShieldCheck',
     color: 'from-amber-500 to-rose-500',
-    badge: '完全0円保証',
+    badge: '天引き完全0円',
     badgeBg: 'bg-amber-100 text-amber-800 border-amber-200',
-    title: '雑費・天引き 完全0円',
-    summary: '待機料・厚生費・ロッカー代などの差し引きは一切なし。稼いだお給料がそのまま手元に残ります。',
+    title: '雑費・変な天引きは一切0円',
+    summary: '厚生費やロッカー代、待機カットなどの引かれ物はゼロ。がんばった分がそのまま手元に残ります。',
     points: [
-      '売上50%完全バック・即日全額現金日払い手渡し',
-      '待機料・ロッカー代・部屋使用料・雑費など名目を問わず天引きゼロ',
-      'お客様からのチップも100%女の子のもの（お店の天引きなし）'
+      '売上50%バック・その日のうちに全額を現金で手渡し',
+      '雑費・部屋代・待機カットなど余計な差し引きは一切なし',
+      'お客さまからいただいたチップも100%そのまま自分のものに'
     ]
   },
   {
     id: 'benefit-dorm',
     icon: 'Home',
     color: 'from-rose-500 to-pink-500',
-    badge: '即日入居OK',
+    badge: '即日入居対応',
     badgeBg: 'bg-rose-100 text-rose-800 border-rose-200',
-    title: 'オートロック個室マンション寮完備',
-    summary: '家具家電・Wi-Fi完備の清潔な完全個室マンション。カバン1つで即日から新生活を始められます。',
+    title: '家具家電付き・オートロック完全個室寮',
+    summary: '家電やWi-Fiがそろったきれいなワンルームマンションを用意。少ない荷物でその日から新生活をスタートできます。',
     points: [
-      '敷金・礼金・保証人・初期費用すべて0円で即日入居可能',
-      '冷蔵庫・洗濯機・電子レンジ・テレビ・ベッド・エアコン・無料Wi-Fi完備',
-      'オートロック＆モニター付きインターホンで防犯・プライバシーも万全'
+      '敷金・礼金・保証人などの初期費用ゼロで当日から入居OK',
+      '冷蔵庫・洗濯機・電子レンジ・テレビ・ベッド・エアコン・Wi-Fi完備',
+      'オートロックとモニター付きインターホンで防犯・プライバシーも安心'
     ]
   },
   {
     id: 'benefit-transport',
     icon: 'Train',
     color: 'from-blue-500 to-indigo-500',
-    badge: '往復全額負担',
+    badge: '往復交通費支給',
     badgeBg: 'bg-blue-100 text-blue-800 border-blue-200',
-    title: '地方・遠方からの出稼ぎ交通費全額支給',
-    summary: '全国各地からの出稼ぎ希望者へ、往復交通費を全額当店が負担支給いたします。',
+    title: '地方・遠方からの出稼ぎ交通費を全額サポート',
+    summary: '全国各地から大阪へ来てくれる女性を対象に、往復の交通費をお店が全額サポートします。',
     points: [
-      '新幹線・飛行機・特急・高速夜行バスなど実費往復全額支給',
-      '領収書またはチケット控えをお持ちいただければ初日稼働後に精算手渡し',
-      '短期集中（2泊3日〜週末のみ）から長期滞在まで柔軟に対応'
+      '新幹線・飛行機・特急・高速バスなどの往復代を全額支給',
+      '領収書かチケットの控えを見せていただければ初日終わりに現金でお渡し',
+      '2泊3日や週末だけの短期から長期滞在まで希望に合わせて調整OK'
     ]
   },
   {
@@ -60,40 +60,40 @@ export const BENEFITS_ITEMS = [
     color: 'from-purple-500 to-rose-500',
     badge: '手ぶら出勤OK',
     badgeBg: 'bg-purple-100 text-purple-800 border-purple-200',
-    title: '衣装・ドレス・靴・ヘアメイク一式無料貸出',
-    summary: '事前準備や持参物は一切不要！可愛いドレスや浴衣、着物、コスメ道具まで全完備。',
+    title: 'ドレス・和装・靴・ヘアメイク道具を無料貸出',
+    summary: '事前の買い揃えや大きな荷物は不要。上品なドレスや浴衣、ヒール、スタイリング備品まで店内に完備しています。',
     points: [
-      'トレンドの可愛いドレス、ワンピース、和装（着物・浴衣）、ヒール靴まで全サイズ完備',
-      'ヘアアイロン（コテ・ストレート）、コスメ・アメニティも自由に使用可能',
-      '私服手ぶらでそのまま出勤・お仕事後に着替えて退勤OK'
+      'ワンピース・ドレス・浴衣・着物・パンプスまで豊富なサイズを展開',
+      'ヘアアイロンやコテ、基本コスメ・アメニティも自由に利用可能',
+      '普段着のまま手ぶらで出勤し、帰りは私服に着替えてそのまま退勤'
     ]
   },
   {
     id: 'benefit-alcohol-free',
     icon: 'Coffee',
     color: 'from-emerald-500 to-teal-500',
-    badge: '飲酒の強要ゼロ',
+    badge: 'ノンアルコール',
     badgeBg: 'bg-emerald-100 text-emerald-800 border-emerald-200',
-    title: 'お酒・アルコール一切不要＆ノルマなし',
-    summary: 'お酒を飲む必要は一切ありません。ソフトドリンクでリラックスしておもてなしできます。',
+    title: 'お酒の飲酒ゼロ＆ノルマ・罰金なし',
+    summary: 'アルコール提供のない料亭スタイルのため、お酒が飲めない方も体調を崩さず自然体で働けます。',
     points: [
-      'お酒が全く飲めない方、苦手な方、翌日に本業や学業がある方も100%安心',
-      '売上ノルマ・指名ノルマ・同伴プレッシャー・ペナルティ罰金なし',
-      '1回15〜20分の短時間接客で、無理なく自分のペースで稼げます'
+      'お酒を飲む必要がなく、翌日に本業や学業がある方でも無理なく両立',
+      '指名ノルマ・売上目標・同伴・アフター・欠勤罰金はすべてなし',
+      '1回15〜20分の短時間おもてなしだから体力負担も最小限'
     ]
   },
   {
     id: 'benefit-support',
     icon: 'HeartHandshake',
     color: 'from-pink-500 to-rose-500',
-    badge: '女性スタッフ常駐',
-    badgeBg: 'bg-pink-100 text-pink-800 border-pink-200',
-    title: '専任女性スタッフ常駐＆身バレ完全防止',
-    summary: '女性ならではの細やかな体調管理や相談受付。街全体が撮影禁止で身バレも防ぎます。',
+    badge: '専任スタッフ常駐',
+    badgeBg: 'bg-pink-100 text-rose-800 border-pink-200',
+    title: '専任スタッフ常駐＆徹底した身バレ防止',
+    summary: '現場経験を持つ担当者が体調やシフトをきめ細かくフォロー。街全体の撮影禁止ルールでプライバシーも万全です。',
     points: [
-      '専任女性スタッフ（さくら）常駐＋各部屋前のベテラン仲居さんが常時見守り',
-      'Webサイト・SNSへの顔写真掲載一切ゼロ（完全非公開・100%守秘義務）',
-      '完全源氏名（お仕事用のお名前）使用、特定エリアを避けたシフト調整も可能'
+      '専任スタッフと各店舗のベテラン仲居さんが連携して安心見守り',
+      'Webサイト・SNS・店頭への顔写真掲載は100%ゼロ（完全非公開）',
+      '源氏名での勤務・私服通勤・ご希望エリアに配慮した配属調整に対応'
     ]
   }
 ];
@@ -101,43 +101,43 @@ export const BENEFITS_ITEMS = [
 export const BENEFIT_COMPARISONS = [
   {
     item: '雑費・天引き',
-    ourShop: '完全0円（引かれ物一切なし）',
-    otherShop: '日給から待機料・厚生費など5,000〜15,000円天引き'
+    ourShop: '完全0円（よくわからない引かれ物は一切なし）',
+    otherShop: '厚生費や待機料などの名目で日給から数千円〜1万円超を天引き'
   },
   {
-    item: 'お給料の支給形態',
-    ourShop: '売上50%完全即日全額日払い（手渡し現金）',
-    otherShop: '一部日払いのみ、残りは翌月振込や調整金保留'
+    item: '報酬の受け取り',
+    ourShop: '売上50%を退勤時に全額現金で即日手渡し',
+    otherShop: '日払い上限あり・残額は翌月振込や精算保留になるケースも'
   },
   {
-    item: '交通費',
-    ourShop: '地方・遠方からの往復交通費を全額支給',
-    otherShop: '自己負担、または規定売上未達の場合は支給なし'
+    item: '遠方交通費',
+    ourShop: '全国各地からの往復移動費を全額支給',
+    otherShop: '自己負担、または厳しい規定本数を達成しないと支給対象外'
   },
   {
-    item: '寮・住居',
-    ourShop: 'オートロック家具家電付き完全個室マンション即日入居',
-    otherShop: '相部屋・雑居ビルの一室、または敷金・保証金が必要'
+    item: '住居・個室寮',
+    ourShop: 'オートロック・家具家電付き完全個室マンションへ即日入居',
+    otherShop: '相部屋や老朽物件、あるいは高額な保証金・初期費用が必要'
   },
   {
-    item: '衣装・ヘアメイク',
-    ourShop: 'ドレス・着物・靴・コスメ・ヘアアイロンすべて無料貸出',
-    otherShop: '衣装レンタル代やクリーニング代が日給から引かれる'
+    item: '衣装・身支度',
+    ourShop: 'ドレス・和装・靴・ヘアアイロン・備品をすべて無料貸出',
+    otherShop: '衣装レンタル費やクリーニング代が毎回報酬から差し引かれる'
   },
   {
-    item: 'お酒・飲酒',
-    ourShop: 'お酒一切不要（お茶やソフトドリンクでおもてなし）',
-    otherShop: 'お酒の付き合いが必須、二日酔いや体調不良のリスク'
+    item: 'お酒・体調面',
+    ourShop: '飲酒ゼロ（お茶やソフトドリンクのみでおもてなし）',
+    otherShop: 'お酒の付き合いが求められ、二日酔いや体調管理が大変'
   },
   {
-    item: '写真掲載・プライバシー',
-    ourShop: 'ネット写真ゼロ（100%非公開）・街全体が撮影禁止',
-    otherShop: 'HPやSNSへの顔写真・体型写真掲載を求められる'
+    item: '写真・プライバシー',
+    ourShop: 'ネット写真掲載ゼロ・街全体で撮影禁止・完全源氏名',
+    otherShop: '求人ページやSNSへの宣材写真・体型写真の掲載が必須'
   },
   {
-    item: 'サポート体制',
-    ourShop: '専任女性スタッフ常駐＋仲居さんの温かい見守り',
-    otherShop: '男性スタッフや店長のみで相談しにくい環境'
+    item: '現場フォロー',
+    ourShop: '専任スタッフ常駐＋ベテラン仲居さんが常にそばで見守り',
+    otherShop: '男性スタッフのみで細かな体調や悩みを相談しづらい'
   }
 ];
 
@@ -176,14 +176,14 @@ export default function BenefitsShowcase({ onCtaclickWithData, onCtaclick }: Ben
           <div className="order-2 lg:order-1 lg:col-span-7">
             {/* Main Title H2 */}
             <h2 className="font-display font-black text-2xl sm:text-3xl md:text-4xl text-zinc-900 leading-tight mb-3">
-              待遇
+              待遇・福利厚生
               <span className="block text-base sm:text-xl font-bold text-rose-600 mt-1 font-sans">
-                雑費天引きゼロ・家具家電付き個室寮・往復交通費支給・衣装ヘアメイク無料
+                雑費・天引きゼロ・家具家電付き個室寮・往復交通費支給・衣装無料
               </span>
             </h2>
 
             <p className="text-xs sm:text-sm md:text-base text-zinc-600 leading-relaxed mb-4">
-              当直営料亭では、働く女性キャストが余計な金銭的・精神的負担なく安心して高収入に専念できるよう、業界最高水準の待遇をご用意しています。理不尽な天引きや雑費は一切なく、即日入居可能な快適なオートロック個室マンション寮や往復交通費の全額支給など、新生活と稼ぎやすさを徹底サポートいたします。
+              飛田新地ワークの直営料亭では、余計な出費を気にせずしっかり稼げるように手厚い待遇を用意しています。よくわからない天引きや雑費は一切なく、オートロック付きの完全個室マンション寮や全国からの往復交通費支給など、暮らしの面までしっかりサポートします。
             </p>
 
             {/* Quick Trust Checklist Pills */}
@@ -194,15 +194,15 @@ export default function BenefitsShowcase({ onCtaclickWithData, onCtaclick }: Ben
               </span>
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 font-bold border border-rose-100/80">
                 <LucideIcon name="CheckCircle2" size={13} className="text-rose-600 shrink-0" />
-                <span>遠方往復交通費 全額当店負担</span>
+                <span>遠方往復交通費 全額サポート</span>
               </span>
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 font-bold border border-rose-100/80">
                 <LucideIcon name="CheckCircle2" size={13} className="text-rose-600 shrink-0" />
-                <span>衣装・コスメ・備品 完全無料</span>
+                <span>衣装・コスメ・備品 無料貸出</span>
               </span>
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 font-bold border border-rose-100/80">
                 <LucideIcon name="CheckCircle2" size={13} className="text-rose-600 shrink-0" />
-                <span>女性スタッフ常駐＆身バレ完全防止</span>
+                <span>専任スタッフ常駐＆プライバシー厳守</span>
               </span>
             </div>
           </div>
@@ -212,13 +212,13 @@ export default function BenefitsShowcase({ onCtaclickWithData, onCtaclick }: Ben
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-rose-200/80 group bg-zinc-900">
               <div className="aspect-16/10 sm:aspect-16/9 lg:aspect-4/3 w-full overflow-hidden">
                 <img
-                  src="/images/tobita_benefits_treatment_1792645929324.jpg"
-                  alt="飛田新地 待遇・福利厚生・完全個室寮・生活サポート"
+                  src="/images/guide_editorial_illust_1798289059036.jpg"
+                  alt="飛田新地ワーク 待遇・福利厚生・完全個室寮・生活サポート"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
                   onError={(e) => {
                     const target = e.currentTarget;
-                    target.src = '/images/tobita_dream_hero_banner_1782557055526.jpg';
+                    target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
                   }}
                 />
               </div>
@@ -229,14 +229,14 @@ export default function BenefitsShowcase({ onCtaclickWithData, onCtaclick }: Ben
               <div className="absolute top-3 left-3">
                 <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-[11px] font-bold text-white border border-white/25 shadow-xs">
                   <span>🎁</span>
-                  <span>公式待遇・福利厚生</span>
+                  <span>直営公式待遇</span>
                 </span>
               </div>
 
               {/* Bottom Info on Photo */}
               <div className="absolute bottom-3 left-3 right-3 text-white">
                 <p className="text-xs font-bold leading-tight drop-shadow-md mb-1 text-white">
-                  カバン1つで即日入居・新生活スタート
+                  少ない荷物でその日から新生活をスタート
                 </p>
                 <div className="flex items-center justify-between text-[11px] text-zinc-200">
                   <span className="flex items-center gap-1">
@@ -255,14 +255,14 @@ export default function BenefitsShowcase({ onCtaclickWithData, onCtaclick }: Ben
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-2 text-rose-800 font-bold text-xs sm:text-sm">
               <LucideIcon name="Sparkles" size={15} className="text-rose-600" />
-              <span>【30秒でわかる要点】待遇・福利厚生のポイント</span>
+              <span>【30秒でわかる要点】飛田新地ワークの待遇ポイント</span>
             </div>
             <span className="text-[10px] font-bold bg-white text-rose-700 border border-rose-200 px-2.5 py-0.5 rounded-full shadow-2xs">
               待遇まとめ
             </span>
           </div>
           <p className="text-xs sm:text-sm text-zinc-700 leading-relaxed font-medium">
-            当直営料亭では「引かれ物一切なし（完全0円）」を徹底。即日入居できる家具家電付きの完全個室マンション寮、全国からの往復交通費全額支給、衣装・コスメ・ヘアアイロンの無料完備など、キャストの負担を極限まで減らした手厚い生活サポートをお約束します。
+            飛田新地ワークの直営料亭は「変な引かれ物ゼロ」を徹底。家具家電付きの完全個室マンション寮への即日入居、全国からの往復交通費支給、ドレス・浴衣・コスメ備品の無料レンタルまで、初期費用をかけずにすぐ始められます。
           </p>
         </div>
 

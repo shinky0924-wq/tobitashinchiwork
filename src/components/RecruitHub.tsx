@@ -60,218 +60,218 @@ export default function RecruitHub({
   const clusterItems: HubClusterItem[] = [
     {
       id: "job",
-      path: "/job",
+      path: "/work-guide",
       number: "01",
       emoji: "🍵",
       title: "仕事内容",
-      tagline: "玄関に座って笑顔で手を振るだけ・お酒一切不要",
-      badge: "座って手を振るだけ",
+      tagline: "玄関で笑顔を向けるシンプル接客・飲酒一切なし",
+      badge: "座ってお出迎え",
       badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
       icon: "HeartHandshake",
-      image: "/images/tobita_job_guide_tea_1788153000519.jpg",
-      summary: "玄関の上がり框に座って笑顔で手を振るだけ！声掛けや客引きは仲居さんが担当。お酒一切不要、営業連絡なし、1回15〜20分の安心接客。",
-      keyPoints: ["玄関で座って笑顔で手を振るだけ", "声掛け・客引きは仲居さんが担当", "お酒一切不要・営業LINEゼロ"],
+      image: "/images/hero_banner_illust_1798274663728.jpg",
+      summary: "玄関のお座敷に座ってにこっと笑顔を向けるだけ。声掛けや料金の説明は仲居さんにお任せでき、お酒なし・営業連絡ゼロで1回15〜20分の落ち着いた接客です。",
+      keyPoints: ["玄関で笑顔を向けるシンプルなお出迎え", "声掛けとご案内はベテラン仲居さんが担当", "お酒ゼロ・お客様との連絡先交換なし"],
       featuredArticles: [
-        { slug: "tobita-job-guide", title: "飛田新地のお仕事内容と1日の流れ", tag: "お仕事ガイド" },
-        { slug: "tobitashinchi-non-alcoholic", title: "お酒が飲めなくても稼げる理由", tag: "ノンアル" }
+        { slug: "work-103-job-note", title: "飛田新地のお仕事内容と1日の流れ", tag: "お仕事ガイド" },
+        { slug: "work-011-non-alcoholic", title: "お酒が飲めなくても安心して稼げる理由", tag: "ノンアル" }
       ]
     },
     {
       id: "salary",
-      path: "/salary",
+      path: "/pay-system",
       number: "02",
       emoji: "💰",
       title: "給料・待遇",
-      tagline: "売上50%完全バック・全額即日現金手渡し",
+      tagline: "売上50%バック・退勤時に全額を現金手渡し",
       badge: "即日日払い",
       badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
       icon: "Coins",
-      image: "/images/tobita_salary_calculator_1788153012478.jpg",
-      summary: "飛田新地の当店では売上50%完全バック。退勤時に全額現金手渡し支給。雑費・待機料などの不当な天引きは一切ありません。",
-      keyPoints: ["売上50%完全バック", "即日全額現金手渡し", "雑費・天引き0円"],
+      image: "/images/guide_salary_illust_1798289051660.jpg",
+      summary: "飛田新地ワークの直営料亭では売上の50%をわかりやすく還元。お仕事が終わったらその場で全額現金で手渡しし、雑費や待機カットなどの天引きも一切ありません。",
+      keyPoints: ["売上の50%がそのまま手取りに", "その日の終わりに全額を現金で手渡し", "厚生費・雑費・罰金の天引きは完全0円"],
       featuredArticles: [
-        { slug: "tobitashinchi-salary-system", title: "給与システムと売上50%バックの仕組み", tag: "給料明細" },
-        { slug: "tobitashinchi-10million-savings", title: "飛田新地で1,000万円貯金した女性の実例", tag: "貯金実績" }
+        { slug: "pay-004-income-rule", title: "報酬システムと売上50%バックの計算式", tag: "給料明細" },
+        { slug: "pay-031-10million-savings", title: "飛田新地で目標貯金を叶えた女性の実例", tag: "貯金実績" }
       ]
     },
     {
       id: "beginner",
-      path: "/beginner",
+      path: "/first-time",
       number: "03",
       emoji: "🔰",
       title: "未経験",
-      tagline: "在籍キャストの約90%が夜職完全初心者",
+      tagline: "在籍女性の約9割がナイトワーク完全初心者",
       badge: "初心者歓迎",
       badgeColor: "bg-pink-100 text-rose-700 border-pink-200",
       icon: "Sparkles",
-      image: "/images/tobita_beginner_support_1788153037569.jpg",
-      summary: "飛田新地の当店では在籍女性の約9割が完全未経験スタート。女性専任スタッフと優しい仲居さんがマンツーマンで寄り添い、初日から安心稼働。",
-      keyPoints: ["在籍9割が未経験スタート", "専任女性スタッフ常駐", "実技研修一切なし"],
+      image: "/images/advisor_illust_1798274663929.jpg",
+      summary: "在籍するキャストのほとんどが夜職未経験から始めています。専任スタッフと経験豊かな仲居さんが丁寧に寄り添い、初日でも不安なくスタートできます。",
+      keyPoints: ["在籍女性の約9割が未経験から開始", "専任スタッフが初日から丁寧フォロー", "実技テストなし・分かりやすい口頭説明"],
       featuredArticles: [
-        { slug: "tobitashinchi-beginner-guide", title: "未経験の女性が最初に知っておくべきこと", tag: "初心者向け" },
-        { slug: "tobitashinchi-age-and-looks", title: "年齢や容姿に自信がなくても採用される理由", tag: "採用基準" }
+        { slug: "start-003-first-note", title: "未経験の女性が最初に押さえたい基礎知識", tag: "初心者向け" },
+        { slug: "start-009-age-and-looks", title: "容姿や年齢に自信がなくても活躍できる理由", tag: "採用基準" }
       ]
     },
     {
       id: "experienced",
-      path: "/experienced",
+      path: "/transfer",
       number: "04",
       emoji: "👑",
       title: "経験者",
-      tagline: "風俗・キャバクラからの移籍人気No.1・即戦力高収入",
+      tagline: "他業種からの移籍に選ばれる高回転＆好環境",
       badge: "移籍歓迎",
       badgeColor: "bg-purple-100 text-purple-800 border-purple-200",
       icon: "Award",
-      image: "/images/tobita_experienced_cast_1792411797671.jpg",
-      summary: "飛田新地の当店ではWeb写真指名なし、お風呂掃除なし、休日の営業LINEなし。圧倒的な集客力で、移籍初日から日給10万円超えを狙える好環境。",
-      keyPoints: ["営業LINE・指名競争なし", "お風呂掃除・肉体労働なし", "初日から即戦力高日給"],
+      image: "/images/cast_illust_two_1798274666445.jpg",
+      summary: "Web写真掲載や営業連絡、重労働のお掃除は一切不要。集客力のある直営料亭だからこそ、他業種からの移籍初日から高い日給を目指せます。",
+      keyPoints: ["営業LINE・指名競争・同伴アフターゼロ", "お風呂掃除など体力を削る作業は一切なし", "高い来客回転で初日から高収入を狙える"],
       featuredArticles: [
-        { slug: "tobitashinchi-vs-other-night-jobs", title: "ソープ・デリヘル・キャバクラとの徹底比較", tag: "他業種比較" },
-        { slug: "tobitashinchi-stamina-mental-care-100k", title: "日給10万円以上を無理なくキープする秘訣", tag: "高収入" }
+        { slug: "step-043-vs-other-night-jobs", title: "他ナイトワークとの働きやすさ・待遇比較", tag: "他業種比較" },
+        { slug: "step-116-stamina-mental-care-100k", title: "無理なく高日給を維持するための体調管理", tag: "高収入" }
       ]
     },
     {
       id: "requirements",
-      path: "/requirements",
+      path: "/entry-rules",
       number: "05",
       emoji: "📋",
       title: "募集要項",
-      tagline: "20歳以上の女性限定・安心の料亭直営募集条件",
-      badge: "20歳以上",
+      tagline: "満20歳以上の女性限定・わかりやすい直営店の条件",
+      badge: "満20歳以上",
       badgeColor: "bg-rose-100 text-rose-800 border-rose-200",
       icon: "FileText",
-      image: "/images/tobita_doc_checklist_1788153025641.jpg",
-      summary: "飛田新地料理組合公認の当直営料亭の応募条件・採用基準を完全網羅。20歳以上の女性であれば未経験・初心者大歓迎。履歴書不要、手ぶら面接可能。",
-      keyPoints: ["20歳以上の女性限定", "履歴書不要・私服面接", "即日体入・全額日払い"],
+      image: "/images/guide_line_illust_1798289058122.jpg",
+      summary: "飛田新地料理組合加盟の直営料亭の応募条件と必要な持ち物をまとめました。満20歳以上の女性なら学歴・経験は不問で、履歴書不要・普段着のまま面接できます。",
+      keyPoints: ["満20歳以上の女性（20歳未満・高校生不可）", "履歴書不要・普段着のままリラックス面談", "即日お試し勤務・全額現金日払い対応"],
       featuredArticles: [
-        { slug: "tobitashinchi-id-requirements", title: "応募に必要な身分証と本籍地記載住民票", tag: "必要書類" },
-        { slug: "tobitashinchi-age-and-looks", title: "年齢や容姿に自信がなくても採用される理由", tag: "採用基準" }
+        { slug: "tobitashinchi-id-requirements", title: "年齢確認に必要な身分証と住民票の準備", tag: "必要書類" },
+        { slug: "start-009-age-and-looks", title: "採用基準と未経験でも歓迎されるポイント", tag: "採用基準" }
       ]
     },
     {
       id: "flow",
-      path: "/flow",
+      path: "/trial-flow",
       number: "06",
       emoji: "🌸",
       title: "面接・体入の流れ",
-      tagline: "履歴書不要・私服見学OK・面接当日の即日体入対応",
+      tagline: "履歴書不要・見学のみOK・当日の体験入店にも対応",
       badge: "手ぶらOK",
       badgeColor: "bg-rose-100 text-rose-800 border-rose-200",
       icon: "Calendar",
-      image: "/images/tobita_interview_flow_1792405357895.jpg",
-      summary: "飛田新地の当店でのLINE相談から面談、店舗見学、即日体験入店、全額日払い受け取りまでの5ステップを解説。合わなければ即日終了OK。",
-      keyPoints: ["LINEで簡単予約", "私服のまま手ぶら面談", "体験入店も通常全額日払い"],
+      image: "/images/guide_flow_illust_1798289056171.jpg",
+      summary: "LINEでの匿名相談から面談・お店見学・体験入店・現金手渡しまでの流れを順を追ってご案内。雰囲気を確認したうえで自由に判断できます。",
+      keyPoints: ["公式LINEから24時間いつでも簡単予約", "私服のまま手ぶらで面談・見学が可能", "体験入店も本入店と同条件で全額手渡し"],
       featuredArticles: [
-        { slug: "tobitashinchi-interview-guide", title: "面接から体験入店までの詳しい手順", tag: "応募手順" },
-        { slug: "tobitashinchi-trial-guide", title: "体験入店当日の持ち物と心構え", tag: "体入ガイド" }
+        { slug: "talk-007-meeting-note", title: "応募から面談・体験入店までのステップ", tag: "応募手順" },
+        { slug: "talk-008-trial-note", title: "体験入店当日の持ち物と安心して過ごすコツ", tag: "体入ガイド" }
       ]
     },
     {
       id: "workstyle",
-      path: "/workstyle",
+      path: "/shift-style",
       number: "07",
       emoji: "⏰",
       title: "働き方",
-      tagline: "完全自由出勤制・週1日〜・短時間・OL副業対応",
+      tagline: "完全自由シフト・週1日・短時間・Wワーク両立",
       badge: "自由出勤",
       badgeColor: "bg-blue-100 text-blue-800 border-blue-200",
       icon: "Clock",
-      image: "/images/tobita_shift_schedule_1788153063163.jpg",
-      summary: "飛田新地の当店では10:00〜24:00の間で完全自由出勤。週1日〜、朝シフト（10:00〜17:00大歓迎）、本業終わりの夜シフトなど都合に合わせて稼働可能。",
-      keyPoints: ["週1日〜・短時間・月1回OK", "朝シフト（10:00〜17:00）大歓迎", "出勤ノルマ・ペナルティ一切なし"],
+      image: "/images/cast_illust_one_1798274663575.jpg",
+      summary: "10:00〜24:00の中で希望の日時を選べる完全自由出勤制。週1回や昼シフト（10:00〜17:00）、お仕事終わりの数時間など生活リズムに合わせて働けます。",
+      keyPoints: ["週1日・月数回・3時間からの短時間勤務OK", "昼シフト（10:00〜17:00）も大歓迎", "出勤ノルマ・欠勤ペナルティ一切なし"],
       featuredArticles: [
-        { slug: "tobitashinchi-double-work-lifestyle", title: "OL・会社員のWワーク副業成功術", tag: "Wワーク" },
-        { slug: "tobitashinchi-daytime-shift-advantage", title: "朝シフト（10:00〜17:00）が人気の理由と稼ぎやすさ", tag: "朝シフト" }
+        { slug: "life-016-double-work-lifestyle", title: "会社員・学生が昼職と両立するスケジュール術", tag: "Wワーク" },
+        { slug: "life-040-daytime-shift-advantage", title: "昼シフトが選ばれる理由と収入目安", tag: "昼シフト" }
       ]
     },
     {
       id: "shops",
-      path: "/shops",
+      path: "/area-guide",
       number: "08",
       emoji: "🏮",
       title: "お店選び",
-      tagline: "メイン通り・青春通り・大門通りの特徴と直営店",
+      tagline: "青春通り・メイン通り・大門通りの特徴と直営店",
       badge: "直営安心",
       badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
       icon: "Store",
-      image: "/images/tobita_street_lanterns_1788153077449.jpg",
-      summary: "青春通り・メイン通りなど通りごとの客層や年齢層を比較。飛田新地の当グループでは複数直営店を展開し、あなたにぴったりな店舗で働いていただけます。",
-      keyPoints: ["通りごとの年齢層・客層を比較", "グループ直営で中抜き詐欺ゼロ", "雰囲気が合わなければ店舗変更OK"],
+      image: "/images/ryotei_lantern_illust_1798274666599.jpg",
+      summary: "通りごとに異なる客層や雰囲気、年齢層の特徴を分かりやすく整理。当グループ直営の複数店舗の中から、ご自身に最も合う環境を選べます。",
+      keyPoints: ["通り別の年齢層・客層・特徴をわかりやすく比較", "老舗料亭グループの直営採用で雑費・天引きゼロ", "ご希望に合わせたグループ内での店舗調整も柔軟"],
       featuredArticles: [
-        { slug: "tobitashinchi-street-differences-recruitment", title: "青春通りとメイン通りの違いと選び方", tag: "通り比較" },
-        { slug: "tobitashinchi-scout-fraud-avoidance-safe-recruitment", title: "悪質スカウト・求人詐欺の見分け方", tag: "防犯対策" }
+        { slug: "area-101-street-differences-hiring", title: "青春通り・メイン通りなど各通りの違い", tag: "通り比較" },
+        { slug: "area-126-scout-fraud-avoidance-safe-hiring", title: "トラブルを避けて安全な直営店を選ぶ基準", tag: "安全対策" }
       ]
     },
     {
       id: "dorm",
-      path: "/dorm",
+      path: "/living-support",
       number: "09",
       emoji: "🏠",
       title: "寮・出稼ぎ",
-      tagline: "家具家電付き個室マンション寮・往復交通費全額支給",
+      tagline: "家具家電付き個室マンション寮・全国往復交通費支給",
       badge: "個室寮完備",
       badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
       icon: "Home",
-      image: "/images/tobita_luxury_room_1788153103866.jpg",
-      summary: "飛田新地の当グループでは天王寺・難波近郊にオートロック完全個室マンション寮を完備。即日カバン1つで入居可。往復交通費も全額支給。",
-      keyPoints: ["完全個室オートロック（相部屋なし）", "テレビ・冷蔵庫・Wi-Fi完備", "往復交通費全額支給（全国対応）"],
+      image: "/images/guide_dorm_illust_1798289054657.jpg",
+      summary: "天王寺・難波エリア周辺にオートロック付きの完全個室マンション寮をご用意。初期費用ゼロで即日入居でき、全国各地からの往復交通費も全額支給します。",
+      keyPoints: ["オートロック完備の完全個室（相部屋なし）", "家電・ベッド・Wi-Fi完備で手ぶら入居OK", "新幹線・飛行機などの往復交通費を全額支給"],
       featuredArticles: [
-        { slug: "tobitashinchi-housing-support", title: "個室寮の設備・セキュリティと入居手順", tag: "個室寮" },
-        { slug: "local-travel-work-hotel-support", title: "地方からの短期出稼ぎ・交通費支給ルール", tag: "出稼ぎ" }
+        { slug: "stay-006-housing-care", title: "個室マンション寮の設備・セキュリティと入居手順", tag: "個室寮" },
+        { slug: "stay-068-local-travel-work-hotel-care", title: "地方からの短期出稼ぎ・往復交通費支給ガイド", tag: "出稼ぎ" }
       ]
     },
     {
       id: "safety",
-      path: "/safety",
+      path: "/privacy-safety",
       number: "10",
       emoji: "🤫",
       title: "身バレ・安全",
-      tagline: "ネット写真ゼロ・完全源氏名・住民税普通徴収対策",
+      tagline: "Web写真掲載ゼロ・完全源氏名・住民税対策サポート",
       badge: "秘密厳守",
       badgeColor: "bg-cyan-100 text-cyan-800 border-cyan-200",
       icon: "EyeOff",
-      image: "/images/tobita_wwork_privacy_1788153051081.jpg",
-      summary: "街全体で写真撮影全面禁止。当店のWeb掲載ゼロ、完全源氏名、郵便物ゼロ。さらに昼職の会社に副業が発覚しない普通徴収申告もサポート。",
-      keyPoints: ["ネット・パネル写真掲載ゼロ", "本名非公開・源氏名徹底", "住民税の普通徴収で会社バレ防止"],
+      image: "/images/guide_safety_illust_1798289055979.jpg",
+      summary: "エリア全体で写真・動画の撮影を禁止し、WebやSNSへのキャスト掲載も一切なし。源氏名での勤務や郵便物ゼロ、住民税の普通徴収案内で秘密を守ります。",
+      keyPoints: ["Web・SNSへの顔写真掲載は100%ゼロ", "完全源氏名・私服通勤・自宅への郵便物なし", "住民税の普通徴収手続きで会社バレを防止"],
       featuredArticles: [
-        { slug: "tobitashinchi-privacy-guide", title: "誰にも知られずに働くための身バレ防止策", tag: "身バレ対策" },
-        { slug: "tobitashinchi-tax-guide", title: "副業が会社にバレない住民税・確定申告手順", tag: "税金対策" }
+        { slug: "safe-005-secret-note", title: "周囲に知られず安心して働くための身バレ対策", tag: "身バレ対策" },
+        { slug: "safe-010-tax-note", title: "昼職に知られない住民税と確定申告のポイント", tag: "税金対策" }
       ]
     },
     {
       id: "faq",
-      path: "/faq",
+      path: "/questions",
       number: "11",
       emoji: "💡",
       title: "よくある質問 FAQ",
-      tagline: "業界最多クラス全119問・8大テーマ体系化Q&A",
+      tagline: "応募前の疑問119問を8テーマ別に本音で回答",
       badge: "全119問",
       badgeColor: "bg-orange-100 text-orange-800 border-orange-200",
       icon: "HelpCircle",
-      image: "/images/tobita_security_shield_1788153117089.jpg",
-      summary: "給料、生理、年齢、客層、服装、身バレ、退店など、応募前の疑問全119問に現場スタッフが忖度なしの本音で回答しています。",
-      keyPoints: ["業界最多クラス全119問を網羅", "8大カテゴリ別で検索可能", "現場スタッフによる本音回答"],
+      image: "/images/cast_illust_three_1798274666438.jpg",
+      summary: "お給料の計算、体調管理、年齢、客層、持ち物、プライバシー、退店ルールまで、応募前に気になる119の疑問へ現場スタッフが率直にお答えしています。",
+      keyPoints: ["全119問のQ&Aをわかりやすく整理", "8つのテーマ別とキーワード検索ですぐ見つかる", "現場の実情に沿った正直な回答を掲載"],
       featuredArticles: [
-        { slug: "tobita-safe-recruitment", title: "安全管理とよくある質問総まとめ", tag: "よくある質問" },
-        { slug: "tobitashinchi-training-lecture-no-practical-exam", title: "新人研修の実態と口頭講習の理由", tag: "研修実態" }
+        { slug: "qa-121-safe-hiring", title: "安全管理ルールとよくある質問まとめ", tag: "よくある質問" },
+        { slug: "qa-128-training-lecture-no-practical-exam", title: "新人講習の内容と実技テストなしの理由", tag: "研修実態" }
       ]
     },
     {
       id: "blog",
-      path: "/blog",
+      path: "/column",
       number: "12",
       emoji: "📚",
       title: "お仕事コラム",
-      tagline: "100本以上の解説記事・テーマ別実務ノウハウ",
-      badge: "100本超",
+      tagline: "現場のノウハウ・体験談・待遇解説を170本以上公開",
+      badge: "170本超",
       badgeColor: "bg-rose-100 text-rose-800 border-rose-200",
       icon: "BookOpen",
-      image: "/images/tobita_soft_hero_1782370495398.jpg",
-      summary: "飛田新地求人に関するリアルな給料実績、稼ぎ方のコツ、接客マナー、体験談など、100本超の専門記事をテーマ別に網羅。",
-      keyPoints: ["100本超の専門記事を掲載", "現役キャスト・スタッフの実務知恵", "カテゴリ・キーワードで検索可能"],
+      image: "/images/guide_editorial_illust_1798289059036.jpg",
+      summary: "飛田新地ワークのスタッフが執筆するリアルな収入シミュレーション、働き方のコツ、身バレ対策、キャスト体験談まで、170本超の専門記事を収録しています。",
+      keyPoints: ["170本以上のオリジナル解説記事を掲載", "現場スタッフ・現役キャスト目線の実務情報", "カテゴリとキーワードで手軽に検索可能"],
       featuredArticles: [
-        { slug: "tobita-job-guide", title: "飛田新地求人の総合解説ガイド", tag: "人気コラム" },
-        { slug: "tobitashinchi-salary-system", title: "給与システムと高収入の秘密", tag: "給与解説" }
+        { slug: "work-103-job-note", title: "飛田新地ワーク 総合お仕事ガイド", tag: "人気コラム" },
+        { slug: "pay-004-income-rule", title: "報酬の仕組みと安定収入のコツ", tag: "給与解説" }
       ]
     }
   ];
@@ -404,7 +404,7 @@ export default function RecruitHub({
                     onError={(e) => {
                       const target = e.currentTarget as HTMLImageElement;
                       target.onerror = null;
-                      target.src = '/images/tobita_soft_hero_1782370495398.jpg';
+                      target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent transition-opacity group-hover/img:from-black/85" />
