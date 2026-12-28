@@ -35,8 +35,8 @@ const DEFAULT_IMAGE = 'https://tobitashinchiwork.com/images/ryotei_lantern_illus
 function buildHomeNoscript(): string {
   return `
     <header>
-      <p>飛田新地求人サイト「飛田新地ワーク」【公式】料亭直営採用窓口</p>
-      <p>24時間受付中・相談無料・完全秘密厳守</p>
+      <p>飛田新地ワーク【公式】老舗料亭グループ直営窓口</p>
+      <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
     </header>
 
     <main>
@@ -256,27 +256,27 @@ function buildCompareNoscript(slug?: string): string {
 
       return `
         <header>
-          <p>飛田新地求人比較＆目的別求人ガイド【公式】飛田新地ワーク</p>
-          <p>24時間受付中・相談無料・完全秘密厳守</p>
+          <p>飛田新地ワーク【公式】働き方比較・目的別ガイド</p>
+          <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
         </header>
 
         <main>
           <article>
-            <h1>${escapeHtml(cat.title)}｜飛田新地求人 飛田新地ワーク【公式】</h1>
-            <p class="lead">${escapeHtml(cat.summary)} 安心の料理組合加盟老舗料亭直営公式求人「飛田新地ワーク」で、未経験からでも即日全額日払い（売上50%手渡し）・身バレ完全防止・お酒不要・専任サポート完備で働けます。</p>
+            <h1>${escapeHtml(cat.title)}｜飛田新地ワーク【公式】</h1>
+            <p class="lead">${escapeHtml(cat.summary)} 老舗料亭グループ直営の飛田新地ワークなら、未経験でも退勤時の全額現金手渡し（売上50%還元）・ネット顔出しゼロ・飲酒不要・専任スタッフのサポートのもと安心して始められます。</p>
 
             <section>
-              <h2>${escapeHtml(cat.title)} 募集条件・収入モデル</h2>
+              <h2>${escapeHtml(cat.title)} 条件・収入の目安</h2>
               <table border="1">
                 <tbody>
-                  <tr><th>対象者</th><td>${escapeHtml(cat.targetUser)}</td></tr>
+                  <tr><th>対象となる方</th><td>${escapeHtml(cat.targetUser)}</td></tr>
                   <tr><th>日給目安</th><td><strong>${escapeHtml(cat.dailyIncomeModel)}</strong></td></tr>
                   <tr><th>月収目安</th><td>${escapeHtml(cat.monthlyIncomeModel)}</td></tr>
                   <tr><th>シフト例</th><td>${escapeHtml(cat.shiftExample)}</td></tr>
-                  <tr><th>おすすめ通り</th><td>${escapeHtml(cat.recommendedStreet)}</td></tr>
-                  <tr><th>給与支払い</th><td>完全即日全額日払い（手渡し支給・売上50%バック・天引きなし）</td></tr>
-                  <tr><th>応募資格</th><td>20歳以上の女性（未経験歓迎・経験不問 ※料理組合規約により20歳未満不可）</td></tr>
-                  <tr><th>待遇・寮</th><td>家具家電付き個室マンション寮完備（即入居可・日額1,000円〜）・衣装無料貸出・交通費支給・完全身バレ対策</td></tr>
+                  <tr><th>相性のよい通り</th><td>${escapeHtml(cat.recommendedStreet)}</td></tr>
+                  <tr><th>お給料の支払い</th><td>退勤時に全額現金手渡し（売上50%還元・雑費引きゼロ）</td></tr>
+                  <tr><th>応募できる年齢</th><td>満20歳以上の女性（経験不問 ※組合規約により20歳未満不可）</td></tr>
+                  <tr><th>設備・住まい</th><td>家電付きオートロック個室寮（即日入居OK）・衣装無料貸出・交通費補助・身バレ防止徹底</td></tr>
                 </tbody>
               </table>
             </section>
@@ -319,18 +319,18 @@ function buildCompareNoscript(slug?: string): string {
 
   return `
     <header>
-      <p>飛田新地求人サイト比較＆目的別求人ガイド【2026年最新】｜未経験・高収入・Wワーク【公式】</p>
-      <p>24時間受付中・相談無料・完全秘密厳守</p>
+      <p>飛田新地ワーク【公式】応募ルート比較・タイプ別ナビ</p>
+      <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
     </header>
 
     <main>
       <article>
-        <h1>飛田新地求人サイト比較＆目的別求人ガイド【2026年最新】｜未経験・高収入・Wワーク【公式】</h1>
-        <p class="lead">飛田新地の料亭直営公式採用「飛田新地ワーク」と、街頭・SNSスカウト、他求人サイト、一般ナイトワーク（ソープ・ヘルス等）の4者を比較。料理組合加盟の老舗料亭直営で即日全額日払い（売上50%手渡し）・身バレ防止・お酒不要・雑費・天引き0円の理由を詳しく解説します。</p>
+        <h1>飛田新地ワークの応募ルート比較＆タイプ別働き方ナビ</h1>
+        <p class="lead">老舗料亭グループの直営窓口「飛田新地ワーク」と、街頭・SNSスカウト、他求人サイト、一般ナイトワークの違いを項目別に比較。退勤時の全額現金手渡し・身バレ対策・飲酒不要・雑費0円の背景を整理しています。</p>
 
         <section>
-          <h2>応募ルートの4者徹底比較表</h2>
-          <p>飛田新地で働く際の4つの応募ルート（料亭直営公式採用・スカウト業者・他求人サイト・他業種ナイトワーク）を主要8項目で比較した一覧表です。</p>
+          <h2>応募ルート4タイプ比較表</h2>
+          <p>直営窓口・スカウト経由・他求人サイト・他業種ナイトワークの違いを8つの観点でまとめています。</p>
           <table border="1">
             <thead>
               <tr>
@@ -348,59 +348,59 @@ function buildCompareNoscript(slug?: string): string {
         </section>
 
         <section id="workstyle-diagnostic">
-          <h2>結局、自分にはどれが合ってる？</h2>
-          <p>求人サイトやスカウトが色々あって選べない方へ。あなたの今の希望やお悩みに合わせた最適な働き方の導線一覧です。</p>
+          <h2>自分のペースに合う働き方を探そう</h2>
+          <p>いま大切にしたい目的やライフスタイルから、相性のよい条件ページへ進めます。</p>
           <table border="1">
             <thead>
               <tr>
-                <th>あなたの希望</th>
-                <th>こんな働き方がおすすめ</th>
-                <th>詳しく見る</th>
+                <th>今の状況・ご希望</th>
+                <th>おすすめのスタイル</th>
+                <th>詳細を見る</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>🩷 初めてで何もわからない</td>
-                <td><strong>未経験向け求人</strong></td>
-                <td>在籍女性の約9割が完全未経験。お酒不要・営業連絡なし・初日から丁寧な講習あり。<a href="/diagnosis/inexperienced">未経験向け求人を見る</a></td>
+                <td>🩷 夜のお仕事がまったく初めて</td>
+                <td><strong>未経験スタート向け</strong></td>
+                <td>働く女性の約9割が未経験から開始。お酒ゼロ・営業連絡ゼロで初日から丁寧にレクチャー。<a href="/diagnosis/inexperienced">未経験向け条件を見る</a></td>
               </tr>
               <tr>
-                <td>💰 とにかくしっかり稼ぎたい</td>
-                <td><strong>高収入重視</strong></td>
-                <td>売上50%完全即日全額日払い手渡し。日給10万〜15万円以上の実績多数・天引きゼロ。<a href="/diagnosis/high-income">高収入求人を見る</a></td>
+                <td>💰 効率よく高収入を目指したい</td>
+                <td><strong>高収入・しっかり稼ぐ派</strong></td>
+                <td>売上の半分を退勤時に現金手渡しで即日精算。雑費引きなしで日給10万円台を目指せる環境。<a href="/diagnosis/high-income">高収入プランを見る</a></td>
               </tr>
               <tr>
-                <td>🏠 家から通うのが難しい</td>
-                <td><strong>寮・住み込み</strong></td>
-                <td>天王寺・難波周辺の家具家電付きオートロック個室寮完備。日額1,000円〜・即日入居OK。<a href="/diagnosis/dormitory">寮・住み込み求人を見る</a></td>
+                <td>🏠 通いやすい住まいも探している</td>
+                <td><strong>個室マンション寮プラン</strong></td>
+                <td>天王寺・難波エリアに家電・Wi-Fi完備のオートロック1人部屋を用意。初期費用ゼロで即入居OK。<a href="/diagnosis/dormitory">個室寮の詳細を見る</a></td>
               </tr>
               <tr>
-                <td>💼 昼職と両立したい</td>
-                <td><strong>Wワーク向け</strong></td>
-                <td>週1日・月1回〜OKの完全自由シフト制。ノルマ・出勤催促なし・住民税対策も万全。<a href="/diagnosis/double-work">Wワーク向け求人を見る</a></td>
+                <td>💼 本業や学業とムリなく両立したい</td>
+                <td><strong>Wワーク・副業スタイル</strong></td>
+                <td>週1回・月数回から組める完全自由シフト。出勤強制なしで住民税対策も丁寧に案内。<a href="/diagnosis/double-work">Wワーク向け条件を見る</a></td>
               </tr>
               <tr>
-                <td>✈️ 短期間だけ働きたい</td>
-                <td><strong>短期・出稼ぎ</strong></td>
-                <td>往復交通費全額支給。1週間〜1ヶ月の短期集中で100万円以上の貯金達成者多数。<a href="/diagnosis/short-term">短期・出稼ぎ求人を見る</a></td>
+                <td>✈️ 決めた期間だけ集中して貯めたい</td>
+                <td><strong>短期・地方出稼ぎプラン</strong></td>
+                <td>全国どこからでも往復交通費を全額支給。1週間〜1ヶ月の集中稼働で目標貯金を達成。<a href="/diagnosis/short-term">短期・出稼ぎ条件を見る</a></td>
               </tr>
               <tr>
-                <td>🙈 身バレが一番心配</td>
-                <td><strong>身バレ対策重視</strong></td>
-                <td>街全体で撮影完全禁止・Web写真掲載ゼロ・完全源氏名・手渡し日払いで秘密厳守。<a href="/privacy-safety">安全対策・身バレ防止を見る</a></td>
+                <td>🙈 家族や職場への身バレを防ぎたい</td>
+                <td><strong>プライバシー最優先プラン</strong></td>
+                <td>エリア全体の撮影禁止・ネット写真掲載ゼロ・完全源氏名・現金手渡しで秘密を徹底保護。<a href="/privacy-safety">身バレ防止ルールを見る</a></td>
               </tr>
               <tr>
-                <td>💬 まだ応募するか迷っている</td>
-                <td><strong>まず相談</strong></td>
-                <td>専任スタッフが24時間受付。質問や話を聞くだけでも大歓迎、無理な勧誘ゼロ。</td>
+                <td>💬 まずは話だけ聞いて判断したい</td>
+                <td><strong>LINEで無料事前相談</strong></td>
+                <td>専任スタッフが24時間いつでも対応。質問や情報収集だけでも大歓迎、強引な勧誘ゼロ。</td>
               </tr>
             </tbody>
           </table>
 
           <div style="margin-top: 1.5rem; padding: 1.5rem; background: #fff1f2; border: 1px solid #fecdd3; border-radius: 12px; text-align: center;">
-            <p><strong>どれを選べばいいかわからない方も大丈夫。</strong><br>希望や不安を聞いて、あなたに合った働き方を一緒に考えます。</p>
-            <p style="color: #e11d48; font-weight: bold;">「話だけ聞いてみたい」でもOK</p>
-            <p><a href="https://line.me" style="display: inline-block; background: #06c755; color: #ffffff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold;">→ 専任スタッフに相談する</a></p>
+            <p><strong>自分に合うスタイルがまだ決まっていなくても心配いりません。</strong><br>ご都合や目標を伺いながら、無理のないシフトや店舗を一緒に整理します。</p>
+            <p style="color: #e11d48; font-weight: bold;">匿名での情報収集・質問だけでも大歓迎です</p>
+            <p><a href="https://lin.ee/NjEpN9q" style="display: inline-block; background: #06c755; color: #ffffff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold;">公式LINEで専任スタッフに相談する</a></p>
           </div>
         </section>
 
@@ -535,13 +535,13 @@ function buildFaqNoscript(categorySlug?: string): string {
 
     return `
       <header>
-        <p>飛田新地求人 FAQ【${escapeHtml(cat.label)}】（全${items.length}問・本音回答）｜飛田新地ワーク【公式】</p>
-        <p>24時間受付中・相談無料・完全秘密厳守</p>
+        <p>飛田新地ワーク【公式】よくある質問【${escapeHtml(cat.label)}】（${items.length}件掲載）</p>
+        <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
       </header>
       <main>
         <article>
-          <h1>飛田新地求人 よくある質問【${escapeHtml(cat.label)}】全${items.length}問</h1>
-          <p class="lead">${escapeHtml(cat.description)}。飛田新地料理組合加盟老舗料亭直営の専任スタッフが、現場の事実に基づき忖度なしの本音で回答しています。</p>
+          <h1>飛田新地ワーク よくある質問【${escapeHtml(cat.label)}】${items.length}件</h1>
+          <p class="lead">${escapeHtml(cat.description)}。老舗料亭グループ直営の専任スタッフが現場の実態に即してお答えしています。</p>
           <section>
             <h2>${escapeHtml(cat.label)}に関する質問と回答</h2>
             <dl>
@@ -551,13 +551,13 @@ function buildFaqNoscript(categorySlug?: string): string {
           <section>
             <h2>その他のテーマ別よくある質問</h2>
             <ul>
-              <li><a href="/questions">すべての質問（全119問一覧）を見る</a></li>
+              <li><a href="/questions">すべての質問（119件一覧）を見る</a></li>
               ${otherCatsHtml}
             </ul>
           </section>
           <section>
             <h2>公式LINE無料相談窓口</h2>
-            <p>疑問や不安な点は、専任のスタッフにLINEでいつでも匿名相談いただけます（24時間受付中・完全秘密厳守）。</p>
+            <p>気になる点や個別の条件確認は、専任スタッフへLINEでいつでも匿名相談いただけます。</p>
           </section>
         </article>
       </main>
@@ -575,8 +575,8 @@ function buildFaqNoscript(categorySlug?: string): string {
 
     return `
       <section>
-        <h2>${escapeHtml(c.label)}（全${items.length}問）</h2>
-        <p>${escapeHtml(c.description)} <a href="/questions/${c.slug}">${escapeHtml(c.label)}の質問をすべて見る（全${items.length}問）</a></p>
+        <h2>${escapeHtml(c.label)}（${items.length}件）</h2>
+        <p>${escapeHtml(c.description)} <a href="/questions/${c.slug}">${escapeHtml(c.label)}の質問をすべて見る（${items.length}件）</a></p>
         <dl>
           ${itemsHtml}
         </dl>
@@ -586,15 +586,15 @@ function buildFaqNoscript(categorySlug?: string): string {
 
   return `
     <header>
-      <p>飛田新地求人 FAQ（全119問・8大テーマ完全網羅）｜未経験・給料・身バレ・面接【公式】</p>
-      <p>24時間受付中・相談無料・完全秘密厳守</p>
+      <p>飛田新地ワーク【公式】よくある質問集（119件・8テーマ整理）</p>
+      <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
     </header>
     <main>
       <article>
-        <h1>飛田新地求人 よくある質問100選（全119問・本音回答）</h1>
-        <p class="lead">応募前に女の子から寄せられる100以上の疑問に、飛田新地料理組合加盟老舗料亭直営のサポートスタッフが忖度なしの本音で回答しています。応募・面接、給料、未経験、勤務時間、身バレ、寮、Wワーク、退店の8大テーマで体系化しています。</p>
+        <h1>飛田新地ワーク よくある質問集（119件・現場スタッフ回答）</h1>
+        <p class="lead">応募前によく寄せられる119件の疑問を、応募・面接、給料、未経験、勤務時間、身バレ、寮、Wワーク、退店の8テーマに整理して回答しています。</p>
         <section>
-          <h2>8大テーマ別カテゴリーナビゲーション</h2>
+          <h2>8テーマ別カテゴリー一覧</h2>
           <ul>
             ${FAQ_8_CATEGORIES.filter(c => c.id !== 'all').map(c => `<li><a href="/questions/${c.slug}"><strong>${escapeHtml(c.label)}</strong>：${escapeHtml(c.description)}</a></li>`).join('')}
           </ul>
@@ -602,7 +602,7 @@ function buildFaqNoscript(categorySlug?: string): string {
         ${categorySectionsHtml}
         <section>
           <h2>公式LINE無料相談窓口</h2>
-          <p>疑問や不安な点は、専任のスタッフにLINEでいつでも匿名相談いただけます（24時間受付中・完全秘密厳守）。</p>
+          <p>気になる点や個別の条件確認は、専任スタッフへLINEでいつでも匿名相談いただけます。</p>
         </section>
       </article>
     </main>
@@ -612,54 +612,54 @@ function buildFaqNoscript(categorySlug?: string): string {
 function buildAboutNoscript(): string {
   return `
     <header>
-      <p>飛田新地ワークについて｜運営者情報・料亭直営体制・安心の情報発信について【公式】</p>
-      <p>24時間受付中・相談無料・完全秘密厳守</p>
+      <p>飛田新地ワークについて｜直営運営体制・サポート方針・情報公開ルール</p>
+      <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
     </header>
     <main>
       <article>
-        <h1>飛田新地ワークについて｜運営者情報・料亭直営体制・情報発信方針【公式】</h1>
-        <p class="lead">飛田新地料理組合加盟の老舗料亭グループ直営公式採用窓口「飛田新地ワーク」の店舗情報、運営理念、専任スタッフによるサポート方針、正確な情報発信ポリシーをご案内します。</p>
+        <h1>飛田新地ワークについて｜直営運営体制・サポート方針</h1>
+        <p class="lead">飛田新地料理組合加盟の老舗料亭グループ直営窓口「飛田新地ワーク」の運営実績、3つの約束、専任スタッフのサポート体制をご案内します。</p>
 
         <section>
-          <h2>安心の実績と信頼</h2>
+          <h2>直営グループの実績</h2>
           <table border="1">
             <tbody>
-              <tr><th>創業実績</th><td><strong>創業40余年</strong>（料理組合加盟・老舗直営料亭グループ）</td></tr>
-              <tr><th>未経験スタート率</th><td><strong>90%以上</strong>（夜職初心者も即日安心のマンツーマン研修完備）</td></tr>
-              <tr><th>給与還元率</th><td><strong>完全50%バック</strong>（即日全額現金日払い手渡し・天引きゼロ）</td></tr>
+              <tr><th>運営年数</th><td><strong>40年以上の継続実績</strong>（料理組合加盟・老舗直営グループ）</td></tr>
+              <tr><th>未経験比率</th><td><strong>在籍の約9割が未経験開始</strong>（初日30分マンツーマン案内あり）</td></tr>
+              <tr><th>お給料還元</th><td><strong>売上50%を退勤時に現金手渡し</strong>（雑費・引かれ物ゼロ）</td></tr>
             </tbody>
           </table>
         </section>
 
         <section>
-          <h2>働く女性を守る3つの運営理念</h2>
-          <h3>1. 徹底したプライバシー保護・Web顔出しゼロ</h3>
-          <p>飛田新地は街全体で一般人の撮影が固く禁止されています。また、当グループではインターネット上・SNSへの写真掲載は一切行いません。勤務は完全源氏名、身分証の管理も厳格で、昼職OLの副業向けに住民税の普通徴収手続きもしっかりサポートいたします。</p>
+          <h2>働く女性を守る3つの約束</h2>
+          <h3>1. ネット顔出しゼロと厳格なプライバシー管理</h3>
+          <p>エリア全域での撮影禁止ルールに加え、WebサイトやSNSへキャストの写真を掲載することは一切ありません。現場は完全源氏名で運用し、昼職と両立される方には住民税「普通徴収」の手順も丁寧にご案内します。</p>
 
-          <h3>2. ノルマ・罰金・上下関係なしの自由な働き方</h3>
-          <p>指名争いや同伴・アフター、営業LINEの送信などは一切不要です。お酒を飲む必要も一切ありません。週1日から、短時間から、あなたのライフスタイルに合わせた完全自由出勤制を採用しています。</p>
+          <h3>2. ノルマ・罰金・飲酒ゼロのマイペース出勤</h3>
+          <p>指名競争や同伴・アフター、お客さまへの連絡先交換はルールで不要。アルコールを飲まずに週1日・短時間からご自身の予定に合わせて無理なくシフトを組めます。</p>
 
-          <h3>3. 専任スタッフ常駐による手厚いフォロー体制</h3>
-          <p>現場サポート歴8年の専任スタッフが常駐しており、お仕事の疑問やお客さま対応のコツ、プライベートの悩みまで親身に相談に乗ります。困ったときはスタッフが即座に駆けつける万全のバックアップ体制です。</p>
+          <h3>3. 現場を熟知した専任スタッフの一貫サポート</h3>
+          <p>サポート歴8年の専任スタッフが相談・見学から勤務開始後まで一貫して伴走。困ったときは仲居さんとスタッフがすぐ対応できる体制を整えています。</p>
         </section>
 
         <section>
-          <h2>サイト運営者情報・公式採用窓口</h2>
+          <h2>運営情報・直営相談窓口</h2>
           <table border="1">
             <tbody>
-              <tr><th>サイト名</th><td>飛田新地ワーク（飛田新地料亭グループ直営・公式採用窓口）</td></tr>
-              <tr><th>運営責任者</th><td>サポート統括担当 あおい（サポート歴8年） / 採用マネージャー 高橋（管理歴12年）</td></tr>
-              <tr><th>所在地</th><td>大阪府大阪市西成区山王エリア（飛田新地料理組合加盟料亭）</td></tr>
-              <tr><th>お問い合わせ</th><td>公式LINE窓口（24時間受付中・年中無休）</td></tr>
-              <tr><th>応募資格</th><td>20歳以上の日本国籍を有する女性（未経験歓迎 ※料理組合自主規制により20歳未満不可）</td></tr>
-              <tr><th>給与体系</th><td>売上50%完全即日全額日払い（手渡し支給・天引きゼロ）</td></tr>
+              <tr><th>運営サイト</th><td>飛田新地ワーク（老舗料亭グループ直営窓口）</td></tr>
+              <tr><th>運営・サポート</th><td>サポート統括 あおい（現場サポート歴8年） / 採用マネージャー 高橋（店舗管理歴12年）</td></tr>
+              <tr><th>エリア</th><td>大阪府大阪市西成区山王（飛田新地料理組合加盟料亭）</td></tr>
+              <tr><th>相談窓口</th><td>公式LINE（年中無休・24時間受付）</td></tr>
+              <tr><th>応募できる方</th><td>満20歳以上の日本国籍を有する女性（経験不問 ※組合規約により20歳未満不可）</td></tr>
+              <tr><th>お給料ルール</th><td>売上50%を退勤時に全額現金手渡し（雑費引きゼロ）</td></tr>
             </tbody>
           </table>
         </section>
 
         <section>
-          <h2>安心の情報発信ポリシーと安全性保証</h2>
-          <p>当サイトは飛田新地料理組合加盟の老舗料亭グループのスタッフが運営し、現場の採用基準と給与条件を正確に最新情報として発信しています。街全体での撮影禁止規約、お酒不要、写真ネット非掲載、完全源氏名、住民税普通徴収サポートを徹底し、女性の安全を最優先に保護しています。</p>
+          <h2>情報公開ポリシーと安全運用</h2>
+          <p>当サイトは直営料亭のスタッフが実態に即した最新条件をそのまま発信しています。撮影禁止・飲酒不要・ネット写真非掲載・完全源氏名・住民税対策を徹底し、働く女性の安全を最優先に運営しています。</p>
         </section>
       </article>
     </main>
@@ -676,13 +676,13 @@ function buildBlogIndexNoscript(articles: any[] = []): string {
 
   return `
     <header>
-      <p>飛田新地お仕事コラム・給与・面接ガイド一覧｜飛田新地ワーク【公式】</p>
-      <p>24時間受付中・相談無料・完全秘密厳守</p>
+      <p>飛田新地ワーク【公式】お仕事コラム一覧</p>
+      <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
     </header>
     <main>
       <article>
-        <h1>飛田新地お仕事コラム・給与・面接ガイド一覧</h1>
-        <p class="lead">飛田新地のお仕事、給料システム、面接・体入の流れ、寮生活、安全対策など、現場の専任スタッフによる役立つ最新コラム一覧です。</p>
+        <h1>飛田新地ワーク お仕事コラム一覧</h1>
+        <p class="lead">飛田新地での働き方、お給料の仕組み、体験入店、個室寮、身バレ防止など、専任スタッフによる実践コラムを掲載しています。</p>
         <section>
           <h2>コラム記事一覧</h2>
           <ul>${listItems}</ul>
@@ -709,23 +709,23 @@ function buildBlogArticleNoscript(article: any): string {
 
   return `
     <header>
-      <p>飛田新地求人サイト「飛田新地ワーク」</p>
-      <p><a href="/column">お仕事コラム一覧に戻る</a></p>
+      <p>飛田新地ワーク【公式】</p>
+      <p><a href="/column">お仕事コラム一覧へ戻る</a></p>
     </header>
     <main>
       <article>
         <h1>${escapeHtml(article.title)}</h1>
         <p class="summary">${escapeHtml(article.summary || '')}</p>
-        <p class="meta">公開日: ${escapeHtml(article.publishedAt || '2026.07.01')} | 執筆: ${escapeHtml(article.author?.name || 'あおい')}（${escapeHtml(article.author?.role || 'サポートスタッフ')}）</p>
+        <p class="meta">掲載日：${escapeHtml(article.publishedAt || '2026.07.01')} ／ 担当：${escapeHtml(article.author?.name || 'あおい')}（${escapeHtml(article.author?.role || 'サポートスタッフ')}）</p>
         ${bodyText}
         <section>
-          <h2>飛田新地 料亭直営採用の募集要項</h2>
+          <h2>直営料亭の募集条件まとめ</h2>
           <table border="1">
             <tbody>
-              <tr><th>給与</th><td>日給 30,000円〜100,000円以上（売上50%完全即日全額日払い手渡し）</td></tr>
-              <tr><th>勤務時間</th><td>10:00〜24:00（自由シフト制・週1日〜・1日3時間〜OK）</td></tr>
-              <tr><th>応募資格</th><td>20歳以上の女性（未経験歓迎・経験不問 ※料理組合規約により20歳未満不可）</td></tr>
-              <tr><th>待遇</th><td>個室マンション寮完備・衣装無料貸出・完全身バレ防止・交通費支給</td></tr>
+              <tr><th>お給料</th><td>日給目安 3万〜10万円超（売上50%を退勤時に現金手渡し）</td></tr>
+              <tr><th>勤務時間</th><td>10:00〜24:00（自由シフト制・週1回〜・3時間〜OK）</td></tr>
+              <tr><th>応募対象</th><td>満20歳以上の女性（経験不問 ※組合規約により20歳未満不可）</td></tr>
+              <tr><th>サポート</th><td>家電付き個室寮・衣装無料貸出・Web顔出しゼロ・往復交通費補助</td></tr>
             </tbody>
           </table>
         </section>
@@ -740,8 +740,8 @@ function buildTopicNoscript(topic: string): string {
 
   if (!cluster) {
     return `
-      <header><p>飛田新地求人サイト「飛田新地ワーク」【公式】</p></header>
-      <main><article><h1>飛田新地求人ガイド【${escapeHtml(topic)}】</h1><p class="lead">飛田新地料亭直営公式求人の解説ページです。</p></article></main>
+      <header><p>飛田新地ワーク【公式】</p></header>
+      <main><article><h1>飛田新地ワーク 解説ガイド【${escapeHtml(topic)}】</h1><p class="lead">老舗料亭グループ直営窓口の解説ページです。</p></article></main>
     `;
   }
 
@@ -784,8 +784,8 @@ function buildTopicNoscript(topic: string): string {
 
   return `
     <header>
-      <p>飛田新地求人【公式】飛田新地ワーク 専門解説ガイド</p>
-      <p>24時間受付中・相談無料・完全秘密厳守</p>
+      <p>飛田新地ワーク【公式】テーマ別解説ガイド</p>
+      <p>年中無休24時間LINE対応・相談無料・秘密厳守</p>
     </header>
 
     <main>

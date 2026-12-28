@@ -57,7 +57,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: 'すべての質問',
     shortLabel: 'すべて',
     icon: 'Layers',
-    description: '119問すべての疑問と回答を一覧で確認できます'
+    description: 'よくある質問119件をまとめてチェックできます'
   },
   {
     id: 'recruit',
@@ -65,7 +65,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: '応募・面接',
     shortLabel: '応募・面接',
     icon: 'UserCheck',
-    description: '応募手順・私服面接・履歴書不要・友達応募・即日体入・年齢層について'
+    description: 'LINE応募の流れ・私服OKの面談・必要書類・お友達同士・年齢基準まとめ'
   },
   {
     id: 'salary',
@@ -73,7 +73,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: '給料',
     shortLabel: '給料',
     icon: 'Coins',
-    description: '全額日払い・日給相場・50%バック・天引きなし・交通費・手渡しについて'
+    description: '退勤時の現金手渡し・売上50%計算式・引かれ物ゼロ・移動費補助まとめ'
   },
   {
     id: 'beginner',
@@ -81,7 +81,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: '未経験',
     shortLabel: '未経験',
     icon: 'Sparkles',
-    description: '夜職初心者・お酒不要・接客の流れ・人見知り・客層・無料衣装＆メイクについて'
+    description: '初めての方への講習・飲酒不要・和室接客の流れ・無料衣装とヘアメイクまとめ'
   },
   {
     id: 'hours',
@@ -89,7 +89,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: '勤務時間',
     shortLabel: '勤務時間',
     icon: 'Clock',
-    description: '営業時間・短時間勤務・週1日・月数回・自由シフト・終電上がり・深夜送りについて'
+    description: '昼シフトや短時間稼働・週1回〜の自由出勤・終電退勤と送り体制まとめ'
   },
   {
     id: 'privacy',
@@ -97,7 +97,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: '身バレ',
     shortLabel: '身バレ',
     icon: 'EyeOff',
-    description: '顔写真ネット非掲載・親や家族同居・会社バレ防止・源氏名・個人情報破棄について'
+    description: 'Web写真非公開・実家暮らしや昼職バレ回避・源氏名運用・書類管理まとめ'
   },
   {
     id: 'dorm',
@@ -105,7 +105,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: '寮',
     shortLabel: '寮',
     icon: 'Home',
-    description: '即日家具家電付き個室寮・敷金礼金0円・地方交通費支給・ペット可・家族寮について'
+    description: '家電付きオートロック1人部屋・初期費用ゼロ入居・地方出稼ぎの交通費まとめ'
   },
   {
     id: 'wwork',
@@ -113,7 +113,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: 'Wワーク',
     shortLabel: 'Wワーク',
     icon: 'Briefcase',
-    description: '昼職OL・女子大生・主婦の副業掛け持ち・確定申告・本業にバレない対策について'
+    description: '会社員・学生・主婦の掛け持ちスケジュール・住民税普通徴収の手順まとめ'
   },
   {
     id: 'leaving',
@@ -121,7 +121,7 @@ export const FAQ_8_CATEGORIES: FAQCategoryDef[] = [
     label: '退店',
     shortLabel: '退店',
     icon: 'DoorOpen',
-    description: '即日退店・違約金なし・1日体験後の辞退・休職・トラブル対応・LINE相談について'
+    description: '1日お試し後の辞退・違約金ゼロの退店手続き・お休み相談やLINE窓口まとめ'
   }
 ];
 
@@ -341,38 +341,38 @@ export const SEARCH_INTENT_CATEGORIES: SearchIntentCategoryMeta[] = [
   {
     key: 'beginner',
     label: '初心者',
-    subLabel: '未経験・初日・面接・体入',
+    subLabel: '初日ガイド・面談・お試し体入',
     icon: 'Sparkles',
     colorClass: 'text-amber-600 bg-amber-50 border-amber-200',
-    description: '夜職・接客未経験の不安を解消する基本Q&A',
-    searchQueriesSample: ['未経験でも大丈夫？', '接客経験がなくても大丈夫？', '初日は何をする？', '面接で何を聞かれる？', '体験入店だけでもいい？']
+    description: '初めての方が最初に気になる基本事項をわかりやすく整理',
+    searchQueriesSample: ['未経験から始められる？', '接客が初めてでもOK？', '初日のスケジュールは？', '面談で何を話すの？', '1日お試しだけでもOK？']
   },
   {
     key: 'salary',
     label: '給料',
-    subLabel: '日払い・天引き・稼げる額・計算方法',
+    subLabel: '現金手渡し・50%還元・引かれ物ゼロ',
     icon: 'Coins',
     colorClass: 'text-emerald-600 bg-emerald-50 border-emerald-200',
-    description: '即日手渡し・バック率・控除ゼロの給与詳細',
-    searchQueriesSample: ['給料はいつもらえる？', '日払い？', '天引きはある？', 'どのくらい稼げる？', '給料の計算方法は？']
+    description: '退勤時の即日精算・コース別手取り額・明朗会計のルール',
+    searchQueriesSample: ['お給料はいつ受け取れる？', '全額日払い？', '雑費は引かれる？', '1日の収入目安は？', '手取りの計算式は？']
   },
   {
     key: 'workstyle',
     label: '働き方',
-    subLabel: '週1・短時間・Wワーク・出稼ぎ・寮',
+    subLabel: '自由シフト・副業両立・短期出稼ぎ・個室寮',
     icon: 'Clock',
     colorClass: 'text-indigo-600 bg-indigo-50 border-indigo-200',
-    description: '自由出勤・副業掛け持ち・個室寮の利用条件',
-    searchQueriesSample: ['週1でもいい？', '短時間でもいい？', 'Wワークできる？', '遠方から働ける？', '寮はある？']
+    description: '週1回〜の調整方法・昼職との掛け持ち・寮の入居条件',
+    searchQueriesSample: ['週1回から入れる？', '3〜4時間だけでもOK？', '昼職と両立できる？', '地方から出稼ぎできる？', '個室寮はすぐ入れる？']
   },
   {
     key: 'privacy',
     label: '不安・身バレ',
-    subLabel: '家族バレ・会社バレ・写真・SNS',
+    subLabel: '写真非公開・実家同居・住民税対策',
     icon: 'ShieldCheck',
     colorClass: 'text-rose-600 bg-rose-50 border-rose-200',
-    description: 'ネット写真掲載ゼロ・撮影禁止規約・プライバシー保護',
-    searchQueriesSample: ['身バレが心配', '家族に知られたくない', '会社に知られたくない', '写真掲載はある？', 'SNSに載る？']
+    description: '撮影禁止規約・Web顔出しゼロ・家族や職場に知られない工夫',
+    searchQueriesSample: ['周囲にバレない？', '実家暮らしでも大丈夫？', '本業の職場に知られない？', 'ネットに写真は載る？', 'SNS露出はある？']
   }
 ];
 

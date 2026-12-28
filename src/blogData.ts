@@ -251,7 +251,7 @@ export function mergeWithDefaultArticles(incomingArticles: BlogArticle[]): { mer
   return { merged, hasChanges };
 }
 
-const BLOG_DATA_VERSION = '20261226_tobitashinchiwork_v22';
+const BLOG_DATA_VERSION = '20261226_tobitashinchiwork_v23';
 
 export function getStoredArticles(): BlogArticle[] {
   if (typeof window === 'undefined') return BLOG_ARTICLES;

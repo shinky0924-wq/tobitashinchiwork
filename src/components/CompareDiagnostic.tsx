@@ -30,19 +30,19 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
   {
     id: 'inexperienced',
     emoji: '🩷',
-    wish: '初めてで何もわからない',
-    recommended: '未経験向け求人',
-    subText: '在籍女性の約9割が夜職未経験から開始。飲酒ゼロ・営業連絡なしで初日から丁寧にサポート',
+    wish: '夜のお仕事がまったく初めて',
+    recommended: '未経験スタート向け',
+    subText: '働く女性の約9割が未経験からスタート。お酒ゼロ・営業連絡ゼロで、初日の流れも丁寧にレクチャーします',
     categorySlug: 'inexperienced',
     actionType: 'category',
-    buttonLabel: '未経験向け求人を見る',
-    lineMessage: '【飛田新地ワーク・未経験相談】\nナイトワークが初めてで分からないことばかりなのですが、仕事内容や講習、お給料について教えていただけますか？まず話だけ聞いてみたいです。',
-    badge: '未経験率90%',
-    expectedIncome: '日給 30,000円 〜 65,000円',
+    buttonLabel: '未経験向け条件を見る',
+    lineMessage: '【飛田新地ワーク・未経験のお問い合わせ】\n夜のお仕事が初めてで流れが分からないのですが、基本の接客や初日の講習、お給料の仕組みについて教えていただけますか？まずは話だけ聞いてみたいです。',
+    badge: '未経験スタート約9割',
+    expectedIncome: '日給目安 3万〜6.5万円前後',
     keyPoints: [
-      'お酒の提供は一切なし（お茶やソフトドリンクでおもてなし）',
-      '専任スタッフが約30分で基本マナーと流れをマンツーマン案内',
-      '通りへのお声がけは仲居さんがすべて担当するので負担ゼロ'
+      'アルコールの提供はなく、お茶やソフトドリンクで落ち着いて接客',
+      '専任スタッフが初日に約30分でマナーや動き方をマンツーマン説明',
+      '通りへのお声がけはすべて仲居さんが進めるため気負わず座るだけ'
     ],
     theme: {
       badgeBg: 'bg-rose-100 text-rose-800 border-rose-200',
@@ -53,19 +53,19 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
   {
     id: 'high-income',
     emoji: '💰',
-    wish: 'とにかくしっかり稼ぎたい',
-    recommended: '高収入重視',
-    subText: '売上50%バックを退勤時に全額現金手渡し。日給10万〜15万円超の実績も豊富で天引きゼロ',
+    wish: '効率よく高収入を目指したい',
+    recommended: '高収入・しっかり稼ぐ派',
+    subText: '売上の半分を退勤時に現金手渡しで即日精算。雑費引きなしで日給10万円台を狙える環境です',
     categorySlug: 'high-income',
     actionType: 'category',
-    buttonLabel: '高収入求人を見る',
-    lineMessage: '【飛田新地ワーク・高収入相談】\nしっかり収入を伸ばしたいと考えています。稼働の高い直営店舗やおすすめシフトについて教えてください。まず話だけ聞いてみたいです。',
-    badge: '日給10万〜15万円超多数',
-    expectedIncome: '日給 60,000円 〜 150,000円',
+    buttonLabel: '高収入プランを見る',
+    lineMessage: '【飛田新地ワーク・収入重視のお問い合わせ】\n効率よく目標額を貯めたいと考えています。来客が多い直営店舗やおすすめのシフト時間帯について教えていただけますか？',
+    badge: '日給10万超の実績豊富',
+    expectedIncome: '日給目安 6万〜15万円前後',
     keyPoints: [
-      '集客力の高い通り×1回15〜20分の短時間接客で効率よく高収入',
-      '当日の売上50%を退勤時に全額現金手渡しで即日精算',
-      '待機カット・雑費・衣装代などのよくわからない天引きは一切ゼロ'
+      '人通りの多い通り×1組15〜20分の短時間回転で高収入を狙いやすい',
+      'その日の売上50%を帰り際に全額現金でお渡しする明朗会計',
+      '待機カット・ロッカー代・衣装費などの引かれ物は一切ゼロ'
     ],
     theme: {
       badgeBg: 'bg-amber-100 text-amber-900 border-amber-200',
@@ -76,19 +76,19 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
   {
     id: 'dormitory',
     emoji: '🏠',
-    wish: '家から通うのが難しい',
-    recommended: '寮・住み込み',
-    subText: '天王寺・難波周辺の家具家電付きオートロック個室寮を用意。初期費用ゼロで即日入居に対応',
+    wish: '通いやすい住まいも探している',
+    recommended: '個室マンション寮プラン',
+    subText: '天王寺・難波エリアに家電・Wi-Fi完備のオートロック1人部屋を用意。敷金礼金ゼロですぐ住めます',
     categorySlug: 'dormitory',
     actionType: 'category',
-    buttonLabel: '寮・住み込み求人を見る',
-    lineMessage: '【飛田新地ワーク・個室寮相談】\n自宅から通うのが難しいため、個室寮を利用した勤務を検討しています。設備や入居の流れについて教えてください。まず話だけ聞いてみたいです。',
-    badge: '即日入居可・個室完備',
-    expectedIncome: '日給 40,000円 〜 100,000円',
+    buttonLabel: '個室寮の詳細を見る',
+    lineMessage: '【飛田新地ワーク・個室寮のお問い合わせ】\n住まいとあわせてお仕事を考えています。個室寮の設備や空き状況、入居までの段取りを教えていただけますか？',
+    badge: '手ぶら即日入居OK',
+    expectedIncome: '日給目安 4万〜10万円前後',
     keyPoints: [
-      '敷金・礼金0円、家具家電・Wi-Fi・エアコン完備のワンルーム完全個室',
-      '店舗エリアから離れた落ち着いた住宅街でプライベートも安心',
-      '全国からの往復交通費（新幹線・飛行機・バス）を全額支給'
+      '初期費用0円・冷蔵庫や洗濯機・高速Wi-Fiが整った完全1人用マンション',
+      'お店から少し離れた静かなエリアでオフの時間もゆったり過ごせる',
+      '遠方からの新幹線・飛行機・高速バスの往復移動費を全額サポート'
     ],
     theme: {
       badgeBg: 'bg-teal-100 text-teal-900 border-teal-200',
@@ -99,19 +99,19 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
   {
     id: 'double-work',
     emoji: '💼',
-    wish: '昼職と両立したい',
-    recommended: 'Wワーク向け',
-    subText: '週1日・月1回から選べる完全自由シフト。ノルマや出勤催促ゼロで住民税対策も丁寧に案内',
+    wish: '本業や学業とムリなく両立したい',
+    recommended: 'Wワーク・副業スタイル',
+    subText: '週1回・月数回から組める完全自由シフト。出勤強制なしで、会社に知られない住民税対策もご案内します',
     categorySlug: 'double-work',
     actionType: 'category',
-    buttonLabel: 'Wワーク向け求人を見る',
-    lineMessage: '【飛田新地ワーク・Wワーク相談】\n昼職や学業と両立して週1日・週末中心で働きたいです。シフトの組み方や会社バレ防止について教えてください。まず話だけ聞いてみたいです。',
-    badge: '週1日・月1回OK',
-    expectedIncome: '日給 35,000円 〜 70,000円',
+    buttonLabel: 'Wワーク向け条件を見る',
+    lineMessage: '【飛田新地ワーク・Wワークのお問い合わせ】\n昼職や学校と両立して週末やスキマ時間だけで働きたいです。シフトの組み方や住民税の手続きについて教えていただけますか？',
+    badge: '週1回・スキマ時間OK',
+    expectedIncome: '日給目安 3.5万〜7万円前後',
     keyPoints: [
-      '本業やテスト期間を最優先できる完全自由出勤制',
-      '衣装・靴・スタイリング道具すべて無料貸出で手ぶら出勤OK',
-      '住民税を「普通徴収」にする手順を分かりやすくご案内'
+      '平日の仕事やテスト期間を最優先にできる完全自由出勤スタイル',
+      '衣装や靴は店内で無料レンタルできるため普段着のまま手ぶら通勤',
+      '確定申告で住民税を「普通徴収」にする手順をわかりやすくサポート'
     ],
     theme: {
       badgeBg: 'bg-blue-100 text-blue-900 border-blue-200',
@@ -122,19 +122,19 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
   {
     id: 'short-term',
     emoji: '✈️',
-    wish: '短期間だけ働きたい',
-    recommended: '短期・出稼ぎ',
-    subText: '全国各地からの往復交通費を全額支給。1週間〜1ヶ月の集中稼働で目標貯金をスピーディに達成',
+    wish: '決めた期間だけ集中して貯めたい',
+    recommended: '短期・地方出稼ぎプラン',
+    subText: '全国どこからでも往復交通費を全額支給。1週間〜1ヶ月の集中稼働で目標資金をスピーディに確保できます',
     categorySlug: 'short-term',
     actionType: 'category',
-    buttonLabel: '短期・出稼ぎ求人を見る',
-    lineMessage: '【飛田新地ワーク・短期出稼ぎ相談】\n数日〜1ヶ月など短期集中での出稼ぎを希望しています。交通費支給や個室寮の条件について教えてください。まず話だけ聞いてみたいです。',
-    badge: '交通費全額支給',
-    expectedIncome: '日給 50,000円 〜 120,000円',
+    buttonLabel: '短期・出稼ぎ条件を見る',
+    lineMessage: '【飛田新地ワーク・短期出稼ぎのお問い合わせ】\n1週間〜1ヶ月ほどの期間限定で出稼ぎを検討しています。交通費の支給方法や個室寮の条件について教えていただけますか？',
+    badge: '往復交通費を全額負担',
+    expectedIncome: '日給目安 5万〜12万円前後',
     keyPoints: [
-      '新幹線・飛行機・高速バスなどの往復移動費を全額サポート',
-      '即日入居できる家具家電付き個室寮で少ない荷物でも安心',
-      '予定期間でスムーズに終了可能・引き止めや違約金一切なし'
+      '新幹線・国内線・夜行バスなどの往復チケット代を領収書ベースで支給',
+      '到着当日から使える家具家電付き個室寮で荷物を最小限に抑えられる',
+      '予定の期間が終わればそのまま気持ちよく終了・延長強要は一切なし'
     ],
     theme: {
       badgeBg: 'bg-sky-100 text-sky-900 border-sky-200',
@@ -145,19 +145,19 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
   {
     id: 'privacy',
     emoji: '🙈',
-    wish: '身バレが一番心配',
-    recommended: '身バレ対策重視',
-    subText: '街全体の撮影禁止・Web写真掲載ゼロ・完全源氏名・現金手渡しで徹底的にプライバシーを保護',
+    wish: '家族や職場への身バレを防ぎたい',
+    recommended: 'プライバシー最優先プラン',
+    subText: 'エリア全体の撮影禁止・ネット写真掲載ゼロ・完全源氏名・現金手渡しで普段の生活としっかり切り分けます',
     categorySlug: 'double-work',
     actionType: 'safety',
-    buttonLabel: '安全対策を見る',
-    lineMessage: '【飛田新地ワーク・身バレ対策相談】\n家族や職場、知人に知られないか不安です。具体的な身バレ防止策や秘密厳守の体制について教えてください。まず話だけ聞いてみたいです。',
-    badge: '写真掲載完全0%',
-    expectedIncome: '日給 35,000円 〜 80,000円',
+    buttonLabel: '身バレ防止ルールを見る',
+    lineMessage: '【飛田新地ワーク・身バレ防止のお問い合わせ】\n家族や本業の職場に絶対に知られたくないのですが、写真非公開や郵便物なしなどの具体的な対策について教えていただけますか？',
+    badge: 'ネット顔出し完全ゼロ',
+    expectedIncome: '日給目安 3.5万〜8万円前後',
     keyPoints: [
-      '街全体で写真・動画撮影を禁止し、ネットやSNSへの掲載も100%ゼロ',
-      '完全源氏名と普段着通勤で普段の生活としっかり切り分け',
-      '報酬は全額その場で現金手渡しのため通帳に履歴が残りません'
+      '通りの撮影禁止ルールに加え、Web・SNSへの写真掲載は100%ゼロ',
+      '現場はすべて源氏名で管理し、自宅への郵便物も一切送りません',
+      'お給料はその場で現金手渡しのため、銀行口座に履歴が残りません'
     ],
     theme: {
       badgeBg: 'bg-purple-100 text-purple-900 border-purple-200',
@@ -168,18 +168,18 @@ export const DIAGNOSTIC_ROWS: DiagnosticRowItem[] = [
   {
     id: 'consult',
     emoji: '💬',
-    wish: 'まだ応募するか迷っている',
-    recommended: 'まず相談',
-    subText: '専任スタッフが24時間対応。質問や情報収集だけでも大歓迎で、無理な勧誘は一切なし',
+    wish: 'まずは話だけ聞いて判断したい',
+    recommended: 'LINEで無料事前相談',
+    subText: '専任スタッフが24時間いつでもお返事。条件確認や疑問解消だけでも歓迎で、強引な勧誘はありません',
     actionType: 'line',
-    buttonLabel: '専任スタッフに相談する',
-    lineMessage: '【飛田新地ワーク・事前相談】\nまだ応募するか迷っている段階ですが、お店の雰囲気や働き方について話だけ聞いてみたいです。',
-    badge: '相談無料・勧誘なし',
+    buttonLabel: 'LINEで無料相談する',
+    lineMessage: '【飛田新地ワーク・事前相談】\nまだ応募を決めているわけではないのですが、お店の雰囲気や条件面について少し話を聞いてみたいです。',
+    badge: '匿名OK・勧誘一切なし',
     expectedIncome: '相談無料（24時間受付）',
     keyPoints: [
-      '「話だけ聞いてみたい」「条件を確かめたい」だけでも大歓迎',
-      '現場を知る専任スタッフがあなたの目線で丁寧にお答え',
-      '相談後に応募を見送っても引き止めや営業連絡は一切ゼロ'
+      '「まずは仕組みを知りたい」「条件だけ確かめたい」段階でも大歓迎',
+      '現場に詳しい専任スタッフがメリットも注意点も正直にお伝えします',
+      'お話を聞いたあとに見送っても、引き止めやしつこい連絡は一切ゼロ'
     ],
     theme: {
       badgeBg: 'bg-emerald-100 text-emerald-900 border-emerald-200',
@@ -237,24 +237,24 @@ export default function CompareDiagnostic({
         <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10 relative z-10">
           <div className="inline-flex items-center gap-1.5 bg-rose-500 text-white text-[11px] sm:text-xs font-black px-4 py-1.5 rounded-full mb-3 shadow-xs">
             <LucideIcon name="Sparkles" size={14} className="text-yellow-300" />
-            <span>あなたに合う働き方をチェック</span>
+            <span>タイプ別の働き方ナビ</span>
           </div>
 
           <h2 
             id="diagnostic-heading"
             className="font-display font-black text-2xl sm:text-3xl md:text-4xl text-on-surface leading-tight mb-3"
           >
-            「結局、自分にはどれが合ってる？」
+            自分のペースに合う働き方を探そう
           </h2>
 
           <p className="font-sans text-xs sm:text-sm text-zinc-600 leading-relaxed">
-            求人サイトやスカウトが色々あって選べない方へ。<br className="hidden sm:inline" />
-            あなたの<strong>今の希望やお悩み</strong>に合わせて、最も安心・高収入な働き方をすぐに見つけられます。
+            情報が多すぎて迷ってしまう方へ。<br className="hidden sm:inline" />
+            いま一番大切にしたい<strong>目的やライフスタイル</strong>を選ぶだけで、ぴったりの条件ページへすぐ移動できます。
           </p>
         </div>
 
         {/* ========================================================
-            1. あなたの希望 × おすすめ 比較表 (ユーザー指定の診断表)
+            1. 目的別 働き方マッチング表
            ======================================================== */}
         <div className="mb-8 relative z-10">
           <div className="bg-white rounded-2xl sm:rounded-3xl border border-rose-200/90 shadow-sm overflow-hidden">
@@ -262,14 +262,14 @@ export default function CompareDiagnostic({
             <div className="grid grid-cols-12 items-center bg-gradient-to-r from-rose-500 to-pink-500 text-white font-black text-xs sm:text-sm py-3 px-3.5 sm:px-6">
               <div className="col-span-5 sm:col-span-4 flex items-center gap-1.5">
                 <LucideIcon name="Heart" size={15} className="text-yellow-300 hidden sm:inline" />
-                <span>あなたの希望</span>
+                <span>今の状況・ご希望</span>
               </div>
               <div className="col-span-4 sm:col-span-5 flex items-center gap-1.5">
                 <LucideIcon name="Sparkles" size={15} className="text-yellow-300 hidden sm:inline" />
-                <span>こんな働き方がおすすめ</span>
+                <span>おすすめのスタイル</span>
               </div>
               <div className="col-span-3 sm:col-span-3 text-right">
-                <span className="text-[11px] sm:text-xs text-rose-100 font-bold">詳しく見る</span>
+                <span className="text-[11px] sm:text-xs text-rose-100 font-bold">詳細を見る</span>
               </div>
             </div>
 
@@ -287,7 +287,7 @@ export default function CompareDiagnostic({
                         : 'hover:bg-rose-50/40 bg-white'
                     }`}
                   >
-                    {/* Column 1: あなたの希望 */}
+                    {/* Column 1: 今の状況・ご希望 */}
                     <div className="col-span-5 sm:col-span-4 flex items-center gap-2 pr-1 sm:pr-2">
                       <span className="text-base sm:text-xl flex-shrink-0">{row.emoji}</span>
                       <span className="text-xs sm:text-sm font-black text-zinc-900 leading-snug">
@@ -295,7 +295,7 @@ export default function CompareDiagnostic({
                       </span>
                     </div>
 
-                    {/* Column 2: こんな働き方がおすすめ */}
+                    {/* Column 2: おすすめのスタイル */}
                     <div className="col-span-4 sm:col-span-5 pr-1 sm:pr-2">
                       <span className="inline-flex items-center gap-1 text-xs sm:text-sm font-black text-secondary">
                         {row.recommended}
@@ -320,7 +320,7 @@ export default function CompareDiagnostic({
                         }`}
                       >
                         <span className="hidden sm:inline">
-                          {row.actionType === 'line' ? '相談する' : '詳しく見る'}
+                          {row.actionType === 'line' ? '相談へ' : '詳細へ'}
                         </span>
                         <LucideIcon 
                           name={row.actionType === 'line' ? 'MessageCircle' : 'ArrowRight'} 
@@ -336,7 +336,7 @@ export default function CompareDiagnostic({
         </div>
 
         {/* ========================================================
-            2. 選択中の希望の詳細プレビューカード
+            2. 選択中のプラン詳細プレビューカード
            ======================================================== */}
         <div className="bg-white rounded-2xl sm:rounded-3xl border-2 border-rose-200/80 shadow-md p-5 sm:p-7 mb-8 relative z-10">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 pb-4 border-b border-rose-100">
@@ -346,7 +346,7 @@ export default function CompareDiagnostic({
               </span>
               <div>
                 <div className="flex items-center gap-2 mb-1 flex-wrap">
-                  <span className="text-xs font-bold text-zinc-500">あなたの希望：</span>
+                  <span className="text-xs font-bold text-zinc-500">選んだご希望：</span>
                   <span className="bg-zinc-800 text-white text-xs font-black px-2 py-0.5 rounded-md">
                     {activeRow.wish}
                   </span>
@@ -356,13 +356,13 @@ export default function CompareDiagnostic({
                   </span>
                 </div>
                 <h3 className="font-display font-black text-lg sm:text-xl text-on-surface">
-                  こんな働き方がおすすめ：<span className="text-secondary">{activeRow.recommended}</span>
+                  相性のよい働き方：<span className="text-secondary">{activeRow.recommended}</span>
                 </h3>
               </div>
             </div>
 
             <div className="bg-rose-50 border border-rose-200 rounded-xl px-3.5 py-1.5 text-left md:text-right w-full md:w-auto">
-              <div className="text-[10px] font-bold text-zinc-500">想定日給・給与目安</div>
+              <div className="text-[10px] font-bold text-zinc-500">1日あたりの収入目安</div>
               <div className="text-xs sm:text-sm font-black text-secondary">
                 {activeRow.expectedIncome}
               </div>
@@ -402,14 +402,14 @@ export default function CompareDiagnostic({
                 className="bg-[#06c755] hover:bg-[#05b34c] text-white text-xs sm:text-sm font-black px-4 py-3 rounded-xl shadow-xs transition-all flex items-center gap-2 cursor-pointer"
               >
                 <LucideIcon name="MessageCircle" size={15} />
-                <span>【公式LINE】{activeRow.wish}について相談する</span>
+                <span>LINEで「{activeRow.recommended}」を質問する</span>
               </button>
             </div>
           </div>
         </div>
 
         {/* ========================================================
-            3. 表の下の案内テキスト ＆ 専任スタッフ相談CTA（ユーザー指定）
+            3. 表の下の相談案内ボックス
            ======================================================== */}
         <div className="bg-gradient-to-r from-rose-50 via-pink-50 to-rose-100/60 rounded-2xl sm:rounded-3xl border-2 border-rose-300/80 p-6 sm:p-8 text-center relative z-10 shadow-sm">
           <div className="w-12 h-12 rounded-full bg-rose-200 text-secondary mx-auto flex items-center justify-center mb-3 shadow-xs">
@@ -417,35 +417,35 @@ export default function CompareDiagnostic({
           </div>
 
           <p className="font-sans font-bold text-sm sm:text-base text-zinc-800 leading-relaxed mb-2">
-            どれを選べばいいかわからない方も大丈夫。<br />
-            希望や不安を聞いて、あなたに合った働き方を一緒に考えます。
+            自分に合うスタイルがまだ決まっていなくても心配いりません。<br />
+            ご都合や目標を伺いながら、無理のないシフトや店舗を一緒に整理します。
           </p>
 
           <p className="font-sans text-xs sm:text-sm font-extrabold text-secondary mb-6">
-            「話だけ聞いてみたい」でもOK
+            匿名での情報収集・質問だけでも大歓迎です
           </p>
 
           <button
             type="button"
             onClick={() => {
               onConsultLine(
-                '専任スタッフ相談',
-                'どれを選べばいいかわからないのですが、希望や不安を聞いていただき、自分に合った働き方を一緒に考えてほしいです。「話だけ聞いてみたい」の段階なのですがよろしいでしょうか？'
+                '専任スタッフ事前相談',
+                'まだどの働き方が合うか迷っています。こちらの希望や気になる点を伝えたうえで、無理のない進め方を一緒に相談できますでしょうか？まずは質問だけでも大丈夫ですか？'
               );
             }}
             className="inline-flex items-center justify-center gap-3 bg-[#06c755] hover:bg-[#05b34c] active:scale-98 text-white font-black text-sm sm:text-base px-8 sm:px-10 py-3.5 sm:py-4 rounded-2xl shadow-md transition-all cursor-pointer group"
           >
             <LucideIcon name="MessageCircle" size={20} className="text-white group-hover:scale-110 transition-transform" />
-            <span className="tracking-wide">→ 専任スタッフに相談する</span>
+            <span className="tracking-wide">公式LINEで専任スタッフに相談する</span>
           </button>
 
           <p className="text-[11px] text-zinc-500 mt-3 font-medium">
-            ※24時間365日受付・相談完全無料・秘密厳守・無理な勧誘や引き止めは一切ありません
+            ※年中無休24時間対応・ご相談無料・プライバシー厳守・しつこい勧誘ゼロ
           </p>
         </div>
 
         {/* ========================================================
-            4. 身バレ防止 モーダル (身バレ対策重視をクリック時)
+            4. 身バレ防止ルール モーダル
            ======================================================== */}
         {showSafetyModal && (
           <div 
@@ -462,9 +462,9 @@ export default function CompareDiagnostic({
                   </div>
                   <div>
                     <h3 id="safety-modal-title" className="font-display font-black text-lg sm:text-xl text-on-surface">
-                      身バレ防止・5重の安全対策ガイド
+                      普段の生活を守る5つの秘密保護ルール
                     </h3>
-                    <p className="text-xs text-zinc-500">会社・家族・友人にバレない理由</p>
+                    <p className="text-xs text-zinc-500">周囲に気づかれずに続けられる仕組み</p>
                   </div>
                 </div>
                 <button
@@ -481,50 +481,50 @@ export default function CompareDiagnostic({
                 <div className="bg-purple-50/60 rounded-2xl p-4 border border-purple-100">
                   <div className="font-extrabold text-purple-900 mb-1 flex items-center gap-1.5">
                     <span className="w-5 h-5 rounded-full bg-purple-200 text-purple-800 text-xs flex items-center justify-center">1</span>
-                    <span>街全体で撮影完全禁止・写真ネット掲載100%ナシ</span>
+                    <span>エリア全域の撮影禁止＆Web掲載ゼロ</span>
                   </div>
                   <p className="text-xs text-zinc-600 pl-6 leading-relaxed">
-                    料理組合の規約により、街中での一般人・観光客の撮影は一切禁止されています。求人サイトやSNS、広告へのキャスト写真掲載も一切行いません。
+                    組合の取り決めにより、通りでのスマホ・カメラ撮影は厳格に禁止されています。公式サイトやSNSへキャストの写真を出すことも一切ありません。
                   </p>
                 </div>
 
                 <div className="bg-purple-50/60 rounded-2xl p-4 border border-purple-100">
                   <div className="font-extrabold text-purple-900 mb-1 flex items-center gap-1.5">
                     <span className="w-5 h-5 rounded-full bg-purple-200 text-purple-800 text-xs flex items-center justify-center">2</span>
-                    <span>完全源氏名（お仕事用のお名前）＆私服通勤</span>
+                    <span>完全源氏名管理＆普段着のまま通勤</span>
                   </div>
                   <p className="text-xs text-zinc-600 pl-6 leading-relaxed">
-                    本名を名乗ることはありません。衣装や着物は料亭で無料着替えができるため、私服で手ぶら出勤でき、外見から特定される心配はありません。
+                    シフト表や店内での呼び名はすべて源氏名のみ。衣装や和装は店内に無料で保管・洗濯するため、自宅に持ち帰らず普段着で通えます。
                   </p>
                 </div>
 
                 <div className="bg-purple-50/60 rounded-2xl p-4 border border-purple-100">
                   <div className="font-extrabold text-purple-900 mb-1 flex items-center gap-1.5">
                     <span className="w-5 h-5 rounded-full bg-purple-200 text-purple-800 text-xs flex items-center justify-center">3</span>
-                    <span>売上50%完全即日全額手渡し日払い</span>
+                    <span>退勤時の全額現金手渡しで口座履歴ゼロ</span>
                   </div>
                   <p className="text-xs text-zinc-600 pl-6 leading-relaxed">
-                    銀行口座への振り込み履歴が一切残らないため、家族や通帳の確認で発覚する心配がありません。
+                    その日の売上50%を帰り際に現金でお渡しするため、銀行通帳や振込明細からご家族・周囲へ知られる心配がありません。
                   </p>
                 </div>
 
                 <div className="bg-purple-50/60 rounded-2xl p-4 border border-purple-100">
                   <div className="font-extrabold text-purple-900 mb-1 flex items-center gap-1.5">
                     <span className="w-5 h-5 rounded-full bg-purple-200 text-purple-800 text-xs flex items-center justify-center">4</span>
-                    <span>住民税の「普通徴収」税務ガイド完備</span>
+                    <span>昼職と両立するための住民税「普通徴収」案内</span>
                   </div>
                   <p className="text-xs text-zinc-600 pl-6 leading-relaxed">
-                    会社に副業が発覚する最大の原因である住民税について、確定申告時に「自分で納付（普通徴収）」にする書き方を個別サポートします。会社に通知書が届くことはありません。
+                    確定申告の際に住民税を「自分で納付（普通徴収）」へチェックする手順を丁寧にご案内。本業の勤務先へ通知が行かないよう対策できます。
                   </p>
                 </div>
 
                 <div className="bg-purple-50/60 rounded-2xl p-4 border border-purple-100">
                   <div className="font-extrabold text-purple-900 mb-1 flex items-center gap-1.5">
                     <span className="w-5 h-5 rounded-full bg-purple-200 text-purple-800 text-xs flex items-center justify-center">5</span>
-                    <span>お酒・お客様との連絡先交換は完全禁止</span>
+                    <span>私的連絡先の交換禁止でオフも安心</span>
                   </div>
                   <p className="text-xs text-zinc-600 pl-6 leading-relaxed">
-                    お酒を飲む必要がなく、お客様とのLINE交換も規約で厳禁。店外での付きまといや営業連絡などプライベートへの侵食はゼロです。
+                    お客さまとのLINE交換や店外での待ち合わせはルールで禁じています。営業連絡や休日の干渉がなく、プライベートをしっかり守れます。
                   </p>
                 </div>
               </div>
@@ -534,12 +534,12 @@ export default function CompareDiagnostic({
                   type="button"
                   onClick={() => {
                     setShowSafetyModal(false);
-                    onConsultLine('身バレ対策', '【身バレ対策についての相談】\n身バレが不安なのですが、会社や家族に知られないための対策について詳しく教えてください。話だけ聞いてみたいです。');
+                    onConsultLine('プライバシー対策相談', '【プライバシー対策についてのご相談】\n家族や本業の職場に知られずに働けるか気になっています。具体的な秘密保護のルールについて教えていただけますか？');
                   }}
                   className="w-full bg-[#06c755] hover:bg-[#05b34c] text-white text-xs sm:text-sm font-black py-3 rounded-xl flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <LucideIcon name="MessageCircle" size={16} />
-                  <span>身バレ対策についてLINEで無料相談する</span>
+                  <span>プライバシー対策をLINEで相談する</span>
                 </button>
                 <button
                   type="button"
