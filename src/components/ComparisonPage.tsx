@@ -27,14 +27,14 @@ const CATEGORY_SALARY_SCHEMA: Record<string, { min: number; max: number; employm
 };
 
 const CATEGORY_IMAGE_MAP: Record<string, string> = {
-  'inexperienced': '/images/advisor_illust_1798274663929.jpg',
-  'high-income': '/images/guide_salary_illust_1798289051660.jpg',
-  'weekly-1': '/images/cast_illust_one_1798274663575.jpg',
-  'short-term': '/images/guide_flow_illust_1798289056171.jpg',
-  'dormitory': '/images/guide_dorm_illust_1798289054657.jpg',
-  'double-work': '/images/guide_line_illust_1798289058122.jpg',
-  'age-20s': '/images/cast_illust_two_1798274666445.jpg',
-  'age-30s': '/images/cast_illust_three_1798274666438.jpg'
+  'inexperienced': '/images/col_83.jpg',
+  'high-income': '/images/col_84.jpg',
+  'weekly-1': '/images/col_85.jpg',
+  'short-term': '/images/col_86.jpg',
+  'dormitory': '/images/col_87.jpg',
+  'double-work': '/images/col_94.jpg',
+  'age-20s': '/images/col_95.jpg',
+  'age-30s': '/images/col_96.jpg'
 };
 
 const COMPARE_PAGE_FAQS = [
@@ -474,13 +474,15 @@ export default function ComparisonPage({
                     <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-rose-200/80 group bg-zinc-900">
                       <div className="aspect-16/10 sm:aspect-16/9 lg:aspect-4/3 w-full overflow-hidden">
                         <img
-                          src={CATEGORY_IMAGE_MAP[currentCategory.slug] || '/images/ryotei_lantern_illust_1798274666599.jpg'}
+                          src={CATEGORY_IMAGE_MAP[currentCategory.slug] || '/images/col_83.jpg'}
                           alt={`${currentCategory.title} - 飛田新地求人`}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                           loading="eager"
+                          referrerPolicy="no-referrer"
                           onError={(e) => {
                             const target = e.currentTarget;
-                            target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
+                            target.onerror = null;
+                            target.style.display = 'none';
                           }}
                         />
                       </div>

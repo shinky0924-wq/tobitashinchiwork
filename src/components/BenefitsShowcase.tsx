@@ -212,13 +212,15 @@ export default function BenefitsShowcase({ onCtaclickWithData, onCtaclick }: Ben
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-rose-200/80 group bg-zinc-900">
               <div className="aspect-16/10 sm:aspect-16/9 lg:aspect-4/3 w-full overflow-hidden">
                 <img
-                  src="/images/guide_editorial_illust_1798289059036.jpg"
+                  src="/images/col_76.jpg"
                   alt="飛田新地ワーク 待遇・生活サポート・完全個室マンション"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                  loading="lazy"
+                  decoding="async"
+                  referrerPolicy="no-referrer"
                   onError={(e) => {
                     const target = e.currentTarget;
-                    target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
+                    target.onerror = null;
+                    target.style.display = 'none';
                   }}
                 />
               </div>

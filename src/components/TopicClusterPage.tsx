@@ -204,9 +204,11 @@ export default function TopicClusterPage({
                       alt={`${data.title} - 飛田新地求人公式ガイド`}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                       loading="eager"
+                      referrerPolicy="no-referrer"
                       onError={(e) => {
                         const target = e.currentTarget;
-                        target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
+                        target.onerror = null;
+                        target.style.display = 'none';
                       }}
                     />
                   </div>

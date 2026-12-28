@@ -82,10 +82,11 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick }
             <div className="order-1 lg:order-2 lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden shadow-md border border-rose-200/80 group bg-zinc-900 aspect-16/10 sm:aspect-4/3">
                 <img
-                  src="/images/ryotei_lantern_illust_1798274666599.jpg"
-                  alt="飛田新地ワーク 料亭の街並みと提灯"
+                  src="/images/about_courtyard_garden_1798467721370.jpg"
+                  alt="飛田新地ワーク 老舗料亭の中庭と桜"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="eager"
+                  referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-3 left-3 right-3 text-white">

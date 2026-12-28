@@ -12,12 +12,12 @@ interface ReasonsProps {
 }
 
 const REASON_IMAGES: Record<string, string> = {
-  '01': '/images/ryotei_lantern_illust_1798274666599.jpg',
-  '02': '/images/advisor_illust_1798274663929.jpg',
-  '03': '/images/guide_flow_illust_1798289056171.jpg',
-  '04': '/images/guide_line_illust_1798289058122.jpg',
-  '05': '/images/hero_banner_illust_1798274663728.jpg',
-  '06': '/images/guide_safety_illust_1798289055979.jpg',
+  '01': '/images/col_77.jpg',
+  '02': '/images/col_78.jpg',
+  '03': '/images/col_79.jpg',
+  '04': '/images/col_80.jpg',
+  '05': '/images/col_81.jpg',
+  '06': '/images/col_82.jpg',
 };
 
 export default function Reasons({ content }: ReasonsProps) {
@@ -42,7 +42,7 @@ export default function Reasons({ content }: ReasonsProps) {
         {/* 3x2 Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {content.items.map((reason, idx) => {
-            const cardImg = REASON_IMAGES[reason.number] || '/images/advisor_illust_1798274663929.jpg';
+            const cardImg = REASON_IMAGES[reason.number] || '/images/col_77.jpg';
             return (
               <motion.div
                 key={reason.number}

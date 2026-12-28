@@ -104,7 +104,7 @@ export default function RecruitHub({
       badge: "初心者歓迎",
       badgeColor: "bg-pink-100 text-rose-700 border-pink-200",
       icon: "Sparkles",
-      image: "/images/advisor_illust_1798274663929.jpg",
+      image: "/images/topic_beginner_tea_1798467716474.jpg",
       summary: "在籍するキャストのほとんどが夜職未経験から始めています。専任スタッフと経験豊かな仲居さんが丁寧に寄り添い、初日でも不安なくスタートできます。",
       keyPoints: ["在籍女性の約9割が未経験から開始", "専任スタッフが初日から丁寧フォロー", "実技テストなし・分かりやすい口頭説明"],
       featuredArticles: [
@@ -122,7 +122,7 @@ export default function RecruitHub({
       badge: "移籍歓迎",
       badgeColor: "bg-purple-100 text-purple-800 border-purple-200",
       icon: "Award",
-      image: "/images/cast_illust_two_1798274666445.jpg",
+      image: "/images/topic_experienced_kimono_1798467718383.jpg",
       summary: "Web写真掲載や営業連絡、重労働のお掃除は一切不要。集客力のある直営料亭だからこそ、他業種からの移籍初日から高い日給を目指せます。",
       keyPoints: ["営業LINE・指名競争・同伴アフターゼロ", "お風呂掃除など体力を削る作業は一切なし", "高い来客回転で初日から高収入を狙える"],
       featuredArticles: [
@@ -176,7 +176,7 @@ export default function RecruitHub({
       badge: "自由出勤",
       badgeColor: "bg-blue-100 text-blue-800 border-blue-200",
       icon: "Clock",
-      image: "/images/cast_illust_one_1798274663575.jpg",
+      image: "/images/topic_workstyle_clock_1798467717961.jpg",
       summary: "10:00〜24:00の中で希望の日時を選べる完全自由出勤制。週1回や昼シフト（10:00〜17:00）、お仕事終わりの数時間など生活リズムに合わせて働けます。",
       keyPoints: ["週1日・月数回・3時間からの短時間勤務OK", "昼シフト（10:00〜17:00）も大歓迎", "出勤ノルマ・欠勤ペナルティ一切なし"],
       featuredArticles: [
@@ -194,7 +194,7 @@ export default function RecruitHub({
       badge: "直営安心",
       badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
       icon: "Store",
-      image: "/images/ryotei_lantern_illust_1798274666599.jpg",
+      image: "/images/topic_shops_noren_1798467721157.jpg",
       summary: "通りごとに異なる客層や雰囲気、年齢層の特徴を分かりやすく整理。当グループ直営の複数店舗の中から、ご自身に最も合う環境を選べます。",
       keyPoints: ["通り別の年齢層・客層・特徴をわかりやすく比較", "老舗料亭グループの直営採用で雑費・天引きゼロ", "ご希望に合わせたグループ内での店舗調整も柔軟"],
       featuredArticles: [
@@ -248,7 +248,7 @@ export default function RecruitHub({
       badge: "全119問",
       badgeColor: "bg-orange-100 text-orange-800 border-orange-200",
       icon: "HelpCircle",
-      image: "/images/cast_illust_three_1798274666438.jpg",
+      image: "/images/topic_faq_notebook_1798467722979.jpg",
       summary: "お給料の計算、体調管理、年齢、客層、持ち物、プライバシー、退店ルールまで、応募前に気になる119の疑問へ現場スタッフが率直にお答えしています。",
       keyPoints: ["全119問のQ&Aをわかりやすく整理", "8つのテーマ別とキーワード検索ですぐ見つかる", "現場の実情に沿った正直な回答を掲載"],
       featuredArticles: [
@@ -398,13 +398,12 @@ export default function RecruitHub({
                     src={cat.image}
                     alt={cat.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
                     decoding="async"
                     referrerPolicy="no-referrer"
                     onError={(e) => {
                       const target = e.currentTarget as HTMLImageElement;
                       target.onerror = null;
-                      target.src = '/images/ryotei_lantern_illust_1798274666599.jpg';
+                      target.style.display = 'none';
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent transition-opacity group-hover/img:from-black/85" />
