@@ -527,7 +527,7 @@ export default function TopicClusterPage({
                 店舗採用担当 あおいより
               </span>
               <h3 className="font-display font-bold text-base sm:text-lg text-zinc-900">
-                「{data.title}」について、どんな些細な疑問もLINEで相談できます
+                「{data.title}」の気になる疑問は、LINEで気軽に匿名質問OK
               </h3>
               <p className="text-xs text-zinc-500 mt-1">
                 ※完全匿名・面接前の質問だけでも大丈夫です。24時間受付中

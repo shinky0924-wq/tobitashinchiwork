@@ -73,7 +73,7 @@ export default function RecruitHub({
       keyPoints: ["玄関で笑顔を向けるシンプルなお出迎え", "声掛けとご案内はベテラン仲居さんが担当", "お酒ゼロ・お客様との連絡先交換なし"],
       featuredArticles: [
         { slug: "work-103-job-note", title: "飛田新地のお仕事内容と1日の流れ", tag: "お仕事ガイド" },
-        { slug: "work-011-non-alcoholic", title: "お酒が飲めなくても安心して稼げる理由", tag: "ノンアル" }
+        { slug: "work-011-non-alcoholic", title: "お酒が苦手な方でも無理なく高収入を目指せる仕組み", tag: "ノンアル" }
       ]
     },
     {

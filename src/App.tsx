@@ -27,7 +27,7 @@ import { TOPIC_CLUSTERS } from './topicClusterData';
 import { TARGET_JOB_CATEGORIES } from './compareData';
 import LucideIcon from './components/LucideIcon';
 import { getStoredArticles, BlogArticle, BLOG_ARTICLES, getValidArticleEyeCatch, mergeWithDefaultArticles } from './blogData';
-import { getStoredSiteContent, SiteContent } from './siteContent';
+import { getStoredSiteContent, DEFAULT_SITE_CONTENT, SiteContent } from './siteContent';
 
 const AdminPanel = lazy(() => import('./components/AdminPanel'));
 
@@ -163,6 +163,13 @@ export default function App() {
       }
     }
   } catch {}
+
+  const resolveTopicPath = (tid: string): string => {
+    if (tid.startsWith('/')) {
+      return tid;
+    }
+    return TOPIC_CLUSTERS[tid]?.path || '/work-guide';
+  };
 
   const setCurrentTab = (tab: 'recruit' | 'blog' | 'admin' | 'about' | 'compare' | 'faq' | 'cluster') => {
     if (tab === 'recruit') {
@@ -352,7 +359,21 @@ export default function App() {
       const res = await fetch('/api/cms/site');
       if (res.ok) {
         const data = await res.json();
-        setSiteContent(data);
+        if (data && typeof data === 'object' && data.hero && data.reasons && data.jobs) {
+          setSiteContent({
+            ...DEFAULT_SITE_CONTENT,
+            ...data,
+            hero: { ...DEFAULT_SITE_CONTENT.hero, ...data.hero },
+            concerns: { ...DEFAULT_SITE_CONTENT.concerns, ...(data.concerns || {}) },
+            reasons: { ...DEFAULT_SITE_CONTENT.reasons, ...(data.reasons || {}) },
+            jobs: { ...DEFAULT_SITE_CONTENT.jobs, ...(data.jobs || {}) },
+            flow: { ...DEFAULT_SITE_CONTENT.flow, ...(data.flow || {}) },
+            faq: { ...DEFAULT_SITE_CONTENT.faq, ...(data.faq || {}) },
+            consultation: { ...DEFAULT_SITE_CONTENT.consultation, ...(data.consultation || {}) },
+          });
+        } else {
+          setSiteContent(getStoredSiteContent());
+        }
       } else {
         setSiteContent(getStoredSiteContent());
       }
@@ -400,7 +421,7 @@ export default function App() {
         onCtaclick={handleScrollToForm} 
         onScrollToSection={handleScrollToSection}
         onNavigateTopic={(tid) => {
-          navigate(`/${tid}`);
+          navigate(resolveTopicPath(tid));
           window.scrollTo(0, 0);
         }}
         isAdminMode={isAdminMode}
@@ -444,7 +465,7 @@ export default function App() {
                     }}
                     onNavigateToBlog={(category) => {
                       if (category && category !== 'all') {
-                        navigate(`/blog?category=${category}`);
+                        navigate(`/column?category=${category}`);
                       } else {
                         navigate('/column');
                       }
@@ -458,7 +479,7 @@ export default function App() {
                       }
                     }}
                     onNavigateTopic={(topicId) => {
-                      navigate(`/${topicId}`);
+                      navigate(resolveTopicPath(topicId));
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
                     onNavigateFaq={() => {
@@ -612,7 +633,7 @@ export default function App() {
                   navigate('/');
                 }}
                 onNavigateTopic={(tid) => {
-                  navigate(`/${tid}`);
+                  navigate(resolveTopicPath(tid));
                 }}
                 onNavigateBlog={(slug) => {
                   if (slug) {
@@ -668,7 +689,7 @@ export default function App() {
           }
         }}
         onNavigateTopic={(tid) => {
-          navigate(`/${tid}`);
+          navigate(resolveTopicPath(tid));
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
         onScrollToSection={handleScrollToSection}

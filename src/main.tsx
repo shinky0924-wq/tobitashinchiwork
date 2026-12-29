@@ -39,7 +39,7 @@ class ErrorBoundary extends Component<Props, State> {
             </div>
             <h1 className="text-xl font-bold text-gray-800 mb-2">読み込みエラーが発生しました</h1>
             <p className="text-sm text-gray-600 mb-6">
-              {this.state.error?.message || 'ページの表示中に問題が発生しました。再読み込みをお試しください。'}
+              {this.state.error?.message || '画面の読み込みに失敗しました。お手数ですが再読み込みを行ってください。'}
             </p>
             <button
               onClick={() => {

@@ -46,15 +46,15 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
   // 12 Official Categories under 総合ガイド (matched exactly with top page categories)
   const guideCategories = [
     { id: 'job', name: '仕事内容', icon: 'HeartHandshake', desc: '笑顔とおもてなし接客・お酒一切不要', badge: 'お酒不要' },
-    { id: 'salary', name: '給料・待遇', icon: 'Coins', desc: '売上50%完全バック・全額即日現金手渡し', badge: '即日日払い' },
-    { id: 'beginner', name: '未経験', icon: 'Sparkles', desc: '在籍キャストの約90%が夜職完全初心者', badge: '初心者歓迎' },
+    { id: 'salary', name: '給料・待遇', icon: 'Coins', desc: '売上の50%を明朗還元・退勤時に現金でお渡し', badge: '即日日払い' },
+    { id: 'beginner', name: '未経験', icon: 'Sparkles', desc: 'スタッフの約9割がはじめてからのスタート', badge: '初心者歓迎' },
     { id: 'experienced', name: '経験者', icon: 'Award', desc: '風俗・キャバクラからの移籍人気No.1・即戦力高収入', badge: '移籍歓迎' },
-    { id: 'requirements', name: '募集要項', icon: 'FileText', desc: '20歳以上の女性限定・安心の料亭直営募集条件', badge: '20歳以上' },
+    { id: 'requirements', name: '募集要項', icon: 'FileText', desc: '満20歳以上の女性対象・老舗料亭の直営採用条件', badge: '20歳以上' },
     { id: 'flow', name: '面接・体入の流れ', icon: 'Calendar', desc: '履歴書不要・私服見学OK・面接当日の即日体入対応', badge: '手ぶらOK' },
-    { id: 'workstyle', name: '働き方', icon: 'Clock', desc: '完全自由出勤制・週1日〜・短時間・OL副業対応', badge: '自由出勤' },
+    { id: 'workstyle', name: '働き方', icon: 'Clock', desc: '自由シフト制・週1日から短時間や副業まで対応', badge: '自由出勤' },
     { id: 'shops', name: 'お店選び', icon: 'Store', desc: 'メイン通り・青春通り・大門通りの特徴と直営店', badge: '直営安心' },
     { id: 'dorm', name: '寮・出稼ぎ', icon: 'Home', desc: '家具家電付き個室マンション寮・往復交通費全額支給', badge: '個室寮完備' },
-    { id: 'safety', name: '身バレ・安全', icon: 'EyeOff', desc: 'ネット写真ゼロ・完全源氏名・住民税普通徴収対策', badge: '秘密厳守' },
+    { id: 'safety', name: '身バレ・安全', icon: 'EyeOff', desc: 'Web写真非掲載・源氏名勤務・住民税の普通徴収対応', badge: '秘密厳守' },
     { id: 'faq', name: 'よくある質問 FAQ', icon: 'HelpCircle', desc: '知りたい疑問がすべてわかる・全119問のQ&A', badge: '全119問' },
     { id: 'blog', name: 'お仕事コラム', icon: 'BookOpen', desc: '100本以上の解説記事・未経験者向けのお役立ち情報', badge: '100本超' },
   ];

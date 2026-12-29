@@ -1014,7 +1014,7 @@ export default function BlogSection({
                     {currentAuthorProfile?.name || 'あおい'}
                   </h4>
                   <p className="text-xs text-on-surface-variant leading-relaxed mt-1.5">
-                    {currentAuthorProfile?.bio || '飛田新地での手厚いサポート歴8年。未経験者から出稼ぎ希望者まで、のべ1,000名以上の相談・面接案内を担当。給与システム、身バレ防止、衛生管理、生活支援に関する現場の最新情報を発信しています。'}
+                    {currentAuthorProfile?.bio || '料亭直営の相談窓口で8年間サポートを続ける専任スタッフ。未経験の方や遠方からの出稼ぎ希望まで1,000件超の面接・見学に寄り添い、報酬体系やプライバシー管理、暮らしの支援まで現場目線でお届けしています。'}
                   </p>
                 </div>
               </div>

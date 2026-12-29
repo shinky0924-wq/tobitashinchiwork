@@ -228,8 +228,8 @@ export const TESTIMONIALS: TestimonialItem[] = [
     },
     verification: {
       verifiedDate: '2026年12月10日',
-      docType: '本籍地記載の住民票原本（公的証明書）',
-      complianceCheck: '満20歳以上（2004年生まれ・満22歳）・日本国籍確認済',
+      docType: '本籍地入り住民票の原本（公的本人確認書類）',
+      complianceCheck: '満20歳以上を確認済（2004年生・満22歳／日本国籍）',
       storeName: '飛田新地料理組合加盟 直営料亭',
       verificationId: 'TW-VERIFY-2026-0312M',
       signatureMatch: '本人自署サイン（Erika）原本照合完了',
@@ -247,7 +247,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     age: '20歳',
     status: '大学生（文系3年生）',
     quote: 'お酒を飲む必要がゼロで、大学の友達や将来の就活に響く心配もありません。週2回の短時間シフトで学費を自分の力で完済できました。',
-    highlightEarnings: '月10日勤務で 月収 48万〜62万円',
+    highlightEarnings: '月8〜10日の出勤で 月収48〜62万円目安',
     monthlyAverage: '月収 550,000円前後（週2〜3日・短時間）',
     profile: {
       ageGroup: '20代（20歳）',
@@ -315,8 +315,8 @@ export const TESTIMONIALS: TestimonialItem[] = [
     },
     verification: {
       verifiedDate: '2026年12月10日',
-      docType: '本籍地記載の住民票原本および日本国パスポート',
-      complianceCheck: '満20歳以上（2006年生まれ・満20歳到達）・法令遵守確認済',
+      docType: '本籍地入り住民票原本と日本国パスポートの原本',
+      complianceCheck: '満20歳到達を確認済（2006年生・満20歳／組合規約準拠）',
       storeName: '飛田新地料理組合加盟 直営料亭',
       verificationId: 'TW-VERIFY-2026-0518H',
       signatureMatch: '本人自署サイン（Kotone）原本照合完了',
@@ -334,7 +334,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     age: '25歳',
     status: '会社員・Wワーク（メーカー事務）',
     quote: '副業が職場に伝わらないか慎重に確認しましたが、普通徴収のアドバイスどおりに手続きして問題ゼロ。週末だけの稼働で貯金500万円を達成しました！',
-    highlightEarnings: '週末月6日勤務で 月収 38万〜52万円',
+    highlightEarnings: '週末のみ月6日出勤で 月収38〜52万円目安',
     monthlyAverage: '月収 450,000円前後（本業20万＋副業45万）',
     profile: {
       ageGroup: '20代（25歳）',
@@ -402,8 +402,8 @@ export const TESTIMONIALS: TestimonialItem[] = [
     },
     verification: {
       verifiedDate: '2026年12月10日',
-      docType: '本籍地記載の住民票原本（公的証明書）',
-      complianceCheck: '満20歳以上（2001年生まれ・満25歳）・就業適法確認済',
+      docType: '本籍地入り住民票の原本（公的本人確認書類）',
+      complianceCheck: '満20歳以上を確認済（2001年生・満25歳／規約適合）',
       storeName: '飛田新地料理組合加盟 直営料亭',
       verificationId: 'TW-VERIFY-2026-0209A',
       signatureMatch: '本人自署サイン（Natsuki）原本照合完了',

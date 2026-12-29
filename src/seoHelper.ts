@@ -649,7 +649,7 @@ function buildAboutNoscript(): string {
             <tbody>
               <tr><th>運営サイト</th><td>飛田新地ワーク（老舗料亭グループ直営窓口）</td></tr>
               <tr><th>運営・サポート</th><td>サポート統括 あおい（現場サポート歴8年） / 採用マネージャー 高橋（店舗管理歴12年）</td></tr>
-              <tr><th>エリア</th><td>大阪府大阪市西成区山王（飛田新地料理組合加盟料亭）</td></tr>
+              <tr><th>エリア</th><td>大阪市西成区山王エリア（飛田新地料理組合・正規加盟直営店）</td></tr>
               <tr><th>相談窓口</th><td>公式LINE（年中無休・24時間受付）</td></tr>
               <tr><th>応募できる方</th><td>満20歳以上の日本国籍を有する女性（経験不問 ※組合規約により20歳未満不可）</td></tr>
               <tr><th>お給料ルール</th><td>売上50%を退勤時に全額現金手渡し（雑費引きゼロ）</td></tr>
@@ -860,7 +860,7 @@ export function injectSeoMetadata(originalHtml: string, reqUrl: string): { html:
     const dest = LEGACY_URL_REDIRECTS[cleanReqPath] || LEGACY_URL_REDIRECTS[cleanPath];
     canonicalUrl = `https://tobitashinchiwork.com${dest}`;
     title = 'ページ移動のお知らせ｜飛田新地ワーク【公式】';
-    description = '指定されたページは移転・統合されました。正規ページへ自動移動します。';
+    description = 'こちらのURLは新しい公式ページへ統合されました。最新の案内ページへ自動で切り替わります。';
     status = 301;
     customNoscript = `<p>このページは移転しました。<a href="${canonicalUrl}">最新の公式ページ（${escapeHtml(canonicalUrl)}）はこちら</a></p>`;
   } else if (cleanPath.startsWith('/column/')) {
@@ -995,7 +995,7 @@ export function injectSeoMetadata(originalHtml: string, reqUrl: string): { html:
         } else {
           status = 404;
           title = 'お探しの記事が見つかりませんでした (404 Not Found)｜飛田新地求人 飛田新地ワーク';
-          description = '指定された記事は存在しないか、移動した可能性があります。';
+          description = 'ご指定のコラム記事は削除されたか、URLが変更された可能性があります。';
           canonicalUrl = '';
         }
       } catch (e) {
@@ -1366,7 +1366,7 @@ export function injectSeoMetadata(originalHtml: string, reqUrl: string): { html:
     } else {
       status = 404;
       title = 'ページが見つかりませんでした (404 Not Found)｜飛田新地求人 飛田新地ワーク';
-      description = 'お探しのページは移動したか、削除された可能性があります。トップページまたは求人一覧からお探しください。';
+      description = 'アクセスされたページは現在ご利用いただけません。飛田新地ワークのトップページや各種ガイドよりご覧ください。';
       canonicalUrl = '';
     }
   }

@@ -126,10 +126,19 @@ export function handleFirestoreError(
 }
 
 async function testConnection() {
-  if (typeof window === 'undefined') return;
+  if (typeof window === 'undefined' || isFirestoreQuotaExceeded()) return;
   try {
-    await getDocFromServer(doc(db, 'test', 'connection'));
+    await getDocFromServer(doc(db, 'cms', 'site'));
   } catch (error) {
+    if (isQuotaExceededError(error)) {
+      quotaExceededDetected = true;
+      try {
+        window.sessionStorage?.setItem('firestore_quota_exceeded', 'true');
+      } catch {
+        // ignore
+      }
+      return;
+    }
     if (error instanceof Error && error.message.includes('the client is offline')) {
       console.error('Please check your Firebase configuration.');
     }

@@ -187,7 +187,7 @@ export default function RecruiterInterviewSection() {
             <span>採用担当直撃インタビュー・生の声</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-black text-zinc-900 tracking-tight">
-            実際にお店の求人担当者へのインタビュー
+            直営料亭の採用担当スタッフに聞くQ&Aインタビュー
           </h3>
           <p className="text-xs sm:text-sm text-zinc-600 mt-1">
             面接・給与担当の高橋マネージャーと、料亭直営のサポート担当あおいスタッフがリアルな現場実態に本音で回答しました。
@@ -319,10 +319,10 @@ export default function RecruiterInterviewSection() {
       <div className="mt-6 pt-5 border-t border-rose-100 text-center text-xs text-zinc-500 flex flex-col sm:flex-row items-center justify-center gap-2">
         <span className="inline-flex items-center gap-1 font-bold text-rose-700">
           <LucideIcon name="ShieldCheck" size={14} />
-          店舗スタッフ直接確認済み・最新実態掲載
+          直営店スタッフ監修・最新の現場情報を公開
         </span>
         <span className="hidden sm:inline text-zinc-300">|</span>
-        <span>ご不明な点や個別のご相談は、公式LINEよりいつでも匿名でお問い合わせいただけます。</span>
+        <span>気になる点や個別の質問は、公式LINEから匿名・無料でいつでもお尋ねいただけます。</span>
       </div>
     </section>
   );

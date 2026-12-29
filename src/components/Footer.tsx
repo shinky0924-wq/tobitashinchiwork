@@ -119,7 +119,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
             </div>
             <p className="font-sans text-xs text-on-surface-variant leading-loose">
               受付時間：24時間年中無休<br />
-              アクセス：大阪府大阪市西成区山王（飛田新地料理組合加盟料亭）
+              アクセス：大阪市西成区山王エリア（飛田新地料理組合・正規加盟直営店）
             </p>
             <div className="flex items-center gap-2 text-[11px] text-gray-500 font-mono bg-white p-2.5 rounded-xl border border-rose-100/60 inline-flex">
               <LucideIcon name="CalendarCheck" size={13} className="text-secondary" />
@@ -315,7 +315,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
             </div>
             <div className="text-xs text-gray-700 space-y-3 leading-relaxed font-sans">
               <p><strong>運営組織：</strong>飛田新地料亭 店舗採用・手厚いサポートチーム（直営公式窓口）</p>
-              <p><strong>店舗所在地：</strong>大阪府大阪市西成区山王（飛田新地料理組合加盟料亭）</p>
+              <p><strong>店舗所在地：</strong>大阪市西成区山王エリア（飛田新地料理組合・正規加盟直営店）</p>
               <p><strong>求人責任者：</strong>サポート統括担当 あおい（歴8年） / 採用マネージャー 高橋（歴12年）</p>
               <p><strong>個人情報保護：</strong>ご相談・ご応募時のLINE情報や個人情報は、店舗見学・面接連絡にのみ厳重に使用し、第三者への開示・販売は一切行いません。</p>
               <p><strong>身バレ防止対策：</strong>Webサイト・SNS等への写真掲載は全面禁止されており一切行われません。</p>
