@@ -170,7 +170,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
           >
             <div className="relative w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full overflow-hidden border border-rose-200/80 shadow-sm shadow-rose-200/60 transition-all duration-300 group-hover:scale-105 group-hover:shadow-md">
               <img
-                src="/favicon.png?v=2"
+                src="/favicon.png?v=3"
                 alt="飛田新地ワーク アイコン"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"

@@ -109,7 +109,7 @@ export default function Footer({ currentTab, onChangeTab, onScrollToSection, onO
               </div>
               <div className="font-display font-extrabold text-xl text-secondary flex items-center gap-2.5 pb-2">
                 <img
-                  src="/favicon.png?v=2"
+                  src="/favicon.png?v=3"
                   alt="飛田新地ワーク アイコン"
                   className="w-7 h-7 rounded-full object-cover border border-rose-200 shadow-xs"
                   referrerPolicy="no-referrer"

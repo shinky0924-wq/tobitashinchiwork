@@ -262,7 +262,7 @@ ${customTopic ? `【指定テーマ】: ${customTopic}` : ''}
   // Vite middleware & dynamic SSR SEO HTML serving
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: { middlewareMode: true, hmr: false, ws: false },
       appType: 'custom',
     });
     app.use(vite.middlewares);
