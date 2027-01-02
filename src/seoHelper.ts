@@ -197,7 +197,7 @@ function buildHomeJsonLd(): string {
           'url': 'https://tobitashinchiwork.com/',
           'logo': {
             '@type': 'ImageObject',
-            'url': 'https://tobitashinchiwork.com/favicon.svg'
+            'url': 'https://tobitashinchiwork.com/favicon.png'
           }
         }
       },
@@ -218,7 +218,7 @@ function buildHomeJsonLd(): string {
           '@type': 'Organization',
           'name': '飛田新地料理組合加盟料亭直営 飛田新地ワーク',
           'sameAs': 'https://tobitashinchiwork.com',
-          'logo': 'https://tobitashinchiwork.com/favicon.svg'
+          'logo': 'https://tobitashinchiwork.com/favicon.png'
         },
         'jobLocation': {
           '@type': 'Place',
@@ -937,7 +937,7 @@ export function injectSeoMetadata(originalHtml: string, reqUrl: string): { html:
                 "url": "https://tobitashinchiwork.com",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://tobitashinchiwork.com/favicon.svg"
+                  "url": "https://tobitashinchiwork.com/favicon.png"
                 }
               },
               "mainEntityOfPage": {
@@ -1046,7 +1046,7 @@ export function injectSeoMetadata(originalHtml: string, reqUrl: string): { html:
           '@id': 'https://tobitashinchiwork.com/#organization',
           'name': '飛田新地ワーク（料理組合加盟 料亭直営採用窓口）',
           'url': 'https://tobitashinchiwork.com/',
-          'logo': 'https://tobitashinchiwork.com/favicon.svg',
+          'logo': 'https://tobitashinchiwork.com/favicon.png',
           'address': {
             '@type': 'PostalAddress',
             'streetAddress': '山王3丁目',
@@ -1195,7 +1195,7 @@ export function injectSeoMetadata(originalHtml: string, reqUrl: string): { html:
           '@type': 'Organization',
           'name': '飛田新地料理組合加盟料亭直営 飛田新地ワーク',
           'sameAs': 'https://tobitashinchiwork.com',
-          'logo': 'https://tobitashinchiwork.com/favicon.svg'
+          'logo': 'https://tobitashinchiwork.com/favicon.png'
         },
         'jobLocation': {
           '@type': 'Place',
